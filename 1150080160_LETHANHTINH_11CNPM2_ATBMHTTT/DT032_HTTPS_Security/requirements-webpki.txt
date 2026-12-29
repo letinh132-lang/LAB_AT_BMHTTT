@@ -1,0 +1,2 @@
+# Optional extension; the original lab requirements remain unchanged.
+cryptography>=43,<47

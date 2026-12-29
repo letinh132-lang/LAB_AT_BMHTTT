@@ -1,0 +1,3 @@
+method,TP,TN,FP,FN
+Baseline,7,13,0,12
+Proposed,19,13,0,0

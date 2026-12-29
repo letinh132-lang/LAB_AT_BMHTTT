@@ -1,0 +1,13 @@
+﻿snapshot,store,unique_certificate_fingerprints,source_listed_count,source_date_fetched,sha256_yaml,ca_brand_count
+historical_2023_cutoff,Apple,158,158,2023-07-27,271b6249047337c58e6842522fb2d3081b7abde4dc80d6c3d6b8b32d50607e14,NA - verified author mapping unavailable
+historical_2023_cutoff,Google,129,129,2022-10-16,9caba1e872bec92593f5eab9b71ee6038ff4339976773675b6d18ac9f0c57e3b,NA - verified author mapping unavailable
+historical_2023_cutoff,Microsoft,251,251,2023-06-11,47b71e2bc957d7c1c9696f1fc9a484c61a92431d2f098e527fdbdf34b6a5935a,NA - verified author mapping unavailable
+historical_2023_cutoff,Mozilla,144,144,2023-07-27,fc41c1fca1e509418250f16395f80f9500252f84cafced21008cfb6e8e838f58,NA - verified author mapping unavailable
+historical_2023_cutoff,OpenJDK,89,89,2022-01-23,5fc26f68482b00cf8d6284d50097d7cfcec43a876b08c54c1e458e0f7a644f51,NA - verified author mapping unavailable
+historical_2023_cutoff,Oracle,93,93,2020-01-16,3968a876cbf552ae45b7aedac2bb087679480fa46eadfdc92ccf8d6bb7feefc5,NA - verified author mapping unavailable
+current_repository_head,Apple,156,156,2025-12-28,c1862b67e19f2138752d30f5cb71b6e17a6cf67aa7b1e7be2f219fe9fa7fade5,NA - verified author mapping unavailable
+current_repository_head,Google,145,145,2026-06-21,318e8f7def58ec28b308c053a42e261b56a124fb8d74ccc38a7d84e2ea88edc1,NA - verified author mapping unavailable
+current_repository_head,Microsoft,316,316,2026-10-25,d707993fd642570cbe05185d986ef7b87c39bd52eec5488c2778e1ce4d300442,NA - verified author mapping unavailable
+current_repository_head,Mozilla,113,113,2026-11-22,90feff35aa8121bcf6410df798cfcfd012346b327c3765911333dc5e56fb6241,NA - verified author mapping unavailable
+current_repository_head,OpenJDK,89,89,2022-01-23,5fc26f68482b00cf8d6284d50097d7cfcec43a876b08c54c1e458e0f7a644f51,NA - verified author mapping unavailable
+current_repository_head,Oracle,93,93,2020-01-16,3968a876cbf552ae45b7aedac2bb087679480fa46eadfdc92ccf8d6bb7feefc5,NA - verified author mapping unavailable

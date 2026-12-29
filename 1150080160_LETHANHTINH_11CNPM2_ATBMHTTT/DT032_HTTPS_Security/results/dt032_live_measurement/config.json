@@ -1,0 +1,20 @@
+{
+  "scope": "loopback-only; two existing HTTPS Lab modes; no external targets",
+  "repeat": 3,
+  "ports": {
+    "vulnerable": {
+      "http": 5080,
+      "https": 5443
+    },
+    "hardened": {
+      "http": 5180,
+      "https": 5543
+    }
+  },
+  "app_file": "05_Source_code\\https_lab\\server.py",
+  "app_file_sha256": "559e6670beee54d55458e6ab362ccf833a317760683c75c1a9c45d57a78aeef8",
+  "certificate_file": "certs\\localhost.crt",
+  "certificate_sha256": "885fa8e288725f88bdce3e90f85677b16c929bb85727634ddeab0ebf1bae523f",
+  "tls_verification": "platform default; failed handshakes are retained as failures, with no retry using CERT_NONE",
+  "browser_ignore_https_errors": false
+}

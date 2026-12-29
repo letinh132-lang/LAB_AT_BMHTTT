@@ -1,0 +1,84 @@
+{
+  "date_utc": "2026-10-19T19:54:16.024299+00:00",
+  "results": [
+    {
+      "mode": "vulnerable",
+      "duration_sec": 6.2107,
+      "findings": {
+        "redirect_missing": true,
+        "hsts_missing_or_short": true,
+        "http_script_on_https_page": true,
+        "tls13_only_policy_violation": true
+      },
+      "observations": {
+        "http_status": 200,
+        "redirect_location": "",
+        "expected_redirect_location": "https://localhost:5443/?dt032=1",
+        "hsts_header": "",
+        "hsts_max_age": null,
+        "script_sources": [
+          "http://localhost:5080/insecure.js"
+        ],
+        "http_script_sources": [
+          "http://localhost:5080/insecure.js"
+        ],
+        "tls12": {
+          "accepted": true,
+          "protocol": "TLSv1_2",
+          "http_status": 200
+        },
+        "tls13": {
+          "accepted": false,
+          "protocol": "TLSv1_3",
+          "reason": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+        },
+        "https_status": 200
+      }
+    },
+    {
+      "mode": "hardened",
+      "duration_sec": 6.276,
+      "findings": {
+        "redirect_missing": false,
+        "hsts_missing_or_short": false,
+        "http_script_on_https_page": false,
+        "tls13_only_policy_violation": false
+      },
+      "observations": {
+        "http_status": 308,
+        "redirect_location": "https://localhost:5543/?dt032=1",
+        "expected_redirect_location": "https://localhost:5543/?dt032=1",
+        "hsts_header": "max-age=31536000",
+        "hsts_max_age": 31536000,
+        "script_sources": [
+          "/secure.js"
+        ],
+        "http_script_sources": [],
+        "tls12": {
+          "accepted": false,
+          "protocol": "TLSv1_2",
+          "reason": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)"
+        },
+        "tls13": {
+          "accepted": true,
+          "protocol": "TLSv1_3",
+          "http_status": 200
+        },
+        "https_status": 200
+      }
+    }
+  ],
+  "metrics": {
+    "TP": 4,
+    "TN": 4,
+    "FP": 0,
+    "FN": 0,
+    "detection_rate": 1.0,
+    "false_positive_rate": 0.0,
+    "precision": 1.0,
+    "coverage": 1.0,
+    "checked_cases": 8
+  },
+  "total_duration_sec": 12.4869,
+  "iteration": 2
+}

@@ -1,0 +1,865 @@
+﻿root_store,subject_name,fingerprint,duplicate_within_store,source_file,date_fetched,version
+Apple,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,AC RAIZ FNMT-RCM,ebc5570c29018c4d67b1aa127baf12f703b4611ebc17b7dab5573894179b93fa,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ACCVRAIZ1,9a6ec012e1a7da9dbe34194d478ad7c0db1822fb071df12981496ed104384113,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ANF Global Root CA,e3268f6106ba8b665a1a962ddea1459d2a46972f1f2440329b390b895749ad45,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Apple Root CA,b0b1730ecbc7ff4505142c49f1295e6eda6bcaed7e2c68c5be91b5a11001f024,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Apple Root CA - G2,c2b9b042dd57830e7d117dac55ac8ae19407d38e41d88f3215bc3a890444a050,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Apple Root CA - G3,63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Apple Root Certificate Authority,0d83b611b648a1a75eb8558400795375cad92e264ed8e9d7a757c1f5ee2bb22d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Atos TrustedRoot 2011,f356bea244b7a91eb35d53ca9ad7864ace018e2d35d5f8f96ddf68a6f41aa474,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Autoridad de Certificacion Firmaprofesional CIF A62634068,04048028bf1f2864d48f9ad4d83294366a828856553f3b14303f90147f5d40ef,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,CA Disig Root R2,e23d4a036d7b70e9f595b1422079d2b91edfbb1fb651a0633eaa8a9dc5f80703,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,CFCA EV ROOT,5cc3d78e4e1d5e45547a04e6873e64f90cf9536d1ccc2ef800f355c4c5fd70fd,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,COMODO Certification Authority,0c2cd63df7806fa399ede809116b575bf87989f06518f9808c860503178baf66,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certainly Root E1,b4585f22e4ac756a4e8612a1361c5d9d031a93fd84febb778fa3068b0fc42dc2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certainly Root R1,77b82cd8644c4305f7acc5cb156b45675004033d51c60c6202a8e0c33467d3a0,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certigna,e3b6a2db2ed7ce48842f7ac53241c7b71d54144bfb40c11f3f1d0b42f5eea12d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certum CA,d8e0febc1db2e38d00940f37d27d41344d993e734b99d5656d9778d4d8143624,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certum EC-384 CA,6b328085625318aa50d173c98d8bda09d57e27413d114cf787a0f5d06c030cf6,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certum Trusted Network CA 2,b676f2eddae8775cd36cb0f63cd1d4603961f49e6265ba013a2f0307b6d0b804,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Certum Trusted Root CA,fe7696573855773e37a95e7ad4d9cc96c30157c15d31765ba9b15704e1ae78fd,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Chambers of Commerce Root,0c258a12a5674aef25f28ba7dcfaeceea348e541e6f5cc4ee63b71b361606ac3,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Chambers of Commerce Root - 2008,063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Cisco Root CA 2048,8327bc8c9d69947b3de3c27511537267f59c21b9fa7b613fafbccd53b7024000,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ComSign Global Root CA,2605875afcc176b2d66dd66a995d7f8d5ebb86ce120d0e7e9e7c6ef294a27d4c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,D-TRUST Root CA 3 2013,a1a86d04121eb87f027c66f53303c28e5739f943fc84b38ad6af009035dd9457,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Echoworx Root CA2,6639d13cab85df1ad9a23c443b3a60901e2b138d456fa71183578108884ec6bf,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Entrust Root Certification Authority - G4,db3517d1f6732a2d5ab97c533ec70779ee3270a62fb4ac4238372460e6f01e88,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GDCA TrustAUTH R5 ROOT,bfff8fd04433487d6a8aa60c1a29767a9fc2bbb05e420f713a13b992891d3893,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GLOBALTRUST 2020,9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GTS Root R1,2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GTS Root R2,c45d7bb08e6d67e62e4235110b564e5f78fd92ef058c840aea4e6455d7585c60,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GTS Root R3,15d5b8774619ea7d54ce1ca6d0b0c403e037a917f131e8a04e1e6b7a71babce5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GTS Root R4,71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GeoTrust Primary Certification Authority,37d51006c512eaab626421f1ec8c92013fc5f82ae98ee533eb4619b8deb4d06c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GeoTrust Primary Certification Authority - G2,5edb7ac43b82a06a8761e8d7be4979ebf2611f7dd79bf91c1c6b566a219ed766,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GeoTrust Primary Certification Authority - G3,b478b812250df878635c2aa7ec7d155eaa625ee82916e2cd294361886cd1fbd4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Global Chambersign Root,ef3cb417fc8ebf6f97876c9e4ece39de1ea5fe649141d1028b7d11c0b2298ced,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Global Chambersign Root - 2008,136335439334a7698016a0d324de72284e079d7b5220bb8fbd747816eebebaca,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign,bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign Root E46,cbb9c44d84b8043e1050ea31a69f514955d7bfd2e2c6b49301019ad61d9f5058,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign Root R46,4fa3126d8d3a11d1c4855a4f807cbad6cf919d3a5a88b03bea2c6372d93c40c9,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign Secure Mail Root E45,5cbf6fb81fd417ea4128cd6f8172a3c9402094f74ab2ed3a06b4405d04f30b19,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,GlobalSign Secure Mail Root R45,319af0a7729e6f89269c131ea6a3a16fcd86389fdcab3c47a4a675c161a3f974,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,HARICA Client ECC Root CA 2021,8dd4b5373cb0de36769c12339280d82746b3aa6cd426e797a31babe4279cf00b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,HARICA Client RSA Root CA 2021,1be7abe30686b16348afd1c61b6866a0ea7f4821e67d5e8af937cf8011bc750d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,HARICA TLS ECC Root CA 2021,3f99cc474acfce4dfed58794665e478d1547739f2e780f1bb4ca9b133097d401,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,HARICA TLS RSA Root CA 2021,d95d0e8eda79525bf9beb11b14d2100d3294985f0c62d9fabd9cd999eccb7b1d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Hellenic Academic and Research Institutions ECC RootCA 2015,44b545aa8a25e65a73ca15dc27fc36d24c1cb9953a066539b11582dc487b4833,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Hellenic Academic and Research Institutions RootCA 2011,bc104f15a48be709dca542a7e1d4b9df6f054527e802eaa92d595444258afe71,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Hellenic Academic and Research Institutions RootCA 2015,a040929a02ce53b4acf4f2ffc6981ce4496f755e6d45fe0b2a692bcd52523f36,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Hongkong Post Root CA 1,f9e67d336c51002ac054c632022d66dda2e7e3fff10ad061ed31d8bbb410cfb2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Hongkong Post Root CA 3,5a2fc03f0c83b090bbfa40604b0988446c7636183df9846e17101a447fb8efd6,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ISRG Root X2,69729b8e15a86efc177a57afb7171dfc64add28c2fca8cf1507e34453ccb1470,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Izenpe.com,2530cc8e98321502bad96f9b1fba1b099e2d299e0f4548bb914f363bc0d4531f,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Microsec e-Szigno Root CA 2009,3c5f81fea5fab82c64bfa2eaecafcde8e077fc8620a7cae537163df36edbf378,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Microsoft ECC Root Certificate Authority 2017,358df39d764af9e1b766e9c972df352ee15cfac227af6ad1d70e8e4a6edcba02,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Microsoft RSA Root Certificate Authority 2017,c741f70f4b2a8d88bf2e71c14122ef53ef10eba0cfa5e64cfa20f418853073e0,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,NAVER Global Root Certification Authority,88f438dcf8ffd1fa8f429115ffe5f82ae1e06e0c70c375faad717b34a49e7265,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,NetLock Arany (Class Gold) Főtanúsítvány,6c61dac3a2def031506be036d2a6fe401994fbd13df9c8d466599274c446ec98,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Network Solutions Certificate Authority,15f0ba00a3ac7af3ac884c072b1011a077bd77c097f40164b2f8598abd83860c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,OISTE WISeKey Global Root GA CA,41c923866ab4cad6b7ad578081582e020797a6cbdf4fff78ce8396b38937d7f5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,OISTE WISeKey Global Root GB CA,6b9c08e86eb0f767cfad65cd98b62149e5494a67f5845e7bd1ed019f27b86bd6,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,OISTE WISeKey Global Root GC CA,8560f91c3624daba9570b5fea0dbe36ff11a8323be9486854fb3f34a5571198d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SSL.com EV Root Certification Authority ECC,22a2c1f7bded704cc1e701b5f408c310880fe956b5de2a4a44f99c873a25a7c8,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SSL.com EV Root Certification Authority RSA R2,2e7bf16cc22485a7bbe2aa8696750761b0ae39be3b2fe9d0cc6d4ef73491425c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SSL.com Root Certification Authority ECC,3417bb06cc6007da1b961c920b8ab4ce3fad820e4aa30b9acbc4a74ebdcebc65,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SSL.com Root Certification Authority RSA,85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SZAFIR ROOT CA,fabcf5197cdd7f458ac33832d3284021db2425fd6bea7a2e69b7486e8f51f9cc,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Secure Global CA,4200f5043ac8590ebb527d209ed1503029fbcbd41ca1b506ec27f15ade7dac69,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,StartCom Certification Authority G2,c7ba6567de93a798ae1faa791e712d378fae1f93c4397fea441bb7cbe6fd5995,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SwissSign Platinum CA - G2,3b222e566711e992300dc0b15ab9473dafdef8c84d0cef7d3317b4c1821d1436,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Swisscom Root CA 1,21db20123660bb2ed418205da11ee7a85a65e2bc6e55b5af7e7899c8a266d92e,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Swisscom Root CA 2,f09b122c7114f4a09bd4ea4f4a99d558b46e4c25cd81140d29c05613914c3841,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Swisscom Root EV CA 2,d95fea3ca4eedce74cd76e75fc6d1ff62c441f0fa8bc77f034b19e5db258015d,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Symantec Class 1 Public Primary Certification Authority - G6,9d190b2e314566685be8a889e27aa8c7d7ae1d8aaddba3c1ecf9d24863cd34b9,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Symantec Class 2 Public Primary Certification Authority - G6,cb627d18b58ad56dde331a30456bc65c601a4e9b18dedcea08e7daaa07815ff0,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TRUST2408 OCES Primary CA,92d8092ee77bc9208f0897dc05271894e63ef27933ae537fb983eef0eae3eec8,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TUBITAK Kamu SM SSL Kok Sertifikasi - Surum 1,46edc3689046d53a453fb3104ab80dcaec658b2660ea1629dd7e867990648716,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TWCA Global Root CA,59769007f7685d0fcd50872f9f95d5755a5b2b457d81f3692b610a98672f0e1b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TWCA Root Certification Authority,bfd88fe1101c41ae3e801bf8be56350ee9bad1a6b9bd515edc5c6d5b8711ac44,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TrustCor ECA-1,5a885db19c01d912c5759388938cafbbdf031ab2d48e91ee15589b42971d039c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TrustCor RootCert CA-1,d40e9c86cd8fe468c1776959f49ea774fa548684b6c406f3909261f4dce2575c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,TrustCor RootCert CA-2,0753e940378c1bd5e3836e395daea5cb839e5046f1bd0eae1951cf10fec7c965,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Trustwave Global Certification Authority,97552015f5ddfc3c8788c006944555408894450084f100867086bc1a2bb58dc8,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Trustwave Global ECC P256 Certification Authority,945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Trustwave Global ECC P384 Certification Authority,55903859c8c0c3ebb8759ece4e2557225ff5758bbd38ebd48276601e1bd58097,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VRK Gov. Root CA,f008733ec500dc498763cc9264c6fcea40ec22000e927d053ce9c90bfa046cb2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Class 1 Public Primary Certification Authority - G3,cbb5af185e942a2402f9eacbc0ed5bb876eea3c1223623d00447e4f3ba554b65,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Class 2 Public Primary Certification Authority - G3,92a9d9833fe1944db366e8bfae7a95b6480c2d6c6c2a1be65d4236b608fca1bb,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Class 3 Public Primary Certification Authority - G3,eb04cf5eb1f39afa762f2bb120f296cba520c1b97db1589565b81cb9a17b7244,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Class 3 Public Primary Certification Authority - G4,69ddd7ea90bb57c93e135dc85ea6fcd5480b603239bdc454fc758b2a26cf7f79,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Class 3 Public Primary Certification Authority - G5,9acfab7e43c8d880d06b262a94deeee4b4659989c3d0caf19baf6405e41ab7df,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,VeriSign Universal Root Certification Authority,2399561127a57125de8cefea610ddf2fa078b5c8067f4e828290bfb860e84b3c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,Visa Information Delivery Root CA,c57a3acbe8c06ba1988a83485bf326f2448775379849de01ca43571af357e74b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,certSIGN ROOT CA,eaa962c4fa4a6bafebe415196d351ccd888d4f53f3fa8ae6d7c466a94e6042bb,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,certSIGN ROOT CA G2,657cfe2fa73faa38462571f332a2363a46fce7020951710702cdfbb6eeda3305,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,emSign ECC Root CA - G3,86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,emSign Root CA - G1,40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,thawte Primary Root CA,8d722f81a9c113c0791df136a2966db26c950a971db46b4199f4ea54b78bfb9f,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Apple,thawte Primary Root CA - G3,4b03f45807ad70f21bfc2cae71c9fde4604c064cf5ffb686bae5dbaad7fdd34c,0,apple.yaml,2023-07-27,"iOS 16.5, iPadOS 16.5, macOS 13.5, tvOS 16.5, and watchOS 9.5"
+Google,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,AC RAIZ FNMT-RCM,ebc5570c29018c4d67b1aa127baf12f703b4611ebc17b7dab5573894179b93fa,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,ACCVRAIZ1,9a6ec012e1a7da9dbe34194d478ad7c0db1822fb071df12981496ed104384113,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Atos TrustedRoot 2011,f356bea244b7a91eb35d53ca9ad7864ace018e2d35d5f8f96ddf68a6f41aa474,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Autoridad de Certificacion Firmaprofesional CIF A62634068,04048028bf1f2864d48f9ad4d83294366a828856553f3b14303f90147f5d40ef,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,CA Disig Root R2,e23d4a036d7b70e9f595b1422079d2b91edfbb1fb651a0633eaa8a9dc5f80703,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,CFCA EV ROOT,5cc3d78e4e1d5e45547a04e6873e64f90cf9536d1ccc2ef800f355c4c5fd70fd,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,COMODO Certification Authority,0c2cd63df7806fa399ede809116b575bf87989f06518f9808c860503178baf66,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Certigna,e3b6a2db2ed7ce48842f7ac53241c7b71d54144bfb40c11f3f1d0b42f5eea12d,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Certigna Root CA,d48d3d23eedb50a459e55197601c27774b9d7b18c94d5a059511a10250b93168,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Certum Trusted Network CA 2,b676f2eddae8775cd36cb0f63cd1d4603961f49e6265ba013a2f0307b6d0b804,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Chambers of Commerce Root - 2008,063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Cybertrust Global Root,960adf0063e96356750c2965dd0a0867da0b9cbd6e77714aeafb2349ab393da3,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DST Root CA X3,0687260331a72403d909f105e69bcf0d32e1bd2493ffc6d9206d11bcd6770739,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,E-Tugra Certification Authority,b0bfd52bb0d7d9bd92bf5d4dc13da255c02c542f378365ea893911f55e55f23c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,EC-ACC,88497f01602f3154246ae28c4d5aef10f1d87ebb76626f4ae0b7f95ba7968799,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Entrust Root Certification Authority - G4,db3517d1f6732a2d5ab97c533ec70779ee3270a62fb4ac4238372460e6f01e88,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GDCA TrustAUTH R5 ROOT,bfff8fd04433487d6a8aa60c1a29767a9fc2bbb05e420f713a13b992891d3893,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GTS Root R1,2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GTS Root R2,c45d7bb08e6d67e62e4235110b564e5f78fd92ef058c840aea4e6455d7585c60,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GTS Root R3,15d5b8774619ea7d54ce1ca6d0b0c403e037a917f131e8a04e1e6b7a71babce5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GTS Root R4,71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GeoTrust Primary Certification Authority - G2,5edb7ac43b82a06a8761e8d7be4979ebf2611f7dd79bf91c1c6b566a219ed766,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Global Chambersign Root - 2008,136335439334a7698016a0d324de72284e079d7b5220bb8fbd747816eebebaca,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign,bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign,ca42dd41745fd0b81eb902362cf9d8bf719da1bd1b1efc946f5b4c99f42c1b9e,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Hellenic Academic and Research Institutions ECC RootCA 2015,44b545aa8a25e65a73ca15dc27fc36d24c1cb9953a066539b11582dc487b4833,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Hellenic Academic and Research Institutions RootCA 2011,bc104f15a48be709dca542a7e1d4b9df6f054527e802eaa92d595444258afe71,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Hellenic Academic and Research Institutions RootCA 2015,a040929a02ce53b4acf4f2ffc6981ce4496f755e6d45fe0b2a692bcd52523f36,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Hongkong Post Root CA 1,f9e67d336c51002ac054c632022d66dda2e7e3fff10ad061ed31d8bbb410cfb2,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Hongkong Post Root CA 3,5a2fc03f0c83b090bbfa40604b0988446c7636183df9846e17101a447fb8efd6,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Izenpe.com,2530cc8e98321502bad96f9b1fba1b099e2d299e0f4548bb914f363bc0d4531f,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Microsec e-Szigno Root CA 2009,3c5f81fea5fab82c64bfa2eaecafcde8e077fc8620a7cae537163df36edbf378,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Microsoft ECC Root Certificate Authority 2017,358df39d764af9e1b766e9c972df352ee15cfac227af6ad1d70e8e4a6edcba02,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Microsoft RSA Root Certificate Authority 2017,c741f70f4b2a8d88bf2e71c14122ef53ef10eba0cfa5e64cfa20f418853073e0,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,NAVER Global Root Certification Authority,88f438dcf8ffd1fa8f429115ffe5f82ae1e06e0c70c375faad717b34a49e7265,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,NetLock Arany (Class Gold) Főtanúsítvány,6c61dac3a2def031506be036d2a6fe401994fbd13df9c8d466599274c446ec98,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Network Solutions Certificate Authority,15f0ba00a3ac7af3ac884c072b1011a077bd77c097f40164b2f8598abd83860c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,OISTE WISeKey Global Root GB CA,6b9c08e86eb0f767cfad65cd98b62149e5494a67f5845e7bd1ed019f27b86bd6,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,OISTE WISeKey Global Root GC CA,8560f91c3624daba9570b5fea0dbe36ff11a8323be9486854fb3f34a5571198d,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,QuoVadis Root Certification Authority,a45ede3bbbf09c8ae15c72efc07268d693a21c996fd51e67ca079460fd6d8873,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SSL.com EV Root Certification Authority ECC,22a2c1f7bded704cc1e701b5f408c310880fe956b5de2a4a44f99c873a25a7c8,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SSL.com EV Root Certification Authority RSA R2,2e7bf16cc22485a7bbe2aa8696750761b0ae39be3b2fe9d0cc6d4ef73491425c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SSL.com Root Certification Authority ECC,3417bb06cc6007da1b961c920b8ab4ce3fad820e4aa30b9acbc4a74ebdcebc65,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SSL.com Root Certification Authority RSA,85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SZAFIR ROOT CA2,a1339d33281a0b56e557d3d32b1ce7f9367eb094bd5fa72a7e5004c8ded7cafe,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Secure Global CA,4200f5043ac8590ebb527d209ed1503029fbcbd41ca1b506ec27f15ade7dac69,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SecureSign RootCA11,bf0feefb9e3a581ad5f9e9db7589985743d261085c4d314f6f5d7259aa421612,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Sonera Class2 CA,7908b40314c138100b518d0735807ffbfcf8518a0095337105ba386b153dd927,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Staat der Nederlanden EV Root CA,4d2491414cfe956746ec4cefa6cf6f72e28a1329432f9d8a907ac4cb5dadc15a,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Staat der Nederlanden Root CA - G3,3c4fb0b95ab8b30032f432b86f535fe172c185d0fd39865837cf36187fa6f428,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TUBITAK Kamu SM SSL Kok Sertifikasi - Surum 1,46edc3689046d53a453fb3104ab80dcaec658b2660ea1629dd7e867990648716,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TWCA Global Root CA,59769007f7685d0fcd50872f9f95d5755a5b2b457d81f3692b610a98672f0e1b,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TWCA Root Certification Authority,bfd88fe1101c41ae3e801bf8be56350ee9bad1a6b9bd515edc5c6d5b8711ac44,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TrustCor ECA-1,5a885db19c01d912c5759388938cafbbdf031ab2d48e91ee15589b42971d039c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TrustCor RootCert CA-1,d40e9c86cd8fe468c1776959f49ea774fa548684b6c406f3909261f4dce2575c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,TrustCor RootCert CA-2,0753e940378c1bd5e3836e395daea5cb839e5046f1bd0eae1951cf10fec7c965,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Trustis FPS Root CA,c1b48299aba5208fe9630ace55ca68a03eda5a519c8802a0d3a673be8f8e557d,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Trustwave Global Certification Authority,97552015f5ddfc3c8788c006944555408894450084f100867086bc1a2bb58dc8,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Trustwave Global ECC P256 Certification Authority,945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,Trustwave Global ECC P384 Certification Authority,55903859c8c0c3ebb8759ece4e2557225ff5758bbd38ebd48276601e1bd58097,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,UCA Extended Validation Root,d43af9b35473755c9684fc06d7d8cb70ee5c28e773fb294eb41ee71722924d24,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,UCA Global G2 Root,9bea11c976fe014764c1be56a6f914b5a560317abd9988393382e5161aa0493c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,VeriSign Universal Root Certification Authority,2399561127a57125de8cefea610ddf2fa078b5c8067f4e828290bfb860e84b3c,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,certSIGN ROOT CA,eaa962c4fa4a6bafebe415196d351ccd888d4f53f3fa8ae6d7c466a94e6042bb,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,certSIGN ROOT CA G2,657cfe2fa73faa38462571f332a2363a46fce7020951710702cdfbb6eeda3305,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,e-Szigno Root CA 2017,beb00b30839b9bc32c32e4447905950641f26421b15ed089198b518ae2ea1b99,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,emSign ECC Root CA - C3,bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,emSign ECC Root CA - G3,86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,emSign Root CA - C1,125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Google,emSign Root CA - G1,40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367,0,google_aosp.yaml,2022-10-16,13.0.0_r9
+Microsoft,A-Trust-Root-07,8ac552ad577e37ad2c6808d72aa331d6a96b4b3febff34ce9bc0578e08055ec3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AC RAIZ FNMT-RCM,ebc5570c29018c4d67b1aa127baf12f703b4611ebc17b7dab5573894179b93fa,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AC RAIZ FNMT-RCM SERVIDORES SEGUROS,554153b13d2cf9ddb753bfbe1a4e0ae08d0aa4187058fe60a2b862b2e4b87bcb,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AC Raíz Certicámara S.A.,d2a90e5d35cac4d41f7d44ce66aff885e1815fb339185853a87e66c05c9bef1e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ACA ROOT,97f654859cbde586fd90311e82ec7902c238cba0d6e529564c9c88f44895ec50,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ACCVRAIZ1,9a6ec012e1a7da9dbe34194d478ad7c0db1822fb071df12981496ed104384113,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ANCERT Certificados CGN V2,f4336bc2ac75950beccf1c1f2f9da6dddafd1f41161ca71f59c76889bd474033,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ANCERT Certificados Notariales V2,4be8b5a1c76c6aead0611918fccf9dbd398b67fb12294758bdf994d0f9682f60,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Atos TrustedRoot 2011,f356bea244b7a91eb35d53ca9ad7864ace018e2d35d5f8f96ddf68a6f41aa474,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Australian Defence Public Root CA,209e956af04df3996507c887d356230d6eb49fdbdd2d8a058ff50b8f80f690aa,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridad de Certificacion Firmaprofesional CIF A62634068,04048028bf1f2864d48f9ad4d83294366a828856553f3b14303f90147f5d40ef,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridad de Certificacion Firmaprofesional CIF A62634068,57de0583efd2b26e0361da99da9df4648def7ee8441c3b728afa9bcde0f9b26a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridade Certificadora Raiz Brasileira v1,cbd8ed38d4a2d677d453d70dd8890af4f6374cba6299943f1ab3a6936c6fd795,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridade Certificadora Raiz Brasileira v10,6e0bff069a26994c15de2c4888cc54af84882e5495b7fbf66be9ccffec7489f6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridade Certificadora Raiz Brasileira v2,fb47d92a9909fd4fa9bec02737543e1f3514ced747407a8d9cfa397b0915067c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Autoridade Certificadora Raiz Brasileira v5,caa53fc6091c6951887c976e378f6ef89aa6377c55d97b6475422b71ed7e9b17,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,BYTE Root Certification Authority 001,39ae2e6f304a6236bdf9066718ddc69e51af5ed05a63f2ee8d80ca1d1cc8fe4f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CA Disig Root R2,e23d4a036d7b70e9f595b1422079d2b91edfbb1fb651a0633eaa8a9dc5f80703,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CAEDICOM Root,1501f89c5c4dcf36cf588a17c9fd7cfceb9ee01e8729be355e25de80eb6284b4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CCA India 2014,60109bc6c38328598a112c7a25e38b0f23e5a7511cb815fb64e0c4ff05db7df7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CCA India 2015 SPL,c34c5df53080078ffe45b21a7f600469917204f4f0293f1d7209393e5265c04f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CCA India 2022,9a3fd3176798e842ddcb12c262f11cfacca70a8b84c6ea6fda30842a95a94cd8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CFCA EV ROOT,5cc3d78e4e1d5e45547a04e6873e64f90cf9536d1ccc2ef800f355c4c5fd70fd,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CFCA Identity CA,ffb85c26308a961351249ea641f659d49f639e91daed9c92d046ccdcecc93d2f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,CHAMBERS OF COMMERCE ROOT - 2016,04f1bec36951bc1454a904ce32890c5da3cde1356b7900f6e62dfa2041ebad51,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,COMODO Certification Authority,1a0d20445de5ba1862d19ef880858cbce50102b36e8f0a040c3c69e74522fe6e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Carillon PKI Services G2 Root CA 1,ee0ec4a0b5e6ecb865f49689b50e3de38d4fd924a4041c0c2a62636db0b6b31d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certigna,e3b6a2db2ed7ce48842f7ac53241c7b71d54144bfb40c11f3f1d0b42f5eea12d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certigna Root CA,d48d3d23eedb50a459e55197601c27774b9d7b18c94d5a059511a10250b93168,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certinomis - Root CA,2a99f5bc1174b73cbb1d620884e01c34e51ccb3978da125f0e33268883bf4158,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certum CA,d8e0febc1db2e38d00940f37d27d41344d993e734b99d5656d9778d4d8143624,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certum EC-384 CA,6b328085625318aa50d173c98d8bda09d57e27413d114cf787a0f5d06c030cf6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certum Trusted Network CA 2,b676f2eddae8775cd36cb0f63cd1d4603961f49e6265ba013a2f0307b6d0b804,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Certum Trusted Root CA,fe7696573855773e37a95e7ad4d9cc96c30157c15d31765ba9b15704e1ae78fd,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Chambers of Commerce Root,0c258a12a5674aef25f28ba7dcfaeceea348e541e6f5cc4ee63b71b361606ac3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Chambers of Commerce Root - 2008,063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ComSign Global Root CA,2605875afcc176b2d66dd66a995d7f8d5ebb86ce120d0e7e9e7c6ef294a27d4c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Cybertrust iTrust Root Certification Authority,e90dbeb2d360cc6f98994eefc68c4147f2dfd9c68a3bf063c6a971f3e11baf4e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,D-TRUST Root CA 3 2013,a1a86d04121eb87f027c66f53303c28e5739f943fc84b38ad6af009035dd9457,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DVV Gov. Root CA - G3 ECC,5546a52504fba74f61ffd4890067529ade3b9c9d07e502592831ccda9b369fd3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DVV Gov. Root CA - G3 RSA,d3ed3fc40ad26b52e001e1e18f4b9449529deb75a81d5eb680d7b62db23ba96d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert CS ECC P384 Root G5,26c56ad2208d1e9b152f66853bf4797cbeb7552c1f3f477251e8cb1ae7e797bf,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert CS RSA4096 Root G5,7353b6d6c2d6da4247773f3f07d075decb5134212bead0928ef1f46115260941,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Client ECC P384 Root G5,cd851c5c25467c0095a43927d0b2292d932975e84dce4c5e794542c6574c3aa4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Client RSA4096 Root G5,3af21466920fa91fa31f4331e445c16be2330024bfd2c239c0d85ab530714766,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert ECC P384 Root G5,c1468cf2254e6004b24696aba209d1a30ba6e2dff68a9a4e32c6ab414f90c8d9,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert RSA4096 Root G5,e46a392204a8dca342a71c1ca9a60c9185b9a930370120c3b9c7e3856f0d8f3b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert SMIME ECC P384 Root G5,e8e8176536a60cc2c4e10187c3befca20ef263497018f566d5bea0f94d0c111b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert SMIME RSA4096 Root G5,90370d3efa88bf58c30105ba25104a358460a7fa52dfc2011df233a0f417912a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert TLS ECC P384 Root G5,018e13f0772532cf809bd1b17281867283fc48c6e13be9c69812854a490c1b05,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert TLS RSA4096 Root G5,371a00dc0533b3721a7eeb40e8419e70799d2b0a0f2c1d80693165f7cec4ad75,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,E-Tugra Certification Authority,b0bfd52bb0d7d9bd92bf5d4dc13da255c02c542f378365ea893911f55e55f23c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,E-Tugra Global Root CA ECC v3,873f4685fa7f563625252e6d36bcd7f16fc24951f264e47e1b954f4908cdca13,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,E-Tugra Global Root CA RSA v3,ef66b0b10a3cdb9f2e3648c76bd2af18ead2bfe6f117655e28c4060da1a3f4c2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,EC-ACC,88497f01602f3154246ae28c4d5aef10f1d87ebb76626f4ae0b7f95ba7968799,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Echoworx Root CA2,6639d13cab85df1ad9a23c443b3a60901e2b138d456fa71183578108884ec6bf,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust Code Signing Root Certification Authority - CSBR1,b80847fda453bf6ed876ca7bc046a2481909e15b6ed376e665e7ad09f3864e71,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust Root Certification Authority - G4,db3517d1f6732a2d5ab97c533ec70779ee3270a62fb4ac4238372460e6f01e88,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,FNMT Clase 2 CA,62b9267266212832a8e22dab933d91c7011274acf71703f9cc97833751a6e94f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Fina Root CA,5ab4fcdb180b5b6af0d262a2375a2c77d25602015d96648756611e2e78c53ad3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Főtanúsítványkiadó - Kormányzati Hitelesítés Szolgáltató,c2157309d9aee17bf34f4df5e88dbaeba57e0361eb814cbc239f4d54d329a38d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GDCA TrustAUTH R5 ROOT,bfff8fd04433487d6a8aa60c1a29767a9fc2bbb05e420f713a13b992891d3893,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GLOBAL CHAMBERSIGN ROOT - 2016,c1d80ce474a51128b77e794a98aa2d62a0225da3f419e5c7ed73dfbf660e7109,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GLOBALTRUST,5e3571f33f45a7df1537a68b5ffb9e036af9d2f5bc4c9717130dc43d7175aac7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GLOBALTRUST 2015,416b1f9e84e74c1d19b23d8d7191c6ad81246e641601f599132729f507beb3cc,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GLOBALTRUST 2020,9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GPKIRootCA1,407c276bead2e4af0661ef6697341dec0a1f9434e4eafb2d3d32a90549d9de4a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GTS Root R1,2a575471e31340bc21581cbd2cf13e158463203ece94bcf9d3cc196bf09a5472,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GTS Root R2,c45d7bb08e6d67e62e4235110b564e5f78fd92ef058c840aea4e6455d7585c60,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GTS Root R3,15d5b8774619ea7d54ce1ca6d0b0c403e037a917f131e8a04e1e6b7a71babce5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GTS Root R4,71cca5391f9e794b04802530b363e121da8a3043bb26662fea4dca7fc951a4bd,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Global Chambersign Root - 2008,136335439334a7698016a0d324de72284e079d7b5220bb8fbd747816eebebaca,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign,bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Client Authentication Root E45,8b0f0faa2c00fe0532a8a54e7bc5fd139c1922c4f10f0b16e10fb8be1a634964,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Client Authentication Root R45,165c7e810bd37c1d57ce9849accd500e5cb01eea37dc550db07e598aad2474a8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Code Signing Root E45,26c6c5fd4928fd57a8a4c5724fdd279745869c60c338e262ffe901c31bd1db2b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Code Signing Root R45,7b9d553e1c92cb6e8803e137f4f287d4363757f5d44b37d52f9fca22fb97df86,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Document Signing Root E45,f86973bdd0514735e10c1190d0345bf89c77e1c4adbd3f65963b803fd3c9e1ff,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Document Signing Root R45,38be6c7eeb4547d82b9287f243af32a9deeb5dc5c9a87a0056f938d91b456a5a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Root E46,cbb9c44d84b8043e1050ea31a69f514955d7bfd2e2c6b49301019ad61d9f5058,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Root R46,4fa3126d8d3a11d1c4855a4f807cbad6cf919d3a5a88b03bea2c6372d93c40c9,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Secure Mail Root E45,5cbf6fb81fd417ea4128cd6f8172a3c9402094f74ab2ed3a06b4405d04f30b19,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Secure Mail Root R45,319af0a7729e6f89269c131ea6a3a16fcd86389fdcab3c47a4a675c161a3f974,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,GlobalSign Timestamping Root R45,2bcbbfd66282c680491c8cd7735fdbbab7a8079b127bec60c535976834399af7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA Client ECC Root CA 2021,8dd4b5373cb0de36769c12339280d82746b3aa6cd426e797a31babe4279cf00b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA Client RSA Root CA 2021,1be7abe30686b16348afd1c61b6866a0ea7f4821e67d5e8af937cf8011bc750d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA Code Signing ECC Root CA 2021,794e774638ce7b3cf05ebc8967cf47315316c351dc26387476e0c099c2ed47cc,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA Code Signing RSA Root CA 2021,c40ebdcd75a90e4b7496abb23e789a48e33c03284f75d95130575ae6860ae13c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA TLS ECC Root CA 2021,3f99cc474acfce4dfed58794665e478d1547739f2e780f1bb4ca9b133097d401,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HARICA TLS RSA Root CA 2021,d95d0e8eda79525bf9beb11b14d2100d3294985f0c62d9fabd9cd999eccb7b1d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Halcom Root Certificate Authority,d7ba3f4ff8ad05633451470dda3378a3491b90005e5c687d2b68d53647cfdd66,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hellenic Academic and Research Institutions ECC RootCA 2015,44b545aa8a25e65a73ca15dc27fc36d24c1cb9953a066539b11582dc487b4833,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hellenic Academic and Research Institutions RootCA 2011,bc104f15a48be709dca542a7e1d4b9df6f054527e802eaa92d595444258afe71,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hellenic Academic and Research Institutions RootCA 2015,a040929a02ce53b4acf4f2ffc6981ce4496f755e6d45fe0b2a692bcd52523f36,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,HiPKI Root CA - G1,f015ce3cc239bfef064be9f1d2c417e1a0264a0a94be1f0c8d121864eb6949cc,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hongkong Post Root CA 1,f9e67d336c51002ac054c632022d66dda2e7e3fff10ad061ed31d8bbb410cfb2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hongkong Post Root CA 2,3945e08a8d4a0554b7605a7b355b10188e3ef842c76a805c54e3657c4d041aaa,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hongkong Post Root CA 3,5a2fc03f0c83b090bbfa40604b0988446c7636183df9846e17101a447fb8efd6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Hotspot 2.0 Trust Root CA - 03,a3cc68595dfe7e86d8ad1772a8b5284add54ace3b8a798df47bccafb1fdb84df,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,I.CA Root CA/ECC 05/2022,3808ce3e961ca532682ffb8708b544e8f175aa065601a45902df92128fc38532,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,I.CA Root CA/ECC 12/2016,b8692148ff49c3799fa2347ae28bcc5289623512b67dc19170452ade24ba51d5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,I.CA Root CA/RSA,d3d607a9ff24a19523b6da9d2c649446f8788cb96d9fd130972e120c13677730,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,I.CA Root CA/RSA 05/2022,d279c01a12e8dd9a6230e459faa447ceb336998477338c2ee4135c96737418eb,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,I.CA TLS Root CA/RSA 05/2022,f9a17a00e5c294ba9614a715819af57f3fd48cc413453fbb8a5fc7e97964e2bc,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ISRG Root X2,69729b8e15a86efc177a57afb7171dfc64add28c2fca8cf1507e34453ccb1470,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Izenpe.com,2530cc8e98321502bad96f9b1fba1b099e2d299e0f4548bb914f363bc0d4531f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,LAWtrust Root Certification Authority 2048,9b14e8f5f6ea167666e76dcd6becc190861d5e8970b99a9470f0231236049704,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,MULTICERT Root Certification Authority 01,604d32d036895aed3bfefaeb727c009ec0f2b3cdfa42a1c71730e6a72c3be9d4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsec e-Szigno Root CA 2009,3c5f81fea5fab82c64bfa2eaecafcde8e077fc8620a7cae537163df36edbf378,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft ECC Product Root Certificate Authority 2018,caca93b9d23d2b6fa76e8b8471931e0df3ec6f63af3cdbb936c41954a1872326,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft ECC Root Certificate Authority 2017,358df39d764af9e1b766e9c972df352ee15cfac227af6ad1d70e8e4a6edcba02,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft ECC TS Root Certificate Authority 2018,3fd4be8baad2f26e1bde06c7584bb720dd1a972d111f5a4999bc44b08fb4960d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft Identity Verification Root Certificate Authority 2020,5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft RSA Root Certificate Authority 2017,c741f70f4b2a8d88bf2e71c14122ef53ef10eba0cfa5e64cfa20f418853073e0,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft Root Certificate Authority 2010,df545bf919a2439c36983b54cdfc903dfa4f37d3996d8d84b4c31eec6f3c163e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft Root Certificate Authority 2011,847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Microsoft Time Stamp Root Certificate Authority 2014,65af95f4be86847344634282f941b2e605063ef0c8542f014ca088d182109e4f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,NAVER Global Root Certification Authority,88f438dcf8ffd1fa8f429115ffe5f82ae1e06e0c70c375faad717b34a49e7265,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,NetLock Arany (Class Gold) Főtanúsítvány,6c61dac3a2def031506be036d2a6fe401994fbd13df9c8d466599274c446ec98,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,NetLock Platina (Class Platinum) Főtanúsítvány,eb7e05aa58e7bd328a282bf8867033f3c035342b516ee85c01673dffffbbfe58,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Netrust Root CA 2,65353833cf234c79562164f90849c0d104dbabf8ee41064d83e8cbe03ba1c5a5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Notarius Root Certificate Authority,aaa15bddb1c924ad7a7f22f89e5cd3e2c61407a064e011b7cf4cb618716449a4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Notarius Root Certificate Authority,c7b8948feccaace5b509a343f38d0301d07901885604b3f267270e1ebbef0fe7,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,OATI WebCARES Root CA,7a77c6c61eeeb9aa65c4ea410d65d895b26a81123283009db104b48de80b2479,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,OISTE WISeKey Global Root GA CA,41c923866ab4cad6b7ad578081582e020797a6cbdf4fff78ce8396b38937d7f5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,OISTE WISeKey Global Root GB CA,6b9c08e86eb0f767cfad65cd98b62149e5494a67f5845e7bd1ed019f27b86bd6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,OISTE WISeKey Global Root GC CA,8560f91c3624daba9570b5fea0dbe36ff11a8323be9486854fb3f34a5571198d,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,PostSignum Root QCA 2,ad016f958050e0e7e46fae7dcc50197ed8e3ff0a4b262e5ddcdb3edddc7d6578,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,PostSignum Root QCA 4,ac7f7862e685c7a7d9826a58ea32d183d4893fcc8f8fd6d900c9769a987e77f0,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SI-TRUST Root,fad540811afae0dc767cdf6572a088fa3ce8493dd82b3b869a67d10aab4e8124,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SSL.com EV Root Certification Authority ECC,22a2c1f7bded704cc1e701b5f408c310880fe956b5de2a4a44f99c873a25a7c8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SSL.com EV Root Certification Authority RSA R2,2e7bf16cc22485a7bbe2aa8696750761b0ae39be3b2fe9d0cc6d4ef73491425c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SSL.com Root Certification Authority ECC,3417bb06cc6007da1b961c920b8ab4ce3fad820e4aa30b9acbc4a74ebdcebc65,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SSL.com Root Certification Authority RSA,85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SZAFIR ROOT CA2,a1339d33281a0b56e557d3d32b1ce7f9367eb094bd5fa72a7e5004c8ded7cafe,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Saudi National Root CA,34bb34e14faed0d3392f2fc441c0ecd5fd88ad88118df2d1ba76cdec1eea10b8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Document Signing Root E46,01a1a03e1f3dd7ed3ccadae4d668b4446065ddf3b2dcf05d1daffdb2591b3838,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Document Signing Root R46,43a61038597c31f4e7d75deeb831e38462d968308c68b5a078f719139735da89,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Email Protection Root E46,22d9599234d60f1d4bc7c7e96f43fa555b07301fd475175089dafb8c25e477b3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Email Protection Root R46,d5917a7791eb7cf20a2e57eb98284a67b28a57e89182da53d546678c9fde2b4f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Server Authentication Root E46,c90f26f0fb1b4018b22227519b5ca2b53e2ca5b3be5cf18efe1bef47380c5383,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Server Authentication Root R46,7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Time Stamping Root E46,e44ddb7952261f15005cd60c1d0c38c18cbfd17c273a31f8ed4c8f53e2685f32,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Sectigo Public Time Stamping Root R46,4941b001b8a97e961b7817c9d9e960ec4b056bfc915a8c1aabf6ef6b3ac046a5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Secure Global CA,4200f5043ac8590ebb527d209ed1503029fbcbd41ca1b506ec27f15ade7dac69,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SecureSign Root CA12,3f034bb5704d44b2d08545a02057de93ebf3905fce721acbc730c06ddaee904e,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SecureSign Root CA14,4b009c1034494f9ab56bba3ba1d62731fc4d20d8955adcec10a925607261e338,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SecureSign Root CA15,e778f0f095fe843729cd1a0082179e5314a9c291442805e1fb1d8fb6b8886c3a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SecureSign RootCA11,bf0feefb9e3a581ad5f9e9db7589985743d261085c4d314f6f5d7259aa421612,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Security Communication ECC RootCA1,e74fbda55bd564c473a36b441aa799c8a68e077440e8288b9fa1e50e4bbaca11,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Security Communication RootCA3,24a55c2ab051442d0617766541239a4ad032d7c55175aa34ffde2fbc4f5c5294,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Staat der Nederlanden EV Root CA,4d2491414cfe956746ec4cefa6cf6f72e28a1329432f9d8a907ac4cb5dadc15a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Staat der Nederlanden Root CA - G3,3c4fb0b95ab8b30032f432b86f535fe172c185d0fd39865837cf36187fa6f428,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Swedish Government Root Authority v3,8f9adb6d895dab5adf5c3d3fab83927be0fb64ef82485c62280d584e8bd55d22,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Swiss Government Root CA I,6ec6614e9a8efd47d6318ffdfd0bf65b493a141f77c38d0b319be1bbbc053dd2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Symantec Class 1 Public Primary Certification Authority - G6,9d190b2e314566685be8a889e27aa8c7d7ae1d8aaddba3c1ecf9d24863cd34b9,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Symantec Class 2 Public Primary Certification Authority - G6,cb627d18b58ad56dde331a30456bc65c601a4e9b18dedcea08e7daaa07815ff0,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TRUST2408 OCES Primary CA,92d8092ee77bc9208f0897dc05271894e63ef27933ae537fb983eef0eae3eec8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TUBITAK Kamu SM SSL Kok Sertifikasi - Surum 1,46edc3689046d53a453fb3104ab80dcaec658b2660ea1629dd7e867990648716,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TWCA Global Root CA,59769007f7685d0fcd50872f9f95d5755a5b2b457d81f3692b610a98672f0e1b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TWCA Root Certification Authority,bfd88fe1101c41ae3e801bf8be56350ee9bad1a6b9bd515edc5c6d5b8711ac44,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Telia Root CA v2,242b69742fcb1e5b2abf98898b94572187544e5b4d9911786573621f6a74b82c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Thailand National Root Certification Authority - G1,2a8da2f8d23e0cd3b5871ecfb0f42276ca73230667f474eede71c5ee32cc3ec6,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TrustFactory Client Root Certificate Authority,92c4db06c42a130d663574d7741b7f93c806fd6714dce890e84b568fae86e64c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Trustwave Global Certification Authority,97552015f5ddfc3c8788c006944555408894450084f100867086bc1a2bb58dc8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Trustwave Global ECC P256 Certification Authority,945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Trustwave Global ECC P384 Certification Authority,55903859c8c0c3ebb8759ece4e2557225ff5758bbd38ebd48276601e1bd58097,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,TunTrust Root CA,2e44102ab58cb85419451c8e19d9acf3662cafbc614b6a53960a30f7d0e2eb41,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,UCA Extended Validation Root,d43af9b35473755c9684fc06d7d8cb70ee5c28e773fb294eb41ee71722924d24,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,UCA Global G2 Root,9bea11c976fe014764c1be56a6f914b5a560317abd9988393382e5161aa0493c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,VRK Gov. Root CA,f008733ec500dc498763cc9264c6fcea40ec22000e927d053ce9c90bfa046cb2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,VRK Gov. Root CA - G2,34ff2a4409dc1383e9f8966e8adfe5719eba373fd0ad5e2f49f90ee07cf5d4c1,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,VeriSign Class 1 Public Primary Certification Authority - G3,cbb5af185e942a2402f9eacbc0ed5bb876eea3c1223623d00447e4f3ba554b65,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,VeriSign Class 2 Public Primary Certification Authority - G3,92a9d9833fe1944db366e8bfae7a95b6480c2d6c6c2a1be65d4236b608fca1bb,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,VeriSign Universal Root Certification Authority,2399561127a57125de8cefea610ddf2fa078b5c8067f4e828290bfb860e84b3c,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Verizon Global Root CA,68ad50909b04363c605ef13581a939ff2c96372e3f12325b0a6861e1d59f6603,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Visa Information Delivery Root CA,c57a3acbe8c06ba1988a83485bf326f2448775379849de01ca43571af357e74b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Visa Public ECC Root CA,e6be68ce06fe0da0c140f1aeb00b67b636c5eea9422088929362375ce086db39,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,Visa Public RSA Root CA,07cd9aa9064a9b94c6aef8fb784c1bbc1beda08acbe86878d781a39167626cf8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ZETES TSP ROOT CA 001,016e1dcd5f78841bbebbae9ddea08c8d7ec54e698e95bb778ecdd1e10d8bf4f9,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,certSIGN ROOT CA,eaa962c4fa4a6bafebe415196d351ccd888d4f53f3fa8ae6d7c466a94e6042bb,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,certSIGN ROOT CA G2,657cfe2fa73faa38462571f332a2363a46fce7020951710702cdfbb6eeda3305,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,e-Szigno Root CA 2017,beb00b30839b9bc32c32e4447905950641f26421b15ed089198b518ae2ea1b99,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ePKI Root Certification Authority - G2,1e51942b84fd467bf77d1c89da241c04254dc8f3ef4c22451fe7a89978bdcd4f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,ePKI Root Certification Authority - G4,19a2fa09332c6d8eac1393d5f30371dd8b4dd687b0e1e50a6b48ae762caba2b5,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,eSignTrust Root Certification Authority (G03),0e30d04a94dcc423e26fdc4c24afcf4923bd80d83b661b06a2f5856361560407,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign ECC Root CA - C3,bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign ECC Root CA - G3,86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign Root CA - C1,125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign Root CA - C2,46cd083b47e80402028df493960ea19c85fe851950d5165f1c7da4faa951e2f8,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign Root CA - G1,40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367,0,microsoft_windows.yaml,2023-06-11,
+Microsoft,emSign Root CA - G2,1aa0c2709e831bd6e3b5129a00ba41f7eeef020872f1e6504bf0f6c3f24f3af3,0,microsoft_windows.yaml,2023-06-11,
+Mozilla,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AC RAIZ FNMT-RCM,ebc5570c29018c4d67b1aa127baf12f703b4611ebc17b7dab5573894179b93fa,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AC RAIZ FNMT-RCM SERVIDORES SEGUROS,554153b13d2cf9ddb753bfbe1a4e0ae08d0aa4187058fe60a2b862b2e4b87bcb,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,ACCVRAIZ1,9a6ec012e1a7da9dbe34194d478ad7c0db1822fb071df12981496ed104384113,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,ANF Secure Server Root CA,fb8fec759169b9106b1e511644c618c51304373f6c0643088d8beffd1b997599,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Atos TrustedRoot 2011,f356bea244b7a91eb35d53ca9ad7864ace018e2d35d5f8f96ddf68a6f41aa474,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Atos TrustedRoot Root CA ECC TLS 2021,b2fae53e14ccd7ab9212064701ae279c1d8988facb775fa8a008914e663988a8,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Atos TrustedRoot Root CA RSA TLS 2021,81a9088ea59fb364c548a6f85559099b6f0405efbf18e5324ec9f457ba00112f,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Autoridad de Certificacion Firmaprofesional CIF A62634068,04048028bf1f2864d48f9ad4d83294366a828856553f3b14303f90147f5d40ef,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Autoridad de Certificacion Firmaprofesional CIF A62634068,57de0583efd2b26e0361da99da9df4648def7ee8441c3b728afa9bcde0f9b26a,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,BJCA Global Root CA1,f3896f88fe7c0a882766a7fa6ad2749fb57a7f3e98fb769c1fa7b09c2c44d5ae,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,BJCA Global Root CA2,574df6931e278039667b720afdc1600fc27eb66dd3092979fb73856487212882,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,CA Disig Root R2,e23d4a036d7b70e9f595b1422079d2b91edfbb1fb651a0633eaa8a9dc5f80703,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,CFCA EV ROOT,5cc3d78e4e1d5e45547a04e6873e64f90cf9536d1ccc2ef800f355c4c5fd70fd,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,COMODO Certification Authority,0c2cd63df7806fa399ede809116b575bf87989f06518f9808c860503178baf66,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certainly Root E1,b4585f22e4ac756a4e8612a1361c5d9d031a93fd84febb778fa3068b0fc42dc2,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certainly Root R1,77b82cd8644c4305f7acc5cb156b45675004033d51c60c6202a8e0c33467d3a0,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certigna,e3b6a2db2ed7ce48842f7ac53241c7b71d54144bfb40c11f3f1d0b42f5eea12d,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certigna Root CA,d48d3d23eedb50a459e55197601c27774b9d7b18c94d5a059511a10250b93168,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certum EC-384 CA,6b328085625318aa50d173c98d8bda09d57e27413d114cf787a0f5d06c030cf6,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certum Trusted Network CA 2,b676f2eddae8775cd36cb0f63cd1d4603961f49e6265ba013a2f0307b6d0b804,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Certum Trusted Root CA,fe7696573855773e37a95e7ad4d9cc96c30157c15d31765ba9b15704e1ae78fd,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,D-TRUST BR Root CA 1 2020,e59aaa816009c22bff5b25bad37df306f049797c1f81d85ab089e657bd8f0044,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,D-TRUST EV Root CA 1 2020,08170d1aa36453901a2f959245e347db0c8d37abaabc56b81aa100dc958970db,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert TLS ECC P384 Root G5,018e13f0772532cf809bd1b17281867283fc48c6e13be9c69812854a490c1b05,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert TLS RSA4096 Root G5,371a00dc0533b3721a7eeb40e8419e70799d2b0a0f2c1d80693165f7cec4ad75,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Entrust Root Certification Authority - G4,db3517d1f6732a2d5ab97c533ec70779ee3270a62fb4ac4238372460e6f01e88,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GDCA TrustAUTH R5 ROOT,bfff8fd04433487d6a8aa60c1a29767a9fc2bbb05e420f713a13b992891d3893,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GLOBALTRUST 2020,9a296a5182d1d451a2e37f439b74daafa267523329f90f9a0d2007c334e23c9a,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GTS Root R1,d947432abde7b7fa90fc2e6b59101b1280e0e1c7e4e40fa3c6887fff57a7f4cf,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GTS Root R2,8d25cd97229dbf70356bda4eb3cc734031e24cf00fafcfd32dc76eb5841c7ea8,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GTS Root R3,34d8a73ee208d9bcdb0d956520934b4e40e69482596e8b6f73c8426b010a6f48,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GTS Root R4,349dfa4058c5e263123b398ae795573c4e1313c83fe68f93556cd5e8031b3c7d,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign,b085d70b964f191a73e4af0d54ae7a0e07aafdaf9b71dd0862138ab7325a24a2,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign Root E46,cbb9c44d84b8043e1050ea31a69f514955d7bfd2e2c6b49301019ad61d9f5058,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,GlobalSign Root R46,4fa3126d8d3a11d1c4855a4f807cbad6cf919d3a5a88b03bea2c6372d93c40c9,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,HARICA TLS ECC Root CA 2021,3f99cc474acfce4dfed58794665e478d1547739f2e780f1bb4ca9b133097d401,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,HARICA TLS RSA Root CA 2021,d95d0e8eda79525bf9beb11b14d2100d3294985f0c62d9fabd9cd999eccb7b1d,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Hellenic Academic and Research Institutions ECC RootCA 2015,44b545aa8a25e65a73ca15dc27fc36d24c1cb9953a066539b11582dc487b4833,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Hellenic Academic and Research Institutions RootCA 2015,a040929a02ce53b4acf4f2ffc6981ce4496f755e6d45fe0b2a692bcd52523f36,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,HiPKI Root CA - G1,f015ce3cc239bfef064be9f1d2c417e1a0264a0a94be1f0c8d121864eb6949cc,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Hongkong Post Root CA 3,5a2fc03f0c83b090bbfa40604b0988446c7636183df9846e17101a447fb8efd6,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,ISRG Root X2,69729b8e15a86efc177a57afb7171dfc64add28c2fca8cf1507e34453ccb1470,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Izenpe.com,2530cc8e98321502bad96f9b1fba1b099e2d299e0f4548bb914f363bc0d4531f,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Microsec e-Szigno Root CA 2009,3c5f81fea5fab82c64bfa2eaecafcde8e077fc8620a7cae537163df36edbf378,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Microsoft ECC Root Certificate Authority 2017,358df39d764af9e1b766e9c972df352ee15cfac227af6ad1d70e8e4a6edcba02,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Microsoft RSA Root Certificate Authority 2017,c741f70f4b2a8d88bf2e71c14122ef53ef10eba0cfa5e64cfa20f418853073e0,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,NAVER Global Root Certification Authority,88f438dcf8ffd1fa8f429115ffe5f82ae1e06e0c70c375faad717b34a49e7265,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,NetLock Arany (Class Gold) Főtanúsítvány,6c61dac3a2def031506be036d2a6fe401994fbd13df9c8d466599274c446ec98,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,OISTE WISeKey Global Root GB CA,6b9c08e86eb0f767cfad65cd98b62149e5494a67f5845e7bd1ed019f27b86bd6,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,OISTE WISeKey Global Root GC CA,8560f91c3624daba9570b5fea0dbe36ff11a8323be9486854fb3f34a5571198d,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com EV Root Certification Authority ECC,22a2c1f7bded704cc1e701b5f408c310880fe956b5de2a4a44f99c873a25a7c8,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com EV Root Certification Authority RSA R2,2e7bf16cc22485a7bbe2aa8696750761b0ae39be3b2fe9d0cc6d4ef73491425c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com Root Certification Authority ECC,3417bb06cc6007da1b961c920b8ab4ce3fad820e4aa30b9acbc4a74ebdcebc65,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com Root Certification Authority RSA,85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com TLS ECC Root CA 2022,c32ffd9f46f936d16c3673990959434b9ad60aafbb9e7cf33654f144cc1ba143,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SSL.com TLS RSA Root CA 2022,8faf7d2e2cb4709bb8e0b33666bf75a5dd45b5de480f8ea8d4bfe6bebc17f2ed,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SZAFIR ROOT CA2,a1339d33281a0b56e557d3d32b1ce7f9367eb094bd5fa72a7e5004c8ded7cafe,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Sectigo Public Server Authentication Root E46,c90f26f0fb1b4018b22227519b5ca2b53e2ca5b3be5cf18efe1bef47380c5383,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Sectigo Public Server Authentication Root R46,7bb647a62aeeac88bf257aa522d01ffea395e0ab45c73f93f65654ec38f25a06,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Secure Global CA,4200f5043ac8590ebb527d209ed1503029fbcbd41ca1b506ec27f15ade7dac69,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SecureSign RootCA11,bf0feefb9e3a581ad5f9e9db7589985743d261085c4d314f6f5d7259aa421612,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Security Communication ECC RootCA1,e74fbda55bd564c473a36b441aa799c8a68e077440e8288b9fa1e50e4bbaca11,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Security Communication RootCA3,24a55c2ab051442d0617766541239a4ad032d7c55175aa34ffde2fbc4f5c5294,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TUBITAK Kamu SM SSL Kok Sertifikasi - Surum 1,46edc3689046d53a453fb3104ab80dcaec658b2660ea1629dd7e867990648716,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TWCA Global Root CA,59769007f7685d0fcd50872f9f95d5755a5b2b457d81f3692b610a98672f0e1b,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TWCA Root Certification Authority,bfd88fe1101c41ae3e801bf8be56350ee9bad1a6b9bd515edc5c6d5b8711ac44,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Telia Root CA v2,242b69742fcb1e5b2abf98898b94572187544e5b4d9911786573621f6a74b82c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TrustCor ECA-1,5a885db19c01d912c5759388938cafbbdf031ab2d48e91ee15589b42971d039c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TrustCor RootCert CA-1,d40e9c86cd8fe468c1776959f49ea774fa548684b6c406f3909261f4dce2575c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TrustCor RootCert CA-2,0753e940378c1bd5e3836e395daea5cb839e5046f1bd0eae1951cf10fec7c965,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Trustwave Global Certification Authority,97552015f5ddfc3c8788c006944555408894450084f100867086bc1a2bb58dc8,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Trustwave Global ECC P256 Certification Authority,945bbc825ea554f489d1fd51a73ddf2ea624ac7019a05205225c22a78ccfa8b4,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,Trustwave Global ECC P384 Certification Authority,55903859c8c0c3ebb8759ece4e2557225ff5758bbd38ebd48276601e1bd58097,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,TunTrust Root CA,2e44102ab58cb85419451c8e19d9acf3662cafbc614b6a53960a30f7d0e2eb41,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,UCA Extended Validation Root,d43af9b35473755c9684fc06d7d8cb70ee5c28e773fb294eb41ee71722924d24,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,UCA Global G2 Root,9bea11c976fe014764c1be56a6f914b5a560317abd9988393382e5161aa0493c,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,certSIGN ROOT CA,eaa962c4fa4a6bafebe415196d351ccd888d4f53f3fa8ae6d7c466a94e6042bb,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,certSIGN ROOT CA G2,657cfe2fa73faa38462571f332a2363a46fce7020951710702cdfbb6eeda3305,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,e-Szigno Root CA 2017,beb00b30839b9bc32c32e4447905950641f26421b15ed089198b518ae2ea1b99,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,emSign ECC Root CA - C3,bc4d809b15189d78db3e1d8cf4f9726a795da1643ca5f1358e1ddb0edc0d7eb3,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,emSign ECC Root CA - G3,86a1ecba089c4a8d3bbe2734c612ba341d813e043cf9e8a862cd5c57a36bbe6b,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,emSign Root CA - C1,125609aa301da0a249b97a8239cb6a34216f44dcac9f3954b14292f2e8c8608f,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,emSign Root CA - G1,40f6af0346a99aa1cd1d555a4e9cce62c7f9634603ee406615833dc8c8d00367,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,vTrus ECC Root CA,30fbba2c32238e2a98547af97931e550428b9b3f1c8eeb6633dcfa86c5b27dd3,0,mozilla_nss.yaml,2023-07-27,
+Mozilla,vTrus Root CA,8a71de6559336f426c26e53880d00d88a18da4c6a91f0dcb6194e206c5c96387,0,mozilla_nss.yaml,2023-07-27,
+OpenJDK,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AddTrust External CA Root,687fa451382278fff0c8b11f8d43d576671c6eb2bceab413fb83d965d06d2ff2,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AddTrust Qualified CA Root,8095210805db4bbc355e4428d8fd6ec2cde3ab5fb97a9942988eb8f4dcd06016,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Certum CA,d8e0febc1db2e38d00940f37d27d41344d993e734b99d5656d9778d4d8143624,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Chambers of Commerce Root,0c258a12a5674aef25f28ba7dcfaeceea348e541e6f5cc4ee63b71b361606ac3,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Chambers of Commerce Root - 2008,063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Entrust Root Certification Authority - G4,db3517d1f6732a2d5ab97c533ec70779ee3270a62fb4ac4238372460e6f01e88,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GeoTrust Global CA,ff856a2d251dcd88d36656f450126798cfabaade40799c722de4d2b5db36a73a,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GeoTrust Primary Certification Authority,37d51006c512eaab626421f1ec8c92013fc5f82ae98ee533eb4619b8deb4d06c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GeoTrust Primary Certification Authority - G2,5edb7ac43b82a06a8761e8d7be4979ebf2611f7dd79bf91c1c6b566a219ed766,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GeoTrust Primary Certification Authority - G3,b478b812250df878635c2aa7ec7d155eaa625ee82916e2cd294361886cd1fbd4,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GeoTrust Universal CA,a0459b9f63b22559f5fa5d4c6db3f9f72ff19342033578f073bf1d1b46cbb912,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Global Chambersign Root - 2008,136335439334a7698016a0d324de72284e079d7b5220bb8fbd747816eebebaca,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GlobalSign,bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Hellenic Academic and Research Institutions ECC RootCA 2015,44b545aa8a25e65a73ca15dc27fc36d24c1cb9953a066539b11582dc487b4833,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Hellenic Academic and Research Institutions RootCA 2015,a040929a02ce53b4acf4f2ffc6981ce4496f755e6d45fe0b2a692bcd52523f36,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,LuxTrust Global Root,a1b2dbeb64e706c6169e3c4118b23baa09018a8427666d8bf0e28891ec051950,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,LuxTrust Global Root 2,54455f7129c20b1447c418f997168f24c58fc5023bf5da5be2eb6e1dd8902ed5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,QuoVadis Root Certification Authority,a45ede3bbbf09c8ae15c72efc07268d693a21c996fd51e67ca079460fd6d8873,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SSL.com EV Root Certification Authority RSA R2,2e7bf16cc22485a7bbe2aa8696750761b0ae39be3b2fe9d0cc6d4ef73491425c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SSL.com Root Certification Authority ECC,3417bb06cc6007da1b961c920b8ab4ce3fad820e4aa30b9acbc4a74ebdcebc65,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SSL.com Root Certification Authority RSA,85666a562ee0be5ce925c1d8890a6f76a87ec16d4d7d5f29ea7419cf20123b69,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SwissSign Platinum CA - G2,3b222e566711e992300dc0b15ab9473dafdef8c84d0cef7d3317b4c1821d1436,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,UTN-USERFirst-Object,6fff78e400a70c11011cd85977c459fb5af96a3df0540820d0f4b8607875e58f,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,VeriSign Class 3 Public Primary Certification Authority - G3,eb04cf5eb1f39afa762f2bb120f296cba520c1b97db1589565b81cb9a17b7244,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,VeriSign Class 3 Public Primary Certification Authority - G4,69ddd7ea90bb57c93e135dc85ea6fcd5480b603239bdc454fc758b2a26cf7f79,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,VeriSign Class 3 Public Primary Certification Authority - G5,9acfab7e43c8d880d06b262a94deeee4b4659989c3d0caf19baf6405e41ab7df,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,VeriSign Universal Root Certification Authority,2399561127a57125de8cefea610ddf2fa078b5c8067f4e828290bfb860e84b3c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,thawte Primary Root CA,8d722f81a9c113c0791df136a2966db26c950a971db46b4199f4ea54b78bfb9f,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,thawte Primary Root CA - G2,a4310d50af18a6447190372a86afaf8b951ffb431d837f1e5688b45971ed1557,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+OpenJDK,thawte Primary Root CA - G3,4b03f45807ad70f21bfc2cae71c9fde4604c064cf5ffb686bae5dbaad7fdd34c,0,openjdk.yaml,2022-01-23,jdk-17.0.2
+Oracle,AAA Certificate Services,d7a7a0fb5d7e2731d771e9484ebcdef71d5f0c3e0a2948782bc83ee0ea699ef4,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Actalis Authentication Root CA,55926084ec963a64b96e2abe01ce0ba86a64fbfebcc7aab5afc155b37fd76066,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AddTrust Class 1 CA Root,8c7209279ac04e275e16d07fd3b775e80154b5968046e31f52dd25766324e9a7,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AddTrust External CA Root,687fa451382278fff0c8b11f8d43d576671c6eb2bceab413fb83d965d06d2ff2,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AddTrust Qualified CA Root,8095210805db4bbc355e4428d8fd6ec2cde3ab5fb97a9942988eb8f4dcd06016,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AffirmTrust Commercial,0376ab1d54c5f9803ce4b2e201a0ee7eef7b57b636e8a93c9b8d4860c96f5fa7,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AffirmTrust Networking,0a81ec5a929777f145904af38d5d509f66b5e2c58fcdb531058b0e17f3f0b41b,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AffirmTrust Premium,70a73f7f376b60074248904534b11482d5bf0e698ecc498df52577ebf2e93b9a,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,AffirmTrust Premium ECC,bd71fdf6da97e4cf62d1647add2581b07d79adf8397eb4ecba9c5e8488821423,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Amazon Root CA 1,8ecde6884f3d87b1125ba31ac3fcb13d7016de7f57cc904fe1cb97c6ae98196e,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Amazon Root CA 2,1ba5b2aa8c65401a82960118f80bec4f62304d83cec4713a19c39c011ea46db4,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Amazon Root CA 3,18ce6cfe7bf14e60b2e347b8dfe868cb31d02ebb3ada271569f50343b46db3a4,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Amazon Root CA 4,e35d28419ed02025cfa69038cd623962458da5c695fbdea3c22b0bfb25897092,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Baltimore CyberTrust Root,16af57a9f676b0ab126095aa5ebadef22ab31119d644ac95cd4b93dbf3f26aeb,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Buypass Class 2 Root CA,9a114025197c5bb95d94e63d55cd43790847b646b23cdf11ada4a00eff15fb48,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Buypass Class 3 Root CA,edf7ebbca27a2a384d387b7d4010c666e2edb4843e4c29b4ae1d5b9332e6b24d,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,COMODO ECC Certification Authority,1793927a0614549789adce2f8f34f7f0b66d0f3ae3a3b84d21ec15dbba4fadc7,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,COMODO RSA Certification Authority,52f0e1c4e58ec629291b60317f074671b85d7ea80d5b07273463534b32b40234,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Certum CA,d8e0febc1db2e38d00940f37d27d41344d993e734b99d5656d9778d4d8143624,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Certum Trusted Network CA,5c58468d55f58e497e743982d2b50010b6d165374acf83a7d4a32db768c4408e,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Chambers of Commerce Root,0c258a12a5674aef25f28ba7dcfaeceea348e541e6f5cc4ee63b71b361606ac3,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Chambers of Commerce Root - 2008,063e4afac491dfd332f3089b8542e94617d893d7fe944e10a7937ee29d9693c0,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Class 2 Public Primary Certification Authority - G2,3a43e220fe7f3ea9653d1e21742eac2b75c20fd8980305bc502caf8c2d9b41a1,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Class 3 Public Primary Certification Authority,a4b6b3996fc2f306b3fd8681bd63413d8c5009cc4fa329c2ccf0e2fa1b140305,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Class 3 Public Primary Certification Authority - G2,83ce3c1229688a593d485f81973c0f9195431eda37cc5e36430e79c7a888638b,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,D-TRUST Root Class 3 CA 2 2009,49e7a442acf0ea6287050054b52564b650e4f49e42e348d6aa38e039e957b1c1,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,D-TRUST Root Class 3 CA 2 EV 2009,eec5496b988ce98625b934092eec2908bed0b0f316c2d4730c84eaf1f3d34881,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DST Root CA X3,0687260331a72403d909f105e69bcf0d32e1bd2493ffc6d9206d11bcd6770739,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Assured ID Root CA,3e9099b5015e8f486c00bcea9d111ee721faba355a89bcf1df69561e3dc6325c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Assured ID Root G2,7d05ebb682339f8c9451ee094eebfefa7953a114edb2f44949452fab7d2fc185,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Assured ID Root G3,7e37cb8b4c47090cab36551ba6f45db840680fba166a952db100717f43053fc2,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Global Root CA,4348a0e9444c78cb265e058d5e8944b4d84f9662bd26db257f8934a443c70161,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Global Root G2,cb3ccbb76031e5e0138f8dd39a23f9de47ffc35e43c1144cea27d46a5ab1cb5f,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Global Root G3,31ad6648f8104138c738f39ea4320133393e3a18cc02296ef97c2ac9ef6731d0,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert High Assurance EV Root CA,7431e5f4c3c1ce4690774f0b61e05440883ba9a01ed00ba6abd7806ed3b118cf,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,DigiCert Trusted Root G4,552f7bdcf1a7af9e6ce672017f4f12abf77240c78e761ac203d1d9d20ac89988,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Entrust Root Certification Authority,73c176434f1bc6d5adf45b0e76e727287c8de57616c1e6e6141a2b2cbc7d8e4c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Entrust Root Certification Authority - EC1,02ed0eb28c14da45165c566791700d6451d7fb56f0b2ab1d3b8eb070e56edff5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Entrust Root Certification Authority - G2,43df5774b03e7fef5fe40d931a7bedf1bb2e6b42738c4e6d3841103d3aa7f339,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Entrust.net Certification Authority (2048),6dc47172e01cbcb0bf62580d895fe2b8ac9ad4f873801e0c10b9c837d21eb177,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GeoTrust Global CA,ff856a2d251dcd88d36656f450126798cfabaade40799c722de4d2b5db36a73a,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GeoTrust Primary Certification Authority,37d51006c512eaab626421f1ec8c92013fc5f82ae98ee533eb4619b8deb4d06c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GeoTrust Primary Certification Authority - G2,5edb7ac43b82a06a8761e8d7be4979ebf2611f7dd79bf91c1c6b566a219ed766,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GeoTrust Primary Certification Authority - G3,b478b812250df878635c2aa7ec7d155eaa625ee82916e2cd294361886cd1fbd4,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GeoTrust Universal CA,a0459b9f63b22559f5fa5d4c6db3f9f72ff19342033578f073bf1d1b46cbb912,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Global Chambersign Root - 2008,136335439334a7698016a0d324de72284e079d7b5220bb8fbd747816eebebaca,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign,179fbc148a3dd00fd24ea13458cc43bfa7f59c8182d783a513f6ebec100c8924,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign,2cabeafe37d06ca22aba7391c0033d25982952c453647349763a3ab5ad6ccf69,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign,bec94911c2955676db6c0a550986d76e3ba005667c442c9762b4fbb773de228c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign,ca42dd41745fd0b81eb902362cf9d8bf719da1bd1b1efc946f5b4c99f42c1b9e,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign,cbb522d7b7f127ad6a0113865bdf1cd4102e7d0759af635a7cf4720dc963c53b,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,GlobalSign Root CA,ebd41040e4bb3ec742c9e381d31ef2a41a48b6685c96e7cef3c1df6cd4331c99,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Go Daddy Class 2 Certification Authority,c3846bf24b9e93ca64274c0ec67c1ecc5e024ffcacd2d74019350e81fe546ae4,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Go Daddy Root Certificate Authority - G2,45140b3247eb9cc8c5b4f0d7b53091f73292089e6e5a63e2749dd3aca9198eda,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,ISRG Root X1,96bcec06264976f37460779acf28c5a7cfe8a3c0aae11a8ffcee05c0bddf08c6,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,IdenTrust Commercial Root CA 1,5d56499be4d2e08bcfcad08a3e38723d50503bde706948e42f55603019e528ae,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,IdenTrust Public Sector Root CA 1,30d0895a9a448a262091635522d1f52010b5867acae12c78ef958fd4f4389f2f,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,KEYNECTIS ROOT CA,4210f199499a9ac33c8de02ba6dbaa14408bdd8a6e324689c1922d069715a332,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,LuxTrust Global Root,a1b2dbeb64e706c6169e3c4118b23baa09018a8427666d8bf0e28891ec051950,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,LuxTrust Global Root 2,54455f7129c20b1447c418f997168f24c58fc5023bf5da5be2eb6e1dd8902ed5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root CA 1 G3,8a866fd1b276b57e578e921c65828a2bed58e9f2f288054134b7f1f4bfc9cc74,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root CA 2,85a0dd7dd720adb7ff05f83d542b209dc7ff4528f7d677b18389fea5e5c49e86,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root CA 2 G3,8fe4fb0af93a4d0d67db0bebb23e37c71bf325dcbcdd240ea04daf58b47e1840,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root CA 3,18f1fc7f205df8adddeb7fe007dd57e3af375a9c4d8d73546bf4f1fed1e18d35,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root CA 3 G3,88ef81de202eb018452e43f864725cea5fbd1fc2d9d205730709c5d8b8690f46,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,QuoVadis Root Certification Authority,a45ede3bbbf09c8ae15c72efc07268d693a21c996fd51e67ca079460fd6d8873,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,SecureTrust CA,f1c1b50ae5a20dd8030ec9f6bc24823dd367b5255759b4e71b61fce9f7375d73,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Security Communication RootCA1,e75e72ed9f560eec6eb4800073a43fc3ad19195a392282017895974a99026b6c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Security Communication RootCA2,513b2cecb810d4cde5dd85391adfc6c2dd60d87bb736d2b521484aa47a0ebef6,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Sonera Class2 CA,7908b40314c138100b518d0735807ffbfcf8518a0095337105ba386b153dd927,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Starfield Class 2 Certification Authority,1465fa205397b876faa6f0a9958e5590e40fcc7faa4fb7c2c8677521fb5fb658,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Starfield Root Certificate Authority - G2,2ce1cb0bf9d2f9e102993fbe215152c3b2dd0cabde1c68e5319b839154dbb7f5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Starfield Services Root Certificate Authority - G2,568d6905a2c88708a4b3025190edcfedb1974a606a13c6e5290fcb2ae63edab5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,SwissSign Gold CA - G2,62dd0be9b9f50a163ea0f8e75c053b1eca57ea55c8688f647c6881f2c8357b95,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,SwissSign Platinum CA - G2,3b222e566711e992300dc0b15ab9473dafdef8c84d0cef7d3317b4c1821d1436,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,SwissSign Silver CA - G2,be6c4da2bbb9ba59b6f3939768374246c3c005993fa98f020d1dedbed48a81d5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,T-TeleSec GlobalRoot Class 2,91e2f5788d5810eba7ba58737de1548a8ecacd014598bc0b143e041b17052552,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,T-TeleSec GlobalRoot Class 3,fd73dad31c644ff1b43bef0ccdda96710b9cd9875eca7e31707af3e96d522bbd,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,TeliaSonera Root CA v1,dd6936fe21f8f077c123a1a521c12224f72255b73e03a7260693e8a24b0fa389,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Thawte Premium Server CA,3f9f27d583204b9e09c8a3d2066c4b57d3a2479c3693650880505698105dbce9,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,Thawte Timestamping CA,cb6b05d9e8e57cd882b10b4db70de4bb1de42ba48a7bd0318b635bf6e7781a9d,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,USERTrust ECC Certification Authority,4ff460d54b9c86dabfbcfc5712e0400d2bed3fbc4d4fbdaa86e06adcd2a9ad7a,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,USERTrust RSA Certification Authority,e793c9b02fd8aa13e21c31228accb08119643b749c898964b1746d46c3d4cbd2,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,UTN-USERFirst-Object,6fff78e400a70c11011cd85977c459fb5af96a3df0540820d0f4b8607875e58f,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,VeriSign Class 3 Public Primary Certification Authority - G3,eb04cf5eb1f39afa762f2bb120f296cba520c1b97db1589565b81cb9a17b7244,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,VeriSign Class 3 Public Primary Certification Authority - G4,69ddd7ea90bb57c93e135dc85ea6fcd5480b603239bdc454fc758b2a26cf7f79,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,VeriSign Class 3 Public Primary Certification Authority - G5,9acfab7e43c8d880d06b262a94deeee4b4659989c3d0caf19baf6405e41ab7df,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,VeriSign Universal Root Certification Authority,2399561127a57125de8cefea610ddf2fa078b5c8067f4e828290bfb860e84b3c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,XRamp Global Certification Authority,cecddc905099d8dadfc5b1d209b737cbe2c18cfb2c10c0ff0bcf0d3286fc1aa2,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,ePKI Root Certification Authority,c0a6f4dc63a24bfdcf54ef2a6a082a0a72de35803e2ff5ff527ae5d87206dfd5,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,thawte Primary Root CA,8d722f81a9c113c0791df136a2966db26c950a971db46b4199f4ea54b78bfb9f,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,thawte Primary Root CA - G2,a4310d50af18a6447190372a86afaf8b951ffb431d837f1e5688b45971ed1557,0,oracle_java.yaml,2020-01-16,jdk-13.0.2
+Oracle,thawte Primary Root CA - G3,4b03f45807ad70f21bfc2cae71c9fde4604c064cf5ffb686bae5dbaad7fdd34c,0,oracle_java.yaml,2020-01-16,jdk-13.0.2

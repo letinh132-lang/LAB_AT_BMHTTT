@@ -1,0 +1,259 @@
+{
+  "timestamp_utc": "2026-12-14T17:33:50.912447+00:00",
+  "workspace_commit": "1ef3f5ae9f0624387065cab979ff782358315f46",
+  "environment": {
+    "python": "3.14.3",
+    "openssl": "OpenSSL 3.0.18 30 Sep 2025",
+    "os": "Windows-11-10.0.26300-SP0"
+  },
+  "source_file_sha256": "559e6670beee54d55458e6ab362ccf833a317760683c75c1a9c45d57a78aeef8",
+  "docker": "NOT_USED; local app bound to 127.0.0.1 because Docker Engine was unavailable",
+  "certificate": {
+    "path": "certs\\localhost.crt",
+    "sha256_file": "885fa8e288725f88bdce3e90f85677b16c929bb85727634ddeab0ebf1bae523f",
+    "sha256_der": "b1d8caae170277eba6668e28b2ce68657b3d6a4dd09e203f0f00fc6123d7e7fb",
+    "subject": "CN=localhost",
+    "issuer": "CN=localhost",
+    "not_before_utc": "2026-11-22T19:24:20+00:00",
+    "not_after_utc": "2027-11-22T19:24:20+00:00",
+    "self_issued": true,
+    "chain_status": "NOT_EVALUATED - local self-issued certificate is not a public trust anchor"
+  },
+  "repetitions": 3,
+  "elapsed_sec_total": 1.362484,
+  "ci_runtime": "NOT_APPLICABLE; this was a local run, not a CI job",
+  "conclusion": "HTTP response/redirect and TLS protocol negotiation stage were observed. HSTS and mixed-content browser enforcement were not evaluated. TLS version behavior is reported separately from certificate validation and does not imply TLS 1.2 is generally weak. The public WebPKI chain was not evaluated. No verification bypass or CA installation was performed.",
+  "runs": [
+    {
+      "iteration": 1,
+      "timestamp_utc": "2026-12-14T17:33:50.499601+00:00",
+      "elapsed_sec": 0.199465,
+      "modes": {
+        "vulnerable": {
+          "http": {
+            "status_code": 200,
+            "location": "",
+            "hsts_header": "",
+            "script_src": "http://localhost:5080/insecure.js",
+            "body_sha256": "584559d77944d13b0be46253560a00bdc4495bd8af6da06950ec0b12b2367a8e",
+            "duration_sec": 0.024293,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.003903
+          },
+          "tls13_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.000937
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol negotiation reached certificate verification; certificate rejected",
+            "TLSv1.3": "protocol rejected before certificate verification",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        },
+        "hardened": {
+          "http": {
+            "status_code": 308,
+            "location": "https://localhost:5543/",
+            "hsts_header": "",
+            "script_src": "",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "duration_sec": 0.017361,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.024857
+          },
+          "tls13_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.027395
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol rejected before certificate verification",
+            "TLSv1.3": "protocol negotiation reached certificate verification; certificate rejected",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        }
+      }
+    },
+    {
+      "iteration": 2,
+      "timestamp_utc": "2026-12-14T17:33:50.719833+00:00",
+      "elapsed_sec": 0.220232,
+      "modes": {
+        "vulnerable": {
+          "http": {
+            "status_code": 200,
+            "location": "",
+            "hsts_header": "",
+            "script_src": "http://localhost:5080/insecure.js",
+            "body_sha256": "584559d77944d13b0be46253560a00bdc4495bd8af6da06950ec0b12b2367a8e",
+            "duration_sec": 0.012356,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.027581
+          },
+          "tls13_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.022765
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol negotiation reached certificate verification; certificate rejected",
+            "TLSv1.3": "protocol rejected before certificate verification",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        },
+        "hardened": {
+          "http": {
+            "status_code": 308,
+            "location": "https://localhost:5543/",
+            "hsts_header": "",
+            "script_src": "",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "duration_sec": 0.015657,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.020849
+          },
+          "tls13_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.02819
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol rejected before certificate verification",
+            "TLSv1.3": "protocol negotiation reached certificate verification; certificate rejected",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        }
+      }
+    },
+    {
+      "iteration": 3,
+      "timestamp_utc": "2026-12-14T17:33:50.908077+00:00",
+      "elapsed_sec": 0.188239,
+      "modes": {
+        "vulnerable": {
+          "http": {
+            "status_code": 200,
+            "location": "",
+            "hsts_header": "",
+            "script_src": "http://localhost:5080/insecure.js",
+            "body_sha256": "584559d77944d13b0be46253560a00bdc4495bd8af6da06950ec0b12b2367a8e",
+            "duration_sec": 0.012545,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.023876
+          },
+          "tls13_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.022243
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol negotiation reached certificate verification; certificate rejected",
+            "TLSv1.3": "protocol rejected before certificate verification",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        },
+        "hardened": {
+          "http": {
+            "status_code": 308,
+            "location": "https://localhost:5543/",
+            "hsts_header": "",
+            "script_src": "",
+            "body_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "duration_sec": 0.016257,
+            "transport": "HTTP; no redirect following",
+            "browser_execution": "NOT_EVALUATED"
+          },
+          "http_probe_received_response": true,
+          "http_policy_observation_matches_mode": true,
+          "https_header_observation": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "reason": "strict platform verification rejected the expired local certificate; no insecure retry"
+          },
+          "mixed_content_browser_execution": "NOT_EVALUATED",
+          "tls12_default_verifier_probe": {
+            "status": "HANDSHAKE_REJECTED",
+            "error": "[SSL: TLSV1_ALERT_PROTOCOL_VERSION] tlsv1 alert protocol version (_ssl.c:1081)",
+            "duration_sec": 0.00066
+          },
+          "tls13_default_verifier_probe": {
+            "status": "NOT_EVALUATED_CERTIFICATE_REJECTED",
+            "verify_code": 18,
+            "verify_message": "self-signed certificate",
+            "duration_sec": 0.016967
+          },
+          "tls_protocol_stage_observation": {
+            "TLSv1.2": "protocol rejected before certificate verification",
+            "TLSv1.3": "protocol negotiation reached certificate verification; certificate rejected",
+            "meaning": "protocol negotiation stage only; it does not grade TLS 1.2 security or validate a WebPKI chain"
+          }
+        }
+      }
+    }
+  ]
+}

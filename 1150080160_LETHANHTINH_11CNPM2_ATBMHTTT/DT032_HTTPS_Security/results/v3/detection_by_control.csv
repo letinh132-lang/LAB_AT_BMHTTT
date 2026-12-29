@@ -1,0 +1,9 @@
+method,control,detected,total,missed
+Baseline,hsts,1,5,4
+Baseline,mixed,2,5,3
+Baseline,redirect,2,5,3
+Baseline,tls,2,4,2
+Proposed,hsts,5,5,0
+Proposed,mixed,5,5,0
+Proposed,redirect,5,5,0
+Proposed,tls,4,4,0

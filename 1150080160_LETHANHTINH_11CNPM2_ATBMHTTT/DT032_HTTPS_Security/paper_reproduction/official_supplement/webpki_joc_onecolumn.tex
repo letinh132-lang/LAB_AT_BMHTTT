@@ -1,0 +1,758 @@
+%%
+%% Copyright 2022 OXFORD UNIVERSITY PRESS
+%%
+%% This file is part of the 'oup-authoring-template Bundle'.
+%% ---------------------------------------------
+%%
+%% It may be distributed under the conditions of the LaTeX Project Public
+%% License, either version 1.2 of this license or (at your option) any
+%% later version.  The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.2 or later is part of all distributions of LaTeX
+%% version 1999/12/01 or later.
+%%
+%% The list of all files belonging to the 'oup-authoring-template Bundle' is
+%% given in the file `manifest.txt'.
+%%
+%% Template article for OXFORD UNIVERSITY PRESS's document class `oup-authoring-template'
+%% with bibliographic references
+%%
+
+%%%CONTEMPORARY%%%
+\documentclass[unnumsec,webpdf,contemporary,large]{oup-authoring-template}%
+%\documentclass[unnumsec,webpdf,contemporary,large,namedate]{oup-authoring-template}% uncomment this line for author year citations and comment the above
+%\documentclass[unnumsec,webpdf,contemporary,medium]{oup-authoring-template}
+%\documentclass[unnumsec,webpdf,contemporary,small]{oup-authoring-template}
+
+%%%MODERN%%%
+%\documentclass[unnumsec,webpdf,modern,large]{oup-authoring-template}
+%\documentclass[unnumsec,webpdf,modern,large,namedate]{oup-authoring-template}% uncomment this line for author year citations and comment the above
+%\documentclass[unnumsec,webpdf,modern,medium]{oup-authoring-template}
+%\documentclass[unnumsec,webpdf,modern,small]{oup-authoring-template}
+
+%%%TRADITIONAL%%%
+%\documentclass[unnumsec,webpdf,traditional,large]{oup-authoring-template}
+%\documentclass[unnumsec,webpdf,traditional,large,namedate]{oup-authoring-template}% uncomment this line for author year citations and comment the above
+%\documentclass[unnumsec,namedate,webpdf,traditional,medium]{oup-authoring-template}
+%\documentclass[namedate,webpdf,traditional,small]{oup-authoring-template}
+
+\onecolumn % for one column layouts
+
+%\usepackage{showframe}
+
+\graphicspath{{Fig/}}
+
+% line numbers
+%\usepackage[mathlines, switch]{lineno}
+%\usepackage[right]{lineno}
+
+\theoremstyle{thmstyleone}%
+\newtheorem{theorem}{Theorem}%  meant for continuous numbers
+%%\newtheorem{theorem}{Theorem}[section]% meant for sectionwise numbers
+%% optional argument [theorem] produces theorem numbering sequence instead of independent numbers for Proposition
+\newtheorem{proposition}[theorem]{Proposition}%
+%%\newtheorem{proposition}{Proposition}% to get separate numbers for theorem and proposition etc.
+\theoremstyle{thmstyletwo}%
+\newtheorem{example}{Example}%
+\newtheorem{remark}{Remark}%
+\theoremstyle{thmstylethree}%
+\newtheorem{definition}{Definition}
+
+
+% SETTINGS ADDED BY THE AUTHORS TO MEET JOURNAL REQUIREMENTS
+\setcitestyle{square} 
+
+
+\begin{document}
+
+\journaltitle{Journal of Cybersecurity}
+\DOI{DOI HERE}
+\copyrightyear{2025}
+\pubyear{2025}
+\access{Advance Access Publication Date: 16 July 2025}
+\appnotes{Paper}
+
+\firstpage{1}
+
+%\subtitle{Subject Section}
+
+\title[Non-governmental Governance of Trust on the Internet]{Non-governmental Governance of Trust on the Internet: WebPKI as Public Good }
+
+\author[1$\ast$]{Karl Grindal\ORCID{0000-0002-1749-9157}}
+\author[2]{Milton Mueller\ORCID{0000-0002-9114-8259}}
+\author[3]{Vagisha Srivastava\ORCID{0009-0005-9358-3616}}
+% \author[4]{Fourth Author}
+% \author[5]{Fifth Author\ORCID{0000-0000-0000-0000}}
+
+\authormark{Grindal et al.}
+
+\address[1]{\orgdiv{Department of Security Studies}, \orgname{University of New Hampshire}, \orgaddress{\street{88 Commercial Street}, \postcode{03103}, \state{New Hampshire}, \country{United States}}}
+\address[2]{\orgdiv{School of Public Policy}, \orgname{Georgia Institute of Technology}, \orgaddress{\street{Street}, \postcode{30332}, \state{Georgia}, \country{United States}}}
+\address[3]{\orgdiv{School of Public Policy}, \orgname{Georgia Institute of Technology}, \orgaddress{\street{Street}, \postcode{30332}, \state{Georgia}, \country{United States}}}
+% \address[4]{\orgdiv{Department}, \orgname{Organization}, \orgaddress{\street{Street}, \postcode{Postcode}, \state{State}, \country{Country}}}
+
+\corresp[$\ast$]{Corresponding author. \url{karl.grindal@unh.edu}}
+
+\received{Date}{0}{Year}
+\revised{Date}{0}{Year}
+\accepted{Date}{0}{Year}
+
+%\editor{Associate Editor: Name}
+
+%\abstract{
+%\textbf{Motivation:} .\\
+%\textbf{Results:} .\\
+%\textbf{Availability:} .\\
+%\textbf{Contact:} \href{name@email.com}{name@email.com}\\
+%\textbf{Supplementary information:} Supplementary data are available at \textit{Journal Name}
+%online.}
+
+\abstract{This paper provides a detailed analysis of how private actors cooperate to facilitate authentication and provide trust and security to the Web. The World Wide Web’s Public Key Infrastructure (WebPKI) is a global governance structure forged through collective action among industry actors. Drawing on collective action theory and institutional analysis, we show how this regime of non-state actors produces a public good - global authentication of website identities - in a way that enhances security, privacy, and trust for websites and their users. Stakeholder analysis demonstrates how the production of digital certificates and the utilization of certificates for authentication and encryption necessitate interdependencies among Certificate Authorities (CAs) and Browsers/Operating Systems. These relationships are institutionalized by the Certificate Authority/Browser (CA/B) Forum and other voluntary industry organizations. Since their founding, these institutions have developed through stages of formalization, specialization, and expansion of their scope, and have sought to address various security and efficiency challenges through new standards. We conclude by exploring some measures for evaluating the efficacy of this governance regime. Quantitative findings include assessments of CA market concentration, institutional membership and participation trends, stakeholder voting behavior, and the composition of Browser root stores.}
+\keywords{WebPKI, Internet Governance, Institutional Analysis, Political Economy, Cybersecurity}
+
+
+\maketitle
+
+
+\section{Introduction}
+Security has been characterized by some as a public good and by others as a private good. In real-world, empirical settings, it obviously can be either one. Police and governmental military forces,  non-market organizations supported by taxes, provide collective security at the local and national level. Nevertheless, individuals still subscribe to home security services by buying locks, surveillance cameras, and guns in the market for private goods.  
+
+The same combination of private and public security production characterizes cybersecurity. Information security issues arise at different levels of social organization: the individual user, the organization, an industry sector, individual countries, and \textit{globally} available online services. There is a large and growing market for cybersecurity tools, devices, and services, and commercial online service providers often internalize the costs of protecting the security and privacy of their users to make their products more appealing in the market.  
+
+Increasingly, however, governments are asserting a bigger role for themselves in cybersecurity and privacy space. These initiatives are based on the claims that there is a market failure and/or that cybersecurity is a national-level collective good. By the same token, nation-state rivalries make governments one of the chief threat actors in cyberspace. Underlying claims that governments protect public security at the national level is the fact that other governments are the primary adversaries. This challenge makes it difficult, if not impossible, for governments to produce collective cybersecurity globally. Even when nation-states are not hostile to each other, they are usually unwilling to trust other states with sensitive information about their citizens and critical infrastructure that would be needed to produce cybersecurity collectively. Cooperative collective action among nation-states to secure cyberspace, therefore, can suffer from a political failure as severe as any market failure.
+
+What gets provided by the state and what gets supplied privately is a question of great significance in policy debates. This is especially true for cybersecurity because it is a new and rapidly evolving field where state-market and state-state relationships have not been fully institutionalized. In these debates, public policy makers or advocacy groups calling for “regulation” often overlook the ability of private actors to produce the desired public goods on their own. 
+
+This paper provides a detailed analysis of how private actors are cooperating to provide trust and security governance on the Web. It is a case study of the private provision of a global collective good. Since about 1996, the Web ecosystem has applied public-key cryptographic technology to the problem of enabling secure communications at scale. This system is commonly known as a Public Key Infrastructure for the Web, or WebPKI. 
+
+Although there are still many flaws in it, WebPKI has evolved over the past 20-odd years into a more widespread, institutionalized, and technically efficient system. The infrastructure is global and affects billions of internet users and hundreds of millions of websites, domain names, and digital objects. It is responsible for enabling the encryption of an ever-larger portion of internet traffic. Although individual end-users collectively benefit, a small minority pay for this service; the costs are borne by organizations. 
+
+There is a great deal of computer science literature on the technical workings of WebPKI \cite{berkowsky_security_2017, farhan_exploring_2022, ma_tracing_2021, ma_whats_2021, patil_evolving_2022, stark_dirty_2023, stark_does_2019}, but there are far fewer analyses of its economics and almost nothing recognizing its status as a globalized governance institution. This paper aims to fill this gap. We explain how the underlying authenticating technologies require a set of institutionalized trust and authority relationships to perform their functions securely. While some of these functionalities can be automated via code, they ultimately must be grounded in agreements about standards and procedures among humans and organizations, and subject to negotiations over acceptable cost/risk tradeoffs. Collective action is an essential component of the system.  
+
+This paper describes and analyzes the private sector-led governance arrangements formed around the WebPKI. The Certificate Authority/Browser (CA/B) Forum serves as the nexus for much of the cooperative regulation of the WebPKI. We analyze additional forms of collective action, such as the Certificate Transparency logging infrastructure and the emergence of a “free” certificate authority (Let’s Encrypt) that now issues majority of domain-validated certificates. We analyze the stakeholders in the WebPKI ecosystem, their relative market power, and their incentive structures, and show how collective governance arrangements among these actors responded to serious security incidents such as the DigiNotar breach in 2011. 
+
+The analysis is founded on theories of collective action and public/private goods. It explores why and how a governance structure has emerged, and why it is private sector-based rather than governmental. Drawing upon institutional theory, we also examine the way WebPKI governance institutions structure the relationship between divergent business interests.
+
+
+\section{Theories of Collective Action}\label{sec2}
+
+Public goods are defined in economic theory as goods that are non-rival in consumption and non-excludable \cite{samuelson_pure_1954}. Originally, the theory of public goods was an attempt to theorize the boundary between the public and private sectors \cite{sturn_public_2010, desmarais-tremblay_musgrave_2016}. Resources or products with special economic characteristics of public goods were supposed to make private production both inefficient (because non-rival consumption made it inefficient to exclude anyone) and practically impossible (because the inability to exclude “free riders” would undermine the ability of private businesses to recoup their costs) \cite{mcmillan_freerider_1979}. The literature implied that markets would consistently underprovide public goods, and that only the state, by leveraging its coercive power, could ensure their adequate provision.
+
+The equation of public goods with state action, however, fell apart on both theoretical and empirical grounds \cite{coase_lighthouse_1974}. Many services that the state provides do not meet the defined criteria of a public good.\footnote{K-12 education is one obvious example. Schools are neither non-rival in consumption nor impossible to exclude.
+Many services formerly or currently provided by the government, such as telephone and postal services also do not meet public good criteria. See \cite{lai_political_2008} for a useful literature review.} On the other hand, many instances of collective action are executed by non-state actors. The extensive literature on political economy and governance that has developed since the 1960s has reframed the problem in this way: the production of public goods (and some non-public goods such as common pool resources) requires \textit{collective} action, but not necessarily \textit{state} action. Governments are one vehicle for collective action, but not the only one, and not necessarily the best one in all circumstances. Non-state actors routinely overcome coordination costs and exclusion problems to engage in effective collective action \cite{olson_logic_1971}.\footnote{Olson’s \cite{olson_logic_1971} economic analysis of collective action showed various ways in which self-interested actors could
+overcome incentive barriers to joint action. The paradigmatic public good cited by Samuelson - broadcasting - was even at that time a service provided by private industry. The exclusivity problem was overcome via a two-sided market, which used advertisers rather than the state to subsidize audience access to programming.} Non-proprietary technical standards, which play an essential role in Internet and Web governance, are obvious examples of privately-produced collective goods \cite{kindleberger_standards_1983, berg_technical_1989}. Another important insight is that collective action can be used to govern common pool resources (CPRs), which are not non-rival in consumption and hence not public goods. The work of Elinor and Vincent Ostrom has emphasized the ability of communities to engage in self-governance of common pool resources \cite{ostrom_governing_2015,ostrom_beyond_2010,wagner_self-governance_2005,lemke_elinor_2021}. Efficient management of CPRs poses exclusion and coordination problems, necessitating collective action, but CPRs, by definition, are rival in consumption and thus do not qualify as public goods. 
+
+This paper draws on this richer and more complex approach to public goods to identify the collective action problems WebPKI attempts to solve. We also try to explain why it has evolved within the industry with little involvement of the states so far.
+
+\section{Method}
+
+We approach the WebPKI ecosystem as a governance institution, and not simply as a technical system. Our method is based on institutional analysis. As we pursue it in this paper, institutional analysis consists of three steps.
+
+\begin{itemize}
+    \item Identify the benefit which is sought by the actors and explain why it is a public good that requires collective action. In the next section, we indicate that a ubiquitous and reliable system of \textit{authenticating the identity of holders of public keys} is the sought after public good.
+    \item     Identify the stakeholders that cooperate to achieve the said public good. This step also involves identifying the distinct political-economic interests of each stakeholder group and how they conflict and/or converge with the other stakeholder interests.
+    \item Identify the institutionalized equilibrium among these stakeholder groups. Political economy theory characterizes institutions as an equilibrium around commonly known and accepted rules \cite{north_institutions_1990,knight_institutions_1992,acemoglu_persistence_2008}. Although some institutional economists use formal game-theoretic models to define relevant equilibria, this paper does not. A mathematical model of equilibrium would require a level of abstraction and artificiality that would make it of no scientific value in the analysis of the real-world system. Instead, we identify the common rules and procedures that have been explicitly ratified and commonly implemented by the listed stakeholders, and consider it to be a de facto equilibrium. We analyze their substance to detect which requirements were included, which actions were left unregulated or discretionary, and what were the distributional effects of the equilibrium.\footnote{For an excellent description of an analysis of institutionalization that combines political analysis, property rights analysis and legal/legislative analysis, see Thomas Hazlett’s analysis of the nationalization of the broadcast spectrum and the formation of the Federal Radio Commission in 1927\cite{hazlett_rationality_1990}.}
+\end{itemize}
+
+To carry out this mode of analysis we employed various qualitative and quantitative techniques:
+
+\begin{itemize}
+    \item     We obtained data on the identity, company affiliation, and meeting attendance of CA/B Forum participants from published meeting minutes by scraping the publicly available records. The records, which span twice-monthly meetings from 24 January 2013 to 28 July 2022, yielded information on 564 individuals, including their organizational affiliation and the number of meetings they attended over time.
+    \item     We conducted 10 semi-structured interviews with practitioners who had high participation rates in the CA/B Forum meetings. Our choice of interview subjects was not random and favored some of the most active participants, sought to balance representatives of browsers and CAs, and to find some diversity of world regions. A pre-defined interview guideline ensured consistency while allowing for in-depth exploration. The guideline covered individual experiences within the CA/Browser Forum, organizational histories of engagement and policy adoption, observations on competition and contentious issues within the forum, and participant perspectives on the forum's consensus-building process, pace of change, and future challenges.  
+    \item     We used keyword searches on the scraped dataset and retrieved meeting minutes that addressed some of the known areas of change, conflict, and negotiations. We manually read these minutes to identify issues of contention or discussions of significant decisions.
+    \item     We counted and reviewed the ballots of the CA/B Forum from 2012 to 2022, which are available online.
+    \item     We developed a measure to estimate the market share of Certificate Authorities, the market share of different browsers, and levels of adoption of encryption and certificate transparency, and cross-checked it with third-party sources for accuracy.
+    \item     We collected, and compared records of the certificates listed in browser root stores.
+\end{itemize}
+
+Our empirical findings are targeted to support the institutional analysis; this differs from the more measurement-focused work of Stark et al. \cite{stark_does_2019} which investigated Certificate Transparency adoption, Jo’s \cite{jo_effect_2017} study on the economics of browser software vulnerabilities, and Dong, et al’s \cite{dong_detection_2016} study of vulnerable certificates issued by trusted CAs. While we developed our own market share measurements, we did not collect the pricing data seen in Arnbak \cite{arnbak_security_2014}.
+
+\section{Step 1: Authentication as a public good}
+
+Understanding the role of and need for collective action in WebPKI requires a description of the technical system. The following paragraph and Figure \ref{fig:chain_of_trust} provide an abbreviated overview sufficient to highlight the governance issues.
+
+Public key cryptography provides a method for secure communication and data exchange over the Internet. It does so by breaking the key used to encode data, known as the cryptographic key, into two parts: a public key and a private key. The two keys are mathematically related, but it is not computationally feasible to derive the private key if one knows only the public key. The recipient of the key pair keeps the private key secret and distributes the public key to anyone who wants to send them a message. A sender encrypts their message with the recipient's public key, while the recipient of the message decrypts the message with their private key.
+
+Split key cryptography was a powerful enabler of online security at scale because it eliminated the need to transmit cryptographic keys over insecure networks. However, it also created an impersonation problem. A public key, being public, can be copied and announced by anyone who wants to present themselves as the holder of the private key. If bad actors manage to steal or discover another party’s private key, they can present that person’s public key to anyone, and impersonate them in a session. A bad actor can thus gain access to traffic that is supposed to be confidential. Without some form of authentication of identity, the parties communicating cannot be sure that the person announcing a public key is who they say they are. 
+
+\subsection{WebPKI and the Problem of Authentication}
+
+Digital certificates are intended to be a solution to the authentication problem. A digital certificate binds a public key to an identifier such as a domain name and/or organization name. Certification Authorities (CAs) issue digital certificates to website operators (or other entities needing authentication) upon request. Before issuing the certificate they are supposed to verify  the identity of the organization or entity making the request. The certificates then act as recorded attestations that the holder is who they say they are. When a browser connects to a website using HTTPS, it requests the website's certificate and checks if it is valid, up-to-date, and issued by a trusted CA. If the certificate passes these tests, the browser establishes a secure connection with the website and displays a signal indicating a secure connection in the address bar. 
+
+Relying on a trusted third party to authenticate, however, is recursive. A CA can issue certificates that lie or impersonate just as easily as a bad actor impersonating the rightful owner of a public key. How do you know you can trust the CA?
+
+\subsection{The Chain of Trust}
+
+The answer is not \textit{prima facie} a very satisfying one. A CA tells us it can be trusted by referring to another third party - which is just another CA that is supposed to have validated it. If recursion is not to go on indefinitely (turtles all the way up?) the buck must stop somewhere. In WebPKI it ends in a smaller number of “root” CAs. A root CA is signed only by itself, but goes through a special, much more rigorous vetting process. Among other things, its signing key is kept in a physically secure location not connected to the Internet, and its technological and business practices are audited and subject to specific standards and requirements. These vetting processes are known as \textit{root store} programs. Who runs these root store programs?
+
+\begin{figure}
+    \centering
+    \includegraphics[width=\linewidth]{fig1_chain_of_trust.eps}
+    \caption{Process Diagram}
+    \label{fig:chain_of_trust}
+\end{figure}
+
+WebPKI does not have a single, centralized root like the domain name system (DNS).\footnote{The DNS name space operates as a strict hierarchy with a uniform list of top level domains in a single, global root zone maintained by PTI, which is currently a subsidiary of ICANN.} Instead, the chain of authentication terminates in multiple root stores. They are administered by producers of browser softwares and operating systems, which embed lists of trusted CAs in their software. Currently there are six primary WebPKI trust hierarchy termination points \cite{ma_tracing_2021}:
+
+\begin{itemize}
+    \item Apple 
+    \item Microsoft 
+    \item Mozilla
+    \item Google 
+    \item Oracle
+    \item Java 
+\end{itemize}
+
+In effect, root store programs are producing knowledge about which CAs (and which certificates) are valid and trusted. It is a semi-centralized certification regime. The CAs deemed “trusted” are automatically disseminated to users via the browser software. A (partially) centralized root store thus economizes on assessments of the trustworthiness of CAs and on the monitoring of individual certificate validity. A relatively small number of CAs go through the rigorous root store programs of a small number of software vendors. Certifications of trustworthiness derived from those programs are distributed in a branching hierarchy to millions of other certificates. Root CAs sign for multiple intermediate CAs, the intermediate CAs issue certificates to other CAs or to websites or other objects in cyberspace. Users (clients) receive information about the trustworthiness of websites as their browser attempts to track the hierarchy of CAs up to its root. Users receive warning alerts on their browsers if these authentication attempts fail.\footnote{Notably, the reliability of this hierarchical dissemination of knowledge of trustworthiness is predicated on the transitivity of trust. This transitivity is one of its weaknesses, as knowledge of trustworthiness degrades, and opportunities for impersonation increase the further it gets from the source.}
+
+The authentication process creates strong technical interdependencies between browser software (clients), the CA services, and the websites (servers) acquiring certificates for HTTPS. The user’s browser software must read the website’s digital certificate and check its trust chain to see if it can be authenticated. It notifies the user of danger if the certificate is invalid or the CA cannot be trusted. It displays a green lock icon or some other signal if it has been properly authenticated. The system is supposed to prevent users from relying on certificates of untrustworthy CAs, or on expired or invalid certificates. Its reliance on functional interdependencies across many autonomous actors is one of the reasons why private sector cooperation has taken the lead in establishing governance arrangements. 
+
+\subsection{Why is Authentication a Public Good?}
+
+We still have not fully explained why the WebPKI necessitates \textit{collective action} to produce a \textit{public good}. Public goods, to recall, are non-rival and non-exclusive. Like all information, knowledge about the trustworthiness of CAs is non-rival in consumption, but it is possible for someone possessing this knowledge to exclude others from it. The root stores are maintained by software vendors, which are competing private firms, and information about trustworthiness is embedded in their commercial software products. The vendors could keep this information private if they thought it would give their products a competitive advantage. But in fact, they do not exclude others. They all openly share the contents of their root stores, and cooperate in maintaining a common institutional rule set - the CA/B Forum Baseline Requirements. They also maintain a shared infrastructure for certificate transparency. Why do these firms engage in collective action and treat the data needed for accurate authentication as a public good? 
+
+There are two answers. One is that the software vendors - especially the web browsers - have a huge vested interest in maintaining general public confidence in the security of the Web. By supporting confidential and secure communications for everyone encryption and authentication encourage more users to participate in online commerce and culture. Effective authentication makes everyone on the Web - consumers, suppliers, and operators - better off; there are no benefits to exclusion. The other, closely related reason is that untrustworthy CAs or mis-issued certificates create externalities across all websites and all browsers. Specter \cite[p. 56]{specter_economics_2016} argues that the sharing of public keys and cross-signing by intermediary CAs means that trust cannot be produced and consumed as a private good by website operators or individual browser users:
+
+\begin{quote}
+    “[A] user can explicitly distrust a root, … but intermediates and the number of leaves each intermediate owns are often not known. The result is that the CA system has become so interdependent that it is functionally impossible for a user, however knowledgeable, to distrust a specific certificate authority \cite[p. 57]{specter_economics_2016}.”
+\end{quote}
+
+Arnbak et al \cite[p. 52]{arnbak_security_2014} make a similar point, “The failure of a single CA impacts the whole ecosystem, not just that CA’s customers.” Even if the software vendors’ narrow self-interest led them to not be fully committed to the public good of security, the externalities would come back to bite them. 
+
+Trustworthiness, however, remains a private good for Certificate Authorities (CAs). CAs derive exclusive benefits from achieving certain levels of integrity and trust, and face targeted penalties when they fall short. To be viable, a CA must be accepted into the root stores — either directly or through intermediaries — otherwise, no one will purchase their certificate services. A clear indication of trust’s private good nature is that CAs with root status can monetize it in acquisitions: the sale price of a CA is directly influenced by whether it is included in a browser’s root store.\footnote{There is a secondary market for CA root status, as a CA’s acquisition price will reflect its root status. Although root programs are costly, browser vendors do not appear to auction off access.}
+
+The techno-economic ecosystem, however, also imposes clear limits upon the scope of collective action. If software vendors need to cooperate to maximize the trustworthiness of CAs, then why do they not come together to maintain a common, jointly administered root store? The answer seems to be that each vendor wants to maintain private control of the security trade-offs and risks related to their own software products. These risks and trade-offs may vary with the characteristics of the software. We note below, that each root store maintains slightly different lists of root certificates. Instead of a common, collectively produced root store, we get transparency and coordinated standards and policies regarding certificate issuance. However, each Browser vendor can still make independent decisions about which CAs they will trust. Because of the small number of browser producers, it is relatively easy for them to coordinate major actions when necessary. For example, each major browser decided to withdraw trust from DigiNotar, a compromised CA, within days of each other. The WebPKI governance regime has arrived at a mix of autonomy and coordination in the maintenance of root stores. But the important point is that the burden of supporting a general \textit{public} good (authentication of public keys) has been assumed by leading \textit{private} actors in the industry, not by governments, regulatory agencies, or public law.
+
+\section{Step 2: Stakeholders}
+
+We identify four categories of stakeholders in the WebPKI institution: Certificate Authorities (issuers of certificates), Browser/OS vendors, Subscribers (certificate consumers), and Web End Users (relying parties on certificates). As we shall see, due to transaction costs, only the first two are direct participants in collective action around authentication. 
+
+\subsection{Certificate Authorities (CAs)}
+
+As noted before, CAs issue digital certificates that bind a public key to an identifier. The commercial CA market is surprisingly small. The company Mordor Intelligence estimates a market size of 160 million USD in 2023 \cite{noauthor_mordor_2022}. Another market intelligence firm estimated market value at 127 million USD in 2021 \cite{noauthor_polaris_2022}. The CA/B Forum had 55 members in the CA category as of July 2023 \cite{noauthor_members_2013}.
+
+CAs are a registration service business similar to domain name registrars (some DNS registrars, such as GoDaddy, span both business lines). CAs maintain records of which public keys are associated with which identifiers, and publish cryptographically signed certificates attesting to that linkage. Each certificate is assigned a unique identifier (a serial number).  
+
+There are two basic types of CA: a) providers offering service to the public; and b) internal CAs run by private organizational networks. The second category applies to larger companies and some governments that maintain an internal Certificate Authority to provide certificates for organizational domains. This research is focused only on the public CAs. Public providers can be commercial, for-profit businesses, such as Sectigo, or non-profit organizations, such as Let’s Encrypt. 
+
+CAs use various methods to verify the identity of the organizations or entities to which they issue certificates. The three certificate types correspond to different verification methods: Domain Validated (DV) certificates are the most basic; they only verify the ownership of a domain name by sending verification messages to it.\footnote{Having control of a domain is not the same as being the proper owner. If an attacker succeeded in
+gaining control of a domain through fraud or phishing, the Web PKI regime would still validate the
+domain.} Organization Validated (OV) certificates require the CAs to verify the identity of the organization operating the website. Extended Validation (EV) certificates entail further verification of additional business-related attributes. 
+
+CAs can create security vulnerabilities that can be exploited. Sometimes, these problems are the result of bad implementations.\cite{ma_whats_2021} At other times, they can be deliberate acts of rogue CAs \cite{soghoian_certified_2012}. A well-known example of the latter is when the government of Kazakhstan used its control of the national telecommunications company to force Web users in its jurisdiction to install a root CA that it could exploit to spy on the private communications of users \cite{raman_investigating_2020}. 
+
+To measure the distribution of certificates over CA issuers, we took a random sample of one million URLs from the approximately three billion unique URLs in January 2023. The population of sites we sampled from was indexed by the non-profit foundation Common Crawl. We then employed a script to pull certificate information from our list of URLs. Slightly more than half the sample did not return certificate information either because it was not present or the page did not load in the 10-second timespan we allocated before pulling data from the next URL. Of our sample of 487,476 URLs (48.7\%), we identified 2,366 unique names of organizations issuing certificates.\footnote{Some bias in this sample might be induced by assigning a time limit of 10 seconds for the page to load when requesting certificate data.} A small proportion of the sample consists of organizations which use their own certificates internally but do not provide this service to third parties, such as universities or large corporations. 
+
+\begin{figure}
+    \caption{CAs Share of Website Certificates}
+    \centering
+    \includegraphics[width=\linewidth]{fig2_concentration.eps}
+    \label{fig:concentration}
+\end{figure}
+
+
+The sample shows that 61\% of the digital certificates can be traced to Let’s Encrypt. We discuss Let’s Encrypt in more detail in the section on Institutional equilibrium below. Of the identified firms, 80\% were members of the CA/B Forum, but this is likely an undercount. Both Cloudflare and cPanel rely on CAs like Let’s Encrypt, Google Trust Service, and Sectigo for their certificates.
+
+\subsection{Browser/OS vendors}
+
+Browsers act as gateways into the Web ecosystem. Through advertising revenue and data collection, the browsers profit indirectly from attracting more users and more traffic. Browsers’ interest in authentication is closely aligned with that of the end users. End users (clients) can be considered “relying parties” in the certificates. Users adopt browser software to navigate the Web and want their communications and identity safe from external attack. The software vendors’ position in the ecosystem often puts them at odds with the interests of CAs. From the Browsers’ point of view, CAs should do as much work as possible to verify certificate holders, and the certificates should be updated as often as possible to protect against compromise or obsolescence.  
+
+While browsers/software vendors are generally good proxies for end user security, their interactions with CAs are constrained by user demand for compatibility and access. Overly aggressive enforcement of what they consider to be secure certificate policies might prevent users from accessing many websites. Constant warnings to click away from a site might prompt users to replace browsers that block connections or issue warnings with less secure products that do not erect barriers to access. Access barriers also undermine user confidence and suppress usage, just as security vulnerabilities do. Hence, while browsers’ control of the root stores gives them a powerful position, they cannot unilaterally dictate the practices of CAs but must negotiate standards with them, nor can they unilaterally impose security standards on end users as their actions are constrained by user choices. By the same token, the prospect of user defection due to high security standards strengthens the incentives of browsers to engage in collective action with other browsers - if they all adopt the same standards the impact of user defection will be minimized. 
+
+The browser market is concentrated. Over the past decade, the producers of browser software have become increasingly aligned with the dominant operating system (OS) vendors: Apple (iOS), Microsoft (Windows), and Google (Android). These three platforms account for 87\% of the desktop browser use, while Safari and Chrome alone account for 90\% of mobile browser use.\footnote{ gs-statcounter.com ‘Desktop Browser Market Share Worldwide’ (2024 average)}
+  
+\begin{figure}
+    \caption{Browser Adoption Shares for Desktops in 2024 - Source: gs-statcounter.com}
+    \centering
+    \includegraphics[width=.9\linewidth]{fig3_desktop.eps}
+    \label{fig:desktop}
+\end{figure}
+% 
+
+\begin{figure}
+    \caption{Browser Adoption Shares for Mobile in 2024 - Source: gs-statcounter.com}
+    \centering
+    \includegraphics[width=.9\linewidth]{fig4_mobile.eps}
+    \label{fig:mobile}
+\end{figure}
+
+Different browsers will choose to admit different Certificate Authorities into their Root Stores. While they recognize the need for collective action to impose standards on CAs, as noted before, they want to maintain firm-level control of their own root programs. Using records pulled on July 30, 2023 from Alban Diquet’s Trust Stores Observatory, we can identify the number of CA Roots listed by Browser Trust Stores \cite{noauthor_tls-observatory_nodate}.\footnote{Root certificates should be distinguished from Certificate Authorities; a single CA can operate multiple root certificates. While an imperfect proxy for corporations with complex ownership structures, if coded for brand names, the number of actors admitted into the trust stores is less than half that of total root certificates.}
+
+\begin{figure}
+    \caption{Count of CAs in Browser Root Stores}
+    \centering
+    \includegraphics[width=\linewidth]{fig5_acceptedcas.eps}
+    \label{fig:aceptedcas}
+\end{figure}
+
+\subsection{Certificate Subscribers}
+
+This stakeholder group includes Web server operators, website owners, corporate network managers, and other organizations who buy or install digital certificates. Certificate subscribers, who number in the millions, are not directly represented in the membership structure of the CA/B Forum; the CA stakeholders are \textit{de facto} proxies for their interests. Subscribers’ interest in lowering the cost and maximizing the efficiency of the authentication process is balanced by their interest in the reliability of the authentication services. Some of the actors in this class are experienced ICT managers with knowledge of WebPKI operations and the reliability of CAs, but they still need to outsource this function to CA services.
+
+This stakeholder group’s capability for organized collective action is undermined by its size and diversity. Because of these obstacles, they are not directly represented in Web PKI institutions; their preferences are proxied by the CAs. 
+
+\subsection{End users}
+
+Like Subscribers, end users (the individuals who download browser clients and use them to navigate the Web) are not formally represented in the CA/Browser Forum’s membership structure. Their capability for collective action is even more limited than subscribers because they are even more diverse and numerous. Their interests are proxied by the Browser vendors. The purchase, installation, revocation and management of digital certificates is largely invisible to them. 
+
+End users choose one of three major software ecosystems (Android, iOS, Windows), the use of which is sticky over the long term due to high switching costs. Regardless of OS choice, they can use almost any browser, any app, and access any website. They have the choice to ignore or override browser warnings, but they rely heavily on the Browsers for warnings/advice and usually follow it. Their security incentives are similar to the Browsers in that they want generalized safety and security in their Web interactions, they want their login information and other sensitive data to be confidential in transport, they want their interactions with e-commerce transactions to be secure and confidential, and they want to avoid data breaches, cybercrime, phishing scams and the like.  
+
+Some of the existing literature on the security economics of Web PKI refers to the concentration of market power in the hands of the browsers and/or the information asymmetries between users and CAs. As we will show below, these analyses tend to misunderstand the public good nature of Web PKI authentication. While the browsers do have discretionary power over which CAs they include in their root stores, they do not participate in the CA market and do not gain economically from arbitrary or discriminatory exclusions. Their primary interest is in the security of Web traffic. Likewise, while users are not in a position to know very much about which CAs are trustworthy, the browsers \textit{are} in such a position, and can use their power over root stores to implement that knowledge in a way that supplies that knowledge to end users.
+
+\section{Step 3: Institutional Formation}
+
+Because institutionalization is path-dependent, understanding the institutional equilibrium requires looking at its history. The process of institutionalization in this case was driven by critical events that disrupted established patterns or provoked new initiatives to solve problems.  
+
+The early CA industry was experimental and not well organized. For the first ten years (1995-2005), certificates were issued with no rules at all, according to one of our interviews. The CA/Browser Forum was founded in 2005 by a meeting in New York City initiated by Comodo, one of the larger CAs at the time. According to one of the participants in that meeting, its ostensible purpose was to “come up with a plan to kill DV Certs.” The emergence of low-cost DV (domain-verified) certificates from CAs like Geotrust and GoDaddy at that time was perceived as a threat by incumbent CAs because it was turning the certificate business into a low-margin, high-volume industry. The impetus for browser-CA collective action, in other words, came from a perception that competition from DV certificate-issuers was contributing to a “race to the bottom” in which CAs were prioritizing volume over security and issuing certificates to anyone. A common “baseline” set of requirements enforced by the browser software was seen as the answer to that problem. The original proposal was to use the leverage of browsers to mandate an OV profile for all publicly-trusted certificates. Instead, the 2005 New York meeting morphed into the CA/B Forum, an unincorporated, informal meeting ground for CAs and Browsers. Its main accomplishment was to develop baseline requirements for EV certificates in 2007. 
+
+These early efforts did not succeed in regulating the issuance of certificates. As the Internet grew, criticism of the inadequacies of the digital certificate system mounted. Academic literature called attention to the structural flaws in CA practices \cite{roosa_certificate_2010,vratonjic_inconvenient_2013}. The Electronic Frontiers Foundation started an SSL Observatory that released a critical report about WebPKI in 2010 \cite{eckersley_observatory_2010}, to which the CA/B Forum found it necessary to publicly reply \cite{noauthor_statement_2010}. In April 2011, the CA/B Forum released a request for public comment on a new set of “Baseline Requirements for the Issuance and Management of Publicly-Trusted Certificates \cite{noauthor_public_2011}.” 
+
+Problems kept proliferating. Managers at Comodo, one of the top three CAs at the time, revealed that it had been compromised in a 15 March, 2011 attack that yielded the username and password of a Comodo Trusted Partner in Southern Europe. That entity then suffered an attack that resulted in a compromised account being used to issue nine digital certificates across seven different domains controlled by Yahoo, Google, Skype and Mozilla. All of these certificates were revoked immediately upon discovery. 
+
+The strongest incentive to clean up WebPKI was the massive disruption created by the July 2011 breach of DigiNotar, a major Dutch CA, by an Iranian hacker \cite{prins_interim_2011}. The compromise of this CA allowed the attacker to forge certificates for many major websites, compromising the websites and email services of the major browser firms. Google certificates were compromised and Google, Microsoft and Apple were forced to revoke trust of DigiNotar. 
+
+An analysis of the “security collapse in the HTTPS market” in 2011 \cite{arnbak_security_2014} applied concepts from the economics of information security to an analysis of the Web PKI ecosystem at that time. They asserted that the HTTPS authentication model allowed “any CA to sign certificates for any domain name,” leading to a “weakest link problem” and a “race to the bottom.” They argued that information asymmetries existed, making it very difficult for other stakeholders to know about the security of CAs. They spoke of “liability dumping” in which websites, browsers, and CAs push responsibility for the damage from security breaches on to end users or subscribers. They claimed that the CAs of authoritarian states “can issue a certificate for any website in the world, which will be accepted as trustworthy by browsers of all Internet users.” They also criticized concentration in the market, noting that “around 75\% of SSL certificates in use on the public Web have been issued by just three companies: Symantec, GoDaddy, and Comodo.” 
+
+Below, we show how each of the problems analyzed in \cite{arnbak_security_2014} were addressed and significantly mitigated if not eliminated by the collective governance arrangements that developed after 2011. The paper presented these as “market failures,” yet ultimately they were remediated not by government intervention but by industry-led collective action involving the CA/B Forum, nonprofit advocacy groups, and pressure from the browser vendors. 
+
+\subsection{The CA/Browser Forum version 2.0}
+
+The CA/Browser Forum as we know it today was forged in response to the DigiNotar Incident. It remains an unincorporated industry association, but in 2011-12 it became a more active and formalized vehicle to regulate certificate issuance and to coordinate trust. In November 2011, the Forum strengthened and finalized version 1.0 of its “Baseline Requirements for the Issuance and Management of Publicly Trusted Certificates.” Within a few years, the Forum oversaw the introduction of transparency, cybersecurity, and auditing standards for its members. 
+
+Critically, in the year following the DigiNotar incident, the CA/B Forum became more formalized, adopting written bylaws on 23 November 2012 drafted by Kirk Hall, then of AffirmTrust, who had a legal background. The Bylaws established officer titles, qualifications for membership, voting rules, and developed a process for creating working groups. Despite this formalism, the first version of the bylaws emphasizes the loose formation of the Forum, stating “The Forum has no corporation or association, but is simply a group of CAs and browsers which communicates or meets from time to time \cite{noauthor_bylaws_2012}.” However, these 2012 bylaws established a voluntary Forum Infrastructure Working Group to maintain the infrastructure that hosts its dialogue.
+
+\begin{table}[]
+    \caption{Number of Organizations in each CA/B Forum Constituency (2023)}
+    \centering
+    \begin{tabular}{cc}
+\toprule
+\textbf{Constituencies} & \textbf{Participating Organizations} \\
+\midrule
+Certificate Authorities & 55 voting organizations \\
+Browser Software Vendors & 11 voting organizations \\
+Associate Members & 7 non-voting organizations \\
+\toprule
+    \end{tabular}
+    \label{tab:num_orgs}
+\end{table}
+
+
+The bylaws identify two voting constituencies, Certificate Authorities and Browsers, and a third non-voting group of Associate Members (see Table \ref{tab:num_orgs}). Increasingly, Forum work takes place at the working group level. 
+
+While membership ensures an equal vote, it does not imply an equal level of participation in ideation and discussion. To get at engagement, we reviewed the publicly reported meeting minutes of the CA/B Forum which are archived through 2013 and include 369 posted meeting minutes including those from various working groups. As working groups are added the number of yearly meeting minutes grows. We were able to scrape these meeting minutes, extract, and then clean attendee records. Ultimately, this data provided attendance records for 553 participants from 123 organizations.
+
+\begin{figure}[ht]
+    \caption{CAs by Region}
+    \centering
+    \includegraphics[width=.8\linewidth]{fig6_cas.eps}
+    \label{fig:cas}
+\end{figure}
+
+\begin{figure}[ht]
+    \caption{Browsers by Region}
+    \centering
+    \includegraphics[width=.8\linewidth]{fig7_browsers.eps}
+    \label{fig:browsers}
+\end{figure}
+
+If we look not just at membership, but at the national headquarters of the firms represented by participants, the CA/Browser Forum is very clearly dominated by US firms (see Figures \ref{fig:attendance}). This chart and Figures \ref{fig:cas} do show a recent increase in the diversity of participants from other countries. US-headquartered firms represented, on average, about sixty percent of participants. Other prominent countries represented are concentrated in either Europe or East Asia.
+
+\begin{figure}
+    \centering
+    \caption{CA/B Forum Participation by Organizational HQ Region}
+    \includegraphics[width=\linewidth]{fig8_attendance.eps}
+    \label{fig:attendance}
+\end{figure}
+
+The vast majority of participants attend fewer than 20 meetings. However, a few highly active participants have attended more than two thirds of all recorded meetings. These highly active volunteers are leaders within the organization, show many years of active participation, and often represent major Certificate Authorities or Mozilla.\footnote{In Figures \ref{fig:attendance} and \ref{fig:orgtime}, the participation for each organization is calculated through the cumulative addition of the total number of participants attending all meetings throughout the year. This captures meeting frequency, the number of attendees from each organization, and the expanded scope of additional working groups.}
+
+\begin{figure}
+    \centering
+    \caption {CA/B Forum Top Organizational Participation Over Time}
+    \includegraphics[width=\linewidth]{fig9_orgtime.eps}
+    \label{fig:orgtime}
+\end{figure}
+
+After 2017, the Forum proliferated working groups to expand certificate standards to areas beyond the web, such as code signing and server certificates. The Subject Area Working Groups (WGs) include - S/MIME Certificate WG (2014), Code Signing Certificate WG (2015), Network Security WG (2017), Server Certificate WG (2018). 
+
+Of the highly participating entities displayed in Figure \ref{fig:orgtime},\footnote{Here, the participation for each organization is calculated through the cumulative addition of the total number of participants attending all meetings throughout the year. This captures meeting frequency, the number of attendees from each organization, and the expanded scope of additional working groups.} we see an increase in participation following 2017 in conjunction with the addition of the new working groups, which increased the venues for engagement. It is also notable that since 2013 it appears like the browsers have become more active participants. In 2022, Apple and Microsoft were the third and fourth most active participants in the forum. The CA/B Forum was described by one of our interviewees as “a place for the root stores to coordinate their policy, so that they don’t create conflicting policies, and to get feedback from the CAs on those policies.” With respect to compliance, they said “we have raised the bar significantly over the past 15 years.”
+
+\section{Equilibrium: The New Rules}
+
+In this section we study various policies and governance mechanisms that have come out of the CAB Forum for WebPKI. 1) The Baseline Requirements (BRs), 2) Certificate Transparency, 3) shorter certificate durations, and 4) Automation are the primary outcomes of institutional change and collective action to clean up authentication functions in WebPKI. There was also 5) a major action to remove trust from a CA perceived as not following the rules. Together, they constitute a rule-based equilibrium that coordinates the behavior and converges the expectations of stakeholders to achieve the public good of authentication of public keys. The convergence of stakeholder interests is revealed in subsection 6), an analysis of CA/B Forum voting distribution below.
+
+\subsection{1. The Baseline Requirements}
+
+The BRs are an equilibrium in which tighter and more costly requirements were imposed on the CA stakeholders. The process was driven by the Browser stakeholder group and larger, more technically advanced CAs. As a small group with large stakes, the Browsers were in the strongest position to initiate collective action and (using the leverage of inclusion in their root stores) induce compliance with the new standards. The 1.0 version of the CA/B Forum Baseline Requirements first went into effect on 1 July 2012. It tackled a range of issues including, “identity vetting, certificate content and profiles, CA security, certificate revocation mechanisms, use of algorithms and key sizes, audit requirements, liability, privacy and confidentiality, and delegation of authority.”\cite{noauthor_faq_nodate} The Baseline Requirements were revised about once every six months, utilizing formal ballots approving amended text. In April 2023, the CA/B Forum published version 2.0, consolidating edits from the Server Certificate Working Group Validation Subcommittee which substantially revised the language around certificate profiles and the application of RFC 5280 \cite{noauthor_comparison_nodate}.
+
+Other forms of industry collective action piggybacked on the CA/B Forum. The Certificate Authority Security Council (CASC) was formed in February 2013 as an advocacy body formed by Comodo, DigiCert, Entrust, GlobalSign, Go Daddy, Symantec, and Trend Micro. These major commercial CAs explicitly endorsed improving security through standards bodies, saying “CASC supports the efforts of the CA/Browser Forum and other standards-setting bodies in their important work and will continue to help develop reasonable and practical enhancements that improve trusted Secure Sockets Layer (SSL) and certificate authority (CA) operations \cite{ca_security_council_worlds_2013}.” The CASC was restructured and renamed in 2021 as the "Public Key Infrastructure Consortium."
+
+
+\subsection{2. Certificate Transparency}
+
+Certificate Transparency (CT) is a new tool supporting the self-regulation of authentication. It developed around leading CA/B Forum members and was actively discussed in the Forum, but is enforced by browser root store policies rather than CA/B Forum Baseline Requirements. CT was very much a response to the DigiNotar incident.\footnote{The website of the initiative states, “Certificate Transparency was a response to the 2011 attack on DigiNotar and other Certificate Authorities.” https://certificate.transparency.dev/} That incident revealed that the controller of a compromised CA can issue certificates that were not requested by and not known to the legitimate owner of a domain. CT combats such certificate mis-issuance by creating a public, shared log of certificate registrations so that anyone can check for illegitimate certificates issued for their domain. 
+
+Implementing CT requires the construction of an extensive, complex infrastructure, and the specification of standards governing the communications among its component parts. The initial proposal was published in June 2013 as IETF RFC 6962 by several Google employees \cite{laurie_certificate_2013}. The standard promotes the publication of append-only certificate logs that would be publicly auditable and improve assurances that certificates are linked to the appropriate entity. CT logs allow an organization to search newly published certificates to see if anyone is improperly using their organizational name.  
+
+As of August 2023, both Google and Apple require CT logs to be published by any CA accepted in their root stores. The CT infrastructure involves an open and growing set of voluntarily-run logging servers, a set of monitors that check the logs for suspicious activity, and modifications to the browsers (or user agents) that enable them to convey warnings or trust to end users regarding certificates that have not been properly logged. The infrastructure reflects collective action among diverse firms with an interest in Web security: Apple, Google, Cloudflare, Sectigo, DigiCert, Censys, Facebook, Let’s Encrypt, and sslmate \cite{noauthor_certificate_nodate}. 
+
+Like certificate duration (see \#3 below), CT initially sparked tension between CA and Browser stakeholders in the CA/B Forum. Browsers saw it as a vital check on certificate mis-issuance; many CAs saw it as added overhead that would retard their ability to issue certificates as quickly as their subscribers wanted. The 15 February 2014 CA/B Forum meeting minutes contain contentious discussions of CT. Google’s Ryan Sleevi stated, “while we can certainly appreciate the multi-stakeholder nature of [the CA/B Forum], it [CT] is certainly not in the interests of some CAs —their business interests are not aligned entirely with our security goals for our users \cite{noauthor_face_2014}.” As with certificate duration, this conflict of interest was resolved by a combination of unilateral action by browsers and gradual acceptance and cooperation by CAs. A statement from the official website of the group supporting CT provides a clear example of how smooth implementation of the new governance rules required collective agreements and negotiations:
+
+\begin{quote}
+“...no single organization could convince the entire Internet to adopt and benefit from [CT] at once. Similarly, user agents [browsers] could not begin requiring all websites to support CT at once due to the risk of breaking large numbers of websites. So the members of the CT ecosystem worked together to define the standards and to incrementally deploy and later enforce CT \cite{noauthor_community_nodate}.” 
+\end{quote}
+
+CT has rendered Certificate Revocation Lists (CRLs) and certificate pinning largely obsolete for mitigating certificate mis-issuance. They have limitations that CT helps to address. CRLs require CAs to maintain and publish frequently updated lists of revoked certificates, which can be inefficient and time-consuming. Additionally, relying solely on CRLs necessitates frequent checks by users, hindering real-time security. Certificate pinning, on the other hand, fixes a website's trust to a specific certificate or CA, but this becomes problematic if that CA becomes compromised. CT addresses these limitations by providing a public, centralized log of all issued certificates. This allows for efficient verification of a certificate's legitimacy and faster detection of revoked or suspicious certificates, offering a more dynamic solution compared to traditional methods. 
+
+However, CT deployment requires a substantial investment from browsers; implementations must minimize warnings and breakages to their users, who may switch browsers or bypass warnings. The risk of user bypass and browser switching means that to realize its full security benefits, most browsers must adopt CT.\footnote{“Initial implementation can be a substantial engineering effort. For example, Firefox’s experimental CT implementation has been disabled by default for over a year due to unresolved regressions. Firefox developers have expressed concerns about whether the security properties of CT are valuable enough to warrant this investment.”\cite[p. 222]{stark_does_2019}} CAs must also assume some of the burdens of CA implementation, but they have been incentivized to do so by browser requirements. Here again, collective action is facilitated by a small number of leading firms taking the initiative, gradually incentivizing adoption among CAs, and avoiding the need for subscribers or end users, a group too large to coordinate, to jointly take action.
+
+
+\subsection{3. Shorter Certificate Duration}
+
+As noted before, policy toward the expiration of certificates pits the interests of many CAs (and by proxy, their subscribers) against the interests of the Browsers (and by proxy, their users). As one IETF draft noted, “The shorter the life of the certificate, the less time there is for anything to go wrong.”\cite{housley_problems_2015} However, shorter durations increase the complexity of certificate management for subscribers.  
+
+Predictably, the issue of certificate duration was contentious within the CA/B Forum. The Browsers advocated 13 month durations, while CAs argued for longer durations or more extended periods to phase in shorter durations. In 2017, the CA/B Forum agreed to reduce the length of TLS certificate lifetimes down to 825 days (27.5 months) with unanimous support for the provision except for a few abstentions. Nevertheless, the Browser representatives insisted that a certificate lifetime of 13 months would make validation information more accurate, create better security habits for subscribers, and reduce the time to bring issued certificates into alignment with evolving baseline requirements and root store policies. The Certificate Authorities, in contrast, argued that shorter renewals would cause business disruptions and put undue burden on their customers, the website administrators. 
+
+Google proposed a vote to reduce certificate lifespans before the CA/B Forum in September of 2019. While the proposal (SC22) received the support of all seven participating Browsers it only received 35\% support from participating CAs and thus failed. This represents one of the most contentious votes before the Forum. 
+
+Despite the failed vote, Apple’s Trust Store announced at the Forum that they would \textit{unilaterally} implement the 13-month duration \cite{cimpanu_apple_2020}. Mozilla followed Apple’s lead and Google followed shortly after. The ability of the browsers with substantial market share to set certificate durations unilaterally demonstrates a power imbalance in standards well understood by the participants. Arguably, in this case the power imbalance allows the Browsers to be agents for a broader public good for Internet-users whereas the CAs are reflecting private interests.
+
+\subsection{4. Automation and “Free” Certificates}
+
+Let’s Encrypt (LE) represents a notable civil society effort initiated in the wake of DigiNotar and the Snowden revelations. LE offers subscribers a highly automated method of getting digital certificates at no charge. The project to build Let’s Encrypt was initiated in the Summer of 2012 and became operational in the second quarter of 2015. The team of two Mozilla employees together with individuals from the Electronic Frontier Foundation and the University of Michigan subsequently incorporated as Internet Security Research Group (ISRG) in May of 2013 \cite{aas_lets_2014}. Closely associated with the development of LE was the development of a new IETF standard, Automatic Certificate Management Environment (ACME). ACME describes “a protocol that a CA and an applicant can use to automate the process of verification and certificate issuance,” as well as methods to facilitate other certificate management functions, such as certificate revocation \cite{barnes_automatic_2019}.
+
+LE has transformed DV certificates into a free public good, and captured a very large market share. As shown in Figure \ref{fig:letsencrypt}, the Let’s Encrypt CA has taken over the bulk of the DV market, and accounts for 61\% of the total number of certificates counted by our methodology. Cross-signing from IdenTrust, a major CA, gave LE access to the root stores, so its intermediate certificates were widely recognized and rapidly adopted.\footnote{Cross-signing provides an alternative path to a root certificate; this redundancy can provide resilience to a subordinate certificate chain of trust.} Let’s Encrypt’s ISRG Root X1 certificate is now so widely recognized that it will allow its cross-signatures to expire in September 2024 \cite{gable_shortening_2023}.
+
+It is already evident that LE did not drive commercial CAs out of business, as some feared. But how are traditional CAs coping? How much does the regime rely on their survival? Commercial CAs have gravitated to OV and EV certificates, which are not as susceptible to automation. These services are sometimes bundled with security or website hosting.  
+
+\subsection{5. Enforcing the Rules: Untrusting Symantec}
+
+In September 2015, Google discovered that Symantec’s Thawte CA had issued an EV certificate for google.com as part of a testing process. Symantec had acquired two CAs in 2010 which had improperly issued certificates (Thawte and Geotrust). In response, Google requested in a blog post that Symantec adopt Certificate Transparency, amend its incident report, and improve overall security \cite{sleevi_google_2015}. Google claimed that Symantec CAs had improperly issued more than 30,000 certificates over the years, while Symantec disputed this and admitted to only 127 \cite{goodin_google_2017}.
+
+As the largest CA in the market, some Browser representatives perceived Symantec as “irresponsible” and thought of itself as too big to be disciplined. There was also a perception that it was not following consistent policies across the many CA brands it had acquired over the years. Unsatisfied with Symantec’s efforts to improve security over the subsequent 18 months, Google published a plan on 27 July 2017 to a development listserv clarifying that they would move to distrust Symantec-issued TLS certificates \cite{sleevi_intent_2020}.\footnote{Another one of our interviewees provided the following comment, “Symantec allowed at least four parties access to their infrastructure in a way to cause certificate issuance, did not sufficiently oversee these capabilities as required and expected, and when presented with evidence of these organizations' failure to abide to the appropriate standard of care, failed to disclose such information in a timely manner or to identify the significance of the issues reported to them.”} This announcement was shared with the CAs at an in-person annual CA/B Forum meeting. Over time, the move significantly reduced Symantec’s market share of certificate adoption.
+
+Browser action against root CAs is not unconstrained. Immediate and complete removal of a CA from the root store might cause widespread outages for users when encountering websites using that CA’s certificates. Google updated Chrome to nullify all currently valid certificates issued by Symantec-owned CAs, but to minimize user disruption, they staggered the nullification over time by decreasing the "maximum age" of Symantec-issued certificates over a series of browser software releases. With Symantec certificates representing over 30 percent of the Internet's valid certificates by volume in 2015, Google staggered the mass nullification over time.
+
+\section{Efficacy Measures}
+
+Assessing the efficacy of the regime can be done across a number of metrics. This includes 1) balloting behavior; 2) the growth in the number of certificates issued and in the use of encryption on the Web; 3) convergence in the contents of the different root stores; 4) a reduction in the number of CAs in the root stores; and 5) enhanced detection and revocation of mis-issued certificates.
+
+\subsection{1. Balloting Behavior}
+
+Voting behavior reflects the ability of the Forum to coordinate the interests and resolve conflicts among the two key stakeholder groups. Under the CA/B Forum governance rules, passage of a ballot requires the support of both a majority of browsers and 2/3rds of the voting CAs. Half of the current member organizations must be present for a quorum to be achieved. Between January 2014 and July 2023, 209 ballots were considered by the Forum and Subcommittees. Of these ballots 186 received quorum and 167 were passed. Table \ref{tab:vote_pattern} shows the voting patterns of CA and Browser members on ballots that reached quorum. Support is defined using the required voting threshold for passage. In the vast majority of cases, ballots receive either unanimous or near-unanimous consensus. CA and Browser behavior are fairly similar in this respect.
+
+\begin{table}[ht]
+    \centering
+    \caption{CA/B Forum Voting Pattern on Ballots that Reached Quorum (2014-23)}
+    \label{tab:vote_pattern}
+    \begin{tabular}{llcc}
+    \toprule
+    & \multicolumn{1}{c}{CAs Supported} & \multicolumn{1}{c}{CAs Opposed} \\
+    \midrule
+    Browsers Supported & 167 & 7 \\
+    Browsers Opposed & 8 & 4 \\
+    \midrule
+    \end{tabular}
+\end{table}
+
+\subsection{2. Growing use of encryption}
+
+While the HTTPS protocol was specified by RFC 2818 in 2000, it was not until years later that encryption on the web would become the norm. A number of factors led to website adoption including the 2013 Edward Snoweden revelations, the 2015 HTTPS Now campaign by EFF and the 2016 launch of Let’s Encrypt. Let’s Encrypt free certificates have shown consistent growth as demonstrated by Figure \ref{fig:letsencrypt}.\footnote{This statistics was taken from Let’s Encrypt as of 28 November 2023. https://letsencrypt.org/stats/} On 28 December 2013, Google measured encrypted traffic crossing its domains at 48\%. By 22 July 2023, that percentage was 95\%. In October 2013, Firefox measured 27\% of the web pages loaded with HTTPS, which grew to 79\% by July 2023. 
+
+\begin{figure}
+    \centering
+    \caption{Growth in Let’s Encrypt Certificates and Domains}
+    \includegraphics[width=\linewidth]{fig10_letsencrypt.eps}
+    \label{fig:letsencrypt}
+\end{figure}
+
+
+
+\subsection{3. Convergence across Browsers/OS’s}
+
+If externalities caused by poor CA security practices are the main driver of collective action, we should expect to see the gradual homogenization of the root stores across browser/OS producers over time. A common, standardized set of Baseline Requirements for CAs should reduce differences among the different software vendors’ lists of root-trusted CAs.  
+
+We observe substantial overlap in the Root Certificates admitted by the major browser trust stores. Using data collected from these stores, we compare the overlap among the three traditionally largest root programs, as shown in Figure \ref{fig:venn}.\footnote{We coded these entities for shared brand names. For example, ‘DigiCert Assured ID Root CA’ and ‘DigiCert Trusted Root G4’ would be coded as DigiCert.} While Microsoft's trust store has become more aligned with those of other browsers over time, it still includes a significant number of Certificate Authorities (CAs) not recognized by others. Notably, several of the CAs uniquely trusted by Microsoft are government-operated, including national CAs from the Netherlands, Saudi Arabia, Sweden, Switzerland, and Thailand.
+
+\begin{figure}
+    \centering
+    \caption {Overlap in Browser Trust Stores} 
+    \includegraphics[width=\linewidth]{fig11_venn.eps}
+    \label{fig:venn}
+\end{figure}
+
+% \footnote{We coded these entities for shared brand names. For example, ‘DigiCert Assured ID Root CA’ and ‘DigiCert Trusted Root G4’ would be coded as DigiCert.}
+
+\subsection{4. Reduced number of CAs in the root stores}
+
+We should also expect equilibrium around the common governance structure to reduce the number of CAs in the root stores. Examining archived root stores from these three browsers shows modest reductions in the number of root certificates listed in the Trust Stores over time (See Figure \ref{fig:rootcerts}. Microsoft declined from over 300 in 2016 to below 250 in 2023; Apple went from slightly over 200 in 2014 to nearly 150 in 2023. Mozilla followed the trajectory of Apple (or vice-versa) closely.
+
+\begin{figure}
+    \centering
+    \caption{Number of Root Certificates in Browser Trust Stores}
+    \includegraphics[width=\linewidth]{fig12_rootcerts.eps}
+    \label{fig:rootcerts}
+\end{figure}
+
+\subsection{5. Reduction of mis-issued certificates}
+
+A systematic study of CT efforts at Google found that implementation of CT helped prevent certificate breakage. “With over 60\% of the web’s HTTPS traffic now supporting CT”, there is minimal breakage, even with the rollout of new CT requirements. According to the study, “even when breakage does occur, it is often due to bugs or misconfigurations in how certificate authorities (CAs) implement CT \cite{zhang_rusted_2021}.”  
+
+Misissued certificates were already a declining problem according to a study conducted in 2018. More than 12\% of the issued certificates in 2012 contained errors or were mis-issued. Nearly one-third of these violated community recommendations, which at that time were loosely defined. In 2017, only 0.02\% of the issued certificates violated any form of standards \cite{kumar_tracking_2018}. While the global mis-issuance rate is low, this is predominantly due to a handful of large authorities that consistently issue certificates without error. The three largest CAs by the organization - Let's Encrypt, Comodo, and cPanel - signed 80\% of the certificates in our dataset and have near-zero mis-issuance rates. 
+
+\section{The Role of Governments}
+
+If trust on the Web is a public good, why haven’t governments provided the vehicle for it? Collective security is generally considered one of the primary functions of states. A review of theoretical literature on public goods and collective action provides several explanations for the absence of states from this regime, as well as normative reasons for keeping them at arm’s length. 
+
+One key finding of this research is that there should be a match between the scope of the externality to be dealt with through collective action, and the collective decision-making unit. As Boettke put it in \cite{lemke_elinor_2021} “Different public goods are most efficiently produced at different scales”; local governments pick up garbage, state governments administer most inter-city highways, and the national government provides protection from foreign invasion. The required scope of governance explains why global service providers, rather than territorial governments, would be developing the institutions governing WebPKI. States have not been authoritative players in Web PKI governance because the scope of the Web is global, not territorial. The jurisdictional fragmentation of governments does not match the transnational interoperability requirements of the Web. There is likely to be substantial variability in any laws or new institutions formed by national or lower-level governments to address issues of identity authentication. While international agreements are possible, achieving universal scope would take a very long time, and would be unlikely to overcome persistent political and military rivalries among certain blocs of nations. Many states will view any exposure or co-governance with certain other states as inherently insecure.
+
+Another reason is the intricate technical interdependencies in the system. In Governing the Commons, \cite{ostrom_governing_2015} Ostrom identified one of the key “design principles” for self-governance as groups’ autonomy to make and enforce rules for their own interactions rather than having them imposed by external agencies not directly affected by or knowledgeable about the system being governed. For effective governance, the processes of rule-making, monitoring, sanctioning and dispute resolution should be closely integrated with the people and organizations who actually use and produce the resources \cite{lemke_elinor_2021}. Web infrastructure operators have been the primary source of collective action to produce authentication and trust because they operate the various components of an integrated system and have more direct knowledge of the costs, functionalities and cost-benefit trade-offs involved. Direct intervention by states into the complex socio-technical ecosystem could easily be misguided. The absence of interference by state authorities has allowed the key actors in the space to self-organize their own governance mechanisms.  
+
+There are more fundamental problems with governmental involvement. After the Snowden revelations and following decades of debate about state attempts to undermine encryption by private actors \cite{jarvis_crypto_2020}, it is evident that governments must be classified as potential security adversaries, adversaries of both users and each other. Some industry experts have asserted that the Iranians executed the DigiNotar hack because they were not allowed to put their Certificate in the browser store, which would have allowed them to read the Gmail of their dissidents.\footnote{We thank an anonymous reviewer of this paper for this observation.} While many governments participate in the WebPKI as CAs for their own departments or citizens, governments can and have abused this authority to spy on Web traffic and users \cite{raman_investigating_2020, eckersley_syrian_2011, langley_maintaining_2015}.
+
+\section{Conclusion}
+
+This work identifies the private production of a public good in the digital certificate ecosystem. The public good is the authentication of the linkage between a public key and an identifier. Given that online threat actors seek to misappropriate others’ identities, authentication is a necessary security function for Web users. Governments sometimes serve this authentication function in our daily lives by assigning identification records like driver’s licenses for citizens and articles of incorporation for businesses. But in the global Web, that function has been assumed by private actors. 
+
+Market incentives first drove businesses to adopt certificates to establish trust in e-commerce and other online interactions. In its early days, the issuing of certificates was poorly controlled. Increased competition, information asymmetries, and externalities produced falling standards and security incidents that threatened Web industry leaders. With government intervention constrained by their territorial scope and the status of many governments as untrusted adversaries, an industry standards association, the CA/B Forum, served as the nexus for collective action to incrementally improve security and transparency. Intractable issues like a shortened Certificate length or transformative initiatives like Certificate Transparency were advanced outside of the Forum with individual corporate action.  
+
+Given the wealth of insights available to researchers exploring the contribution of multistakeholder models, these non-governmental industry-led initiatives should be understood as critical to the Internet’s success and as novel governance arrangements that depart from established regimes based on state sovereignty. More narrowly, the targeted technical consensus achieved between two stakeholder groups in the CA/B Forum and the pressure valve of independent Browser action appear to be effective governance features. Our analysis was limited to WebPKI, however the CA/B Forum’s working group on code signing, suggests the potential for other applications. These governance features, while seemingly novel, may be applicable to other industry-led standards initiatives. 
+
+There are a number of topics in this area worthy of future research. We would like to see future Internet governance and security research engage with the challenges that state actors face as Certificate issuers. Another important area of future research may be the prospect of governmental interventions in the Web PKI ecosystem, such as the initially proposed European Commission’s eIDAS rules. While there is some scholarly and policy literature on eIDAS, it is disconnected from studies of the Web PKI and shows little awareness of the potential clash between global self-governance and territorial state governance \cite{sharif_eidas_2022,lips_eidas_2020}. The impact of OS/browser concentration on the Web, as well as the impact of Let’s Encrypt’s growing dominance on the overall resilience of Web PKI, needs to be investigated. While we acknowledge that Certificate Authorities and Browsers/OSs are unique stakeholders that are attentive to the respective needs of website operators and internet users, we did not have the opportunity to explore this proxy relationship in greater depth. What information feedback loops inform this attention? What principal-agent challenges arise? 
+
+
+\section{Competing interests}
+No competing interest is declared.
+
+\section{Acknowledgments}
+The authors thank the anonymous reviewers for their valuable suggestions. This work was supported by a 2022 Research Grant from the Internet Society Foundation [ID: G-202201-05564].
+
+%USE THE BELOW OPTIONS IN CASE YOU NEED AUTHOR YEAR FORMAT.
+%\bibliographystyle{abbrvnat}
+%\bibliography{reference}
+
+
+\begin{thebibliography}{10}
+
+
+\bibitem{berkowsky_security_2017}
+Berkowsky JA, Hayajneh T. Security issues with certificate authorities. \textit{2017 IEEE 8th Annual Ubiquitous Computing, Electronics and Mobile Communication Conference (UEMCON)}. 2017, 449–55.
+
+\bibitem{farhan_exploring_2022}
+Farhan SM. Exploring the Evolution of the TLS Certificate Ecosystem. MS. Dissertation. Virginia Institute of Technology Department of Computer Science 2022.
+
+\bibitem{ma_tracing_2021}
+Ma Z, Austgen J, Mason J et al. Tracing your roots: 21st ACM Internet Measurement Conference, IMC 2021. \textit{Proceedings of the 2021 ACM Internet Measurement Conference} 2021:179–94.
+
+\bibitem{ma_whats_2021}
+Ma Z, Mason J, Antonakakis M et al. What’s in a name? Exploring CA certificate control: 30th USENIX Security Symposium, USENIX Security 2021. \textit{Proceedings of the 30th USENIX Security Symposium} 2021:4383–400.
+
+\bibitem{patil_evolving_2022}
+Patil VT, Shyamasundar RK. Evolving Role of PKI in Facilitating Trust. \textit{2022 IEEE International Conference on Public Key Infrastructure and Its Applications (PKIA)}. 2022, 1–7.
+
+\bibitem{stark_dirty_2023}
+Stark E. The Dirty Laundry of the Web {PKI}. Santa Clara, CA: USENIX Association, 2023. \url{https://www.usenix.org/conference/enigma2023/presentation/stark}
+
+\bibitem{stark_does_2019}
+Stark E, Sleevi R, Muminovic R et al. Does Certificate Transparency Break the Web? Measuring Adoption and Error Rate. \textit{2019 IEEE Symposium on Security and Privacy (SP)}. 2019, 211–26.
+
+\bibitem{samuelson_pure_1954}
+Samuelson PA. The Pure Theory of Public Expenditure. \textit{The Review of Economics and Statistics} 1954;\textbf{36}:387–9.
+
+\bibitem{sturn_public_2010}
+Sturn R. ‘Public goods’ before Samuelson: interwar Finanzwissenschaft and Musgrave’s synthesis. \textit{The European Journal of the History of Economic Thought} 2010;\textbf{17}:279–312.
+
+\bibitem{desmarais-tremblay_musgrave_2016}
+Desmarais-Tremblay M. Musgrave, Samuelson, and the Crystallization of the Standard Rationale for Public Goods. \textit{History of Political Economy},  2017;\textbf{49}:1.59-92.
+
+\bibitem{mcmillan_freerider_1979}
+McMillan J. The Free‐Rider Problem: A Survey. \textit{Economic Record} 1979;\textbf{55}:2.95–107.
+setcitestyle
+\bibitem{coase_lighthouse_1974}
+Coase RH. The Lighthouse in Economics. \textit{The Journal of Law \& Economics} 1974;\textbf{17}:357–76.
+
+\bibitem{lai_political_2008}
+Lai LWC, Davies SNG, Lome FT. The Political Economy of Coase’s Lighthouse in History (Part I): A Review of the Theories and Models of the Provision of a Public Good. \textit{The Town Planning Review} 2008;\textbf{79}:395–425.
+
+\bibitem{olson_logic_1971}
+Olson M. \textit{The Logic of Collective Action: Public Goods and the Theory of Groups}, Second Printing with a New Preface and Appendix. \textit{Harvard University Press}, 1971.
+
+\bibitem{kindleberger_standards_1983}
+Kindleberger CP. Standards as Public, Collective and Private Goods. \textit{Kyklos} 1983;\textbf{36}:377–96.
+
+\bibitem{berg_technical_1989}
+Berg SV. Technical Standards as Public Goods: Demand Incentives for Cooperative Behavior. \textit{Public Finance Quarterly} 1989;\textbf{17}:29–54.
+
+\bibitem{ostrom_governing_2015}
+Ostrom E. \textit{Governing the Commons: The Evolution of Institutions for Collective Action}. 1st ed. Cambridge University Press, 2015.
+
+\bibitem{ostrom_beyond_2010}
+Ostrom E. Beyond Markets and States: Polycentric Governance of Complex Economic Systems. \textit{American Economic Review} 2010;\textbf{100}:641–72.
+
+\bibitem{wagner_self-governance_2005}
+Wagner RE. Self-governance, polycentrism, and federalism: recurring themes in Vincent Ostrom’s scholarly oeuvre. \textit{Journal of Economic Behavior \& Organization} 2005;\textbf{57}:173–88.
+
+\bibitem{lemke_elinor_2021}
+Lemke J, Tarko V eds. \textit{Elinor Ostrom and the Bloomington School: Building a New Approach to Policy and the Social Sciences}. Agenda Publishing, 2021.
+
+\bibitem{north_institutions_1990}
+North DC. \textit{Institutions, Institutional Change and Economic Performance}. Cambridge: Cambridge University Press, 1990.
+
+\bibitem{knight_institutions_1992}
+Knight J. \textit{Institutions and Social Conflict}. 1st ed. Cambridge University Press, 1992.
+
+\bibitem{acemoglu_persistence_2008}
+Acemoglu D, Robinson JA. The Persistence and Change of Institutions in the Americas. \textit{Southern Economic Journal} 2008;\textbf{75}:281–99.
+
+\bibitem{hazlett_rationality_1990}
+Hazlett TW. The Rationality of U. S. Regulation of the Broadcast Spectrum. \textit{The Journal of Law \& Economics} 1990;\textbf{33}:133–75.
+
+\bibitem{jo_effect_2017}
+Jo A-M. The effect of competition intensity on software security - An empirical analysis of security patch release on the web browser market. La Jolla, CA, 2017, 1–27.
+
+\bibitem{dong_detection_2016}
+Dong Z, Kane K, Camp LJ. Detection of Rogue Certificates from Trusted Certificate Authorities Using Deep Neural Networks. \textit{ACM Trans Priv Secur} 2016;\textbf{19}:5:1-5:31.
+
+\bibitem{arnbak_security_2014}
+Arnbak A, Asghari H, van Eeten M \textit{et al}. Security Collapse in the HTTPS Market. \textit{Com of the ACM} 2014;\textbf{57}:47–55.
+
+\bibitem{specter_economics_2016}
+Specter MA. The economics of cryptographic trust : understanding certificate authorities. MS. Thesis. Institute for Data, Systems, and Society Department of Electrical Engineering and Computer Science at MIT. 2016.
+
+\bibitem{noauthor_mordor_2022}
+Certificate Authority Market Size \& Share Analysis - Growth Trends \& Forecasts. Mordor Intelligence. 2022. \url{https://www.mordorintelligence.com/industry-reports/certificate-authority-market}
+
+\bibitem{noauthor_polaris_2022}
+Certificate Authority Market Share, Size, Trends, Industry Analysis Report, 2022 - 2030. Polaris Market Research \& Consulting, Inc. 2022. \url{https://www.polarismarketresearch.com/industry-analysis/certificate-authority-market}
+
+\bibitem{noauthor_members_2013}
+Members list at CAB Forum. 2023. Website accessed 16 November 2023. \url{https://cabforum.org/members/}
+
+\bibitem{soghoian_certified_2012}
+Soghoian C, Stamm S. Certified Lies: Detecting and Defeating Government Interception Attacks against SSL (Short Paper). In: Danezis G (ed.). \textit{Financial Cryptography and Data Security}. Berlin, Heidelberg: Springer, 2012, 250–9.
+
+\bibitem{raman_investigating_2020}
+Raman RS, Evdokimov L, Wurstrow E et al. Investigating Large Scale HTTPS Interception in Kazakhstan. \textit{Proceedings of the ACM Internet Measurement Conference}. Virtual Event USA: ACM, 2020, 125–32.
+
+\bibitem{noauthor_tls-observatory_nodate}
+tls-observatory command - github.com/PinkNoize/tls-observatory - Go Packages. 2021. \url{https://pkg.go.dev/github.com/PinkNoize/tls-observatory#section-readme}
+
+\bibitem{roosa_certificate_2010}
+Roosa SB, Schultze S. The “Certificate Authority” Trust Model for SSL: A Defective Foundation for Encrypted Web Traffic and a Legal Quagmire. \textit{Intellectual Property \& Technology Law Journal} 2010;\textbf{22}:3–8.
+
+\bibitem{vratonjic_inconvenient_2013}
+Vratonjic N, Freudiger J, Bindschaedler V \textit{et al}. The Inconvenient Truth About Web Certificates. In: Schneier B (ed.). \textit{Economics of Information Security and Privacy III}. New York, NY: Springer, 2013, 79–117.
+
+\bibitem{eckersley_observatory_2010}
+Eckersley P, Burns J. An observatory for the SSLivserse. 2010. \url{https://www.eff.org/files/defconssliverse.pdf}
+
+\bibitem{noauthor_statement_2010}
+Statement of the CA/Browser Forum Concerning the EFF’s SSL Observatory. 2010. \url{https://cabforum.org/wp-content/uploads/EFF_SSL_Observatory.pdf}
+
+\bibitem{noauthor_public_2011}
+Public Comment Release Of “Baseline Requirements For The Issuance And Management Of Publicly-Trusted Certificates.” 2011. \url{https://cabforum.org/wp-content/uploads/Announcement-Baseline_Requirements.pdf}
+
+\bibitem{prins_interim_2011}
+Prins JR. Interim Report: DigiNotar Certificate Authority Breach “Operation Black Tulip.” Delft, Netherlands: Fox-IT BV, 2011.
+
+\bibitem{noauthor_bylaws_2012}
+Bylaws Of The Ca/Browser Forum, Adopted, Effective as of 23 November 2012. 2012. \url{https://cabforum.org/wp-content/uploads/CA-Browser-Forum-Bylaws-v.-1.0.pdf}
+
+\bibitem{noauthor_faq_nodate}
+FAQ for Baseline Requirements. CA/Browser Forum. https://cabforum.org/faq-about-the-baseline-requirements/
+
+\bibitem{noauthor_comparison_nodate}
+Comparison of changes documents. \textit{CA/Browser Forum GitHub}. \url{https://github.com/cabforum/servercert/compare/2c63814fa7f9f7c477c74a6bfbeb57e0fcc5dd5b..aa9fc5d0b2b59504a31638e880cb81c69aefa018}
+
+\bibitem{ca_security_council_worlds_2013}
+CA Security Council. World’s Leading Certificate Authorities Come Together to Advance Internet Security and Trusted SSL Ecosystem. 2014. 
+https://pkic.org/2013/02/14/worlds-leading-certificate-authorities-come-together-to-advance-internet-security-and-the-trusted-ssl-ecosystem/
+
+\bibitem{laurie_certificate_2013}
+Laurie B, Langley A, Kasper E. Certificate Transparency. Internet Engineering Task Force, 2013. \url{https://www.rfc-editor.org/rfc/rfc6962}
+
+\bibitem{noauthor_certificate_nodate}
+Certificate Transparency webiste as of 16 November 2023. \url{https://certificate.transparency.dev/}
+
+\bibitem{noauthor_face_2014}
+CA/B Forum. Face to Face Meeting minutes. 2014. 
+\url{https://cabforum.org/2014/02/19/2014-02-19-minutes-of-mountain-view-f2f/}
+
+\bibitem{noauthor_community_nodate}
+Community: Certificate Transparency website as of 16 November 2023. \url{https://certificate.transparency.dev/community/}
+
+\bibitem{housley_problems_2015}
+Housley R, O’Donoghue K. Problems with the Public Key Infrastructure (PKI) for the World Wide Web. Internet Engineering Task Force, 2015.
+
+\bibitem{cimpanu_apple_2020}
+Cimpanu C. Apple strong-arms entire CA industry into one-year certificate lifespans. \textit{ZDNET} 2020. 
+https://www.zdnet.com/article/apple-strong-arms-entire-ca-industry-into-one-year-certificate-lifespans/
+
+\bibitem{aas_lets_2014}
+Aas J. Let’s Encrypt. \textit{Boom Swagger Boom} 2014. \url{https://web.archive.org/web/20151208115156/https://boomswaggerboom.wordpress.com/2014/11/18/lets-encrypt/}
+
+\bibitem{barnes_automatic_2019}
+Barnes R, Hoffman-Andrews J, McCarney D \textit{et al}. Automatic Certificate Management Environment (ACME). Internet Engineering Task Force, 2019. \url{https://datatracker.ietf.org/doc/rfc8555/}
+
+\bibitem{gable_shortening_2023}
+Gable A. Shortening the Let’s Encrypt Chain of Trust. Let’s Encrypt 2023. \url{https://letsencrypt.org/2023/07/10/cross-sign-expiration.html}
+
+\bibitem{sleevi_google_2015}
+Sleevi R. Sustaining Digital Certificate Security. \textit{Google Security Blog} 2015. \url{https://security.googleblog.com/2015/10/sustaining-digital-certificate-security.html}
+
+\bibitem{goodin_google_2017}
+Goodin D. Google takes Symantec to the woodshed for mis-issuing 30,000 HTTPS certs [updated]. \textit{Ars Technica} 2017. 
+https://arstechnica.com/information-technology/2017/03/google-takes-symantec-to-the-woodshed-for-mis-issuing-30000-https-certs/
+
+\bibitem{sleevi_intent_2020}
+Sleevi R. Intent to Deprecate and Remove: Trust in existing Symantec-issued Certificates. groups.google.com 2020.
+
+\bibitem{zhang_rusted_2021}
+Zhang Y, Liu B, Lu C \textit{et al}. Rusted Anchors: A National Client-Side View of Hidden Root CAs in the Web PKI Ecosystem. \textit{Proceedings of the 2021 ACM SIGSAC Conference on Computer and Communications Security}. New York, NY, USA: Association for Computing Machinery, 2021, 1373–87.
+
+\bibitem{kumar_tracking_2018}
+Kumar D, Wang Z, Hyder M \textit{et al}. Tracking Certificate Misissuance in the Wild. \textit{2018 IEEE Symposium on Security and Privacy (SP)}. 2018, 785–98.
+
+\bibitem{jarvis_crypto_2020}
+Jarvis C. \textit{Crypto Wars: The Fight for Privacy in the Digital Age: A Political History of Digital Encryption}. 1st ed. CRC Press, 2020.
+
+\bibitem{eckersley_syrian_2011}
+Eckersley P. A Syrian Man-In-The-Middle Attack against Facebook. Electronic Frontier Foundation 2011. \url{https://www.eff.org/deeplinks/2011/05/syrian-man-middle-against-facebook}
+
+\bibitem{langley_maintaining_2015}
+Langley A. Maintaining digital certificate security. Google Online Security Blog 2015.
+
+\bibitem{sharif_eidas_2022}
+Sharif A, Ranzi M, Carbone R \textit{et al}. The eIDAS Regulation: A Survey of Technological Trends for European Electronic Identity Schemes. \textit{Applied Sciences} 2022;12:12679.
+
+\bibitem{lips_eidas_2020}
+Lips S, Bharosa N, Draheim D. eIDAS Implementation Challenges: 7th Conference on Electronic Governance and Open Society: Challenges in Eurasia, EGOSE 2020. Chugunov A, Khodachek I, Misnikov Y, \textit{et al}. (eds.). \textit{Electronic Governance and Open Society} 2020:75–89.
+
+
+
+
+% \bibitem{}
+
+\end{thebibliography}
+
+
+
+% 62. Silvia Lips, Nitesh Bharosa, and Dirk Draheim. eIDAS
+% Implementation Challenges: 7th Conference on Electronic
+% Governance and Open Society: Challenges in Eurasia,
+% EGOSE 2020. Electronic Governance and Open Society,
+% pages 75–89, 2020. Publisher: Springer.
+
+
+
+
+
+% %% sample for biography with author's image
+% \begin{biography}{{\color{black!20}\rule{77pt}{77pt}}}{\author{Author Name.} This is sample author biography text. The values provided in the optional argument are meant for sample purposes. There is no need to include the width and height of an image in the optional argument for live articles. This is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text.}
+% \end{biography}
+
+% %% sample for biography without author's image
+% \begin{biography}{}{\author{Author Name.} This is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text this is sample author biography text.}
+% \end{biography}
+
+\end{document}

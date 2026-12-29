@@ -1,0 +1,8 @@
+﻿category,paper_figure11_published_brand_count,reproduced_2023_sha256_certificate_count,difference,verified_brand_count,interpretation
+Microsoft_only,38,102,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+Apple_only,7,22,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+Mozilla_only,2,16,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+Microsoft_Apple_only,9,27,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+Microsoft_Mozilla_only,6,19,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+Apple_Mozilla_only,3,6,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units
+all_three,52,103,NOT_COMPARABLE: paper counts brands; reproduction counts certificate DER fingerprints,NA,published aggregate and raw-certificate count use different units

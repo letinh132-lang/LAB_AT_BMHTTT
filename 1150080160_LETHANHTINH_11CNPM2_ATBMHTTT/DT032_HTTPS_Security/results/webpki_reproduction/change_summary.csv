@@ -1,0 +1,7 @@
+﻿store,historical_root_certificates,latest_root_certificates,retained,added_in_latest_repository,absent_in_latest_repository,source_dates_historical,source_dates_latest,interpretation
+Apple,158,156,118,38,40,2023-07-27,2025-12-28,observed membership differences only; absence is not proof of revocation
+Google,129,145,89,56,40,2022-10-16,2026-06-21,observed membership differences only; absence is not proof of revocation
+Microsoft,251,316,210,106,41,2023-06-11,2026-10-25,observed membership differences only; absence is not proof of revocation
+Mozilla,144,113,94,19,50,2023-07-27,2026-11-22,observed membership differences only; absence is not proof of revocation
+OpenJDK,89,89,89,0,0,2022-01-23,2022-01-23,observed membership differences only; absence is not proof of revocation
+Oracle,93,93,93,0,0,2020-01-16,2020-01-16,observed membership differences only; absence is not proof of revocation

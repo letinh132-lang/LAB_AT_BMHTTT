@@ -1,0 +1,4 @@
+﻿analysis_type,store_a,store_b,intersection_published_brand_groups,union_published_brand_groups,jaccard_published_aggregate,raw_data_reconstruction
+published_aggregate_secondary_analysis,Microsoft,Apple,61,115,0.530434782609,separate; see jaccard_fingerprint.csv
+published_aggregate_secondary_analysis,Microsoft,Mozilla,58,110,0.527272727273,separate; see jaccard_fingerprint.csv
+published_aggregate_secondary_analysis,Apple,Mozilla,55,79,0.696202531646,separate; see jaccard_fingerprint.csv

@@ -1,0 +1,2 @@
+﻿analysis_type,source,n_ballots_with_quorum,both_support,browser_support_ca_oppose,browser_oppose_ca_support,both_oppose,raw_agreement,cohen_kappa,note
+published_aggregate_secondary_analysis,"paper Table 2, p. 12; counts copied from published table",186,167,7,8,4,0.919354838710,0.304932735426,aggregate re-analysis only; not row-level ballot data

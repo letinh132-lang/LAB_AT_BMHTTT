@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="2" failures="0" skipped="0" tests="2" time="0.983" timestamp="2026-11-23T00:53:36.746294+07:00" hostname="LAPTOP-D1LMSN48"><testcase classname="" name="tests.test_lab_connection" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\hoc\GK_ATHTTT\DT032_HTTPS_Security\tests\test_lab_connection.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_lab_connection.py:3: in &lt;module&gt;
+    from playwright.sync_api import Page, expect
+E   ModuleNotFoundError: No module named 'playwright'</error></testcase><testcase classname="" name="tests.test_mixed_content" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\hoc\GK_ATHTTT\DT032_HTTPS_Security\tests\test_mixed_content.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests\test_mixed_content.py:5: in &lt;module&gt;
+    from playwright.sync_api import Browser
+E   ModuleNotFoundError: No module named 'playwright'</error></testcase></testsuite></testsuites>

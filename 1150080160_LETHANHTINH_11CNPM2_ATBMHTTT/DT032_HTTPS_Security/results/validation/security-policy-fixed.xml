@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="8" failures="0" skipped="0" tests="12" time="3.823" timestamp="2026-11-23T02:21:48.858236+07:00" hostname="LAPTOP-D1LMSN48"><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[vulnerable-redirect_missing-True]" time="2.061"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[vulnerable-hsts_missing_or_short-True]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[vulnerable-http_script_on_https_page-True]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[vulnerable-tls13_only_policy_violation-True]" time="0.000"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[hardened-redirect_missing-False]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[hardened-hsts_missing_or_short-False]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[hardened-http_script_on_https_page-False]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_security_findings_match_seeded_ground_truth[hardened-tls13_only_policy_violation-False]" time="0.001"><error message="failed on setup with &quot;ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)&quot;">tests\test_security_policy_matrix.py:11: in evaluations
+    return {mode: evaluate_target(mode) for mode in ('vulnerable', 'hardened')}
+                  ^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:130: in evaluate_target
+    tls12 = tls_probe(ports['https_port'], cert, ssl.TLSVersion.TLSv1_2)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tools\dt032_audit.py:81: in tls_probe
+    conn.request('GET', '/')
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1358: in request
+    self._send_request(method, url, body, headers, encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1404: in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1353: in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1113: in _send_output
+    self.send(msg)
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1057: in send
+    self.connect()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\http\client.py:1499: in connect
+    self.sock = self._context.wrap_socket(self.sock,
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:455: in wrap_socket
+    return self.sslsocket_class._create(
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1076: in _create
+    self.do_handshake()
+C:\Users\Admin\AppData\Local\Python\pythoncore-3.14-64\Lib\ssl.py:1372: in do_handshake
+    self._sslobj.do_handshake()
+E   ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1081)</error></testcase><testcase classname="tests.test_security_policy_matrix" name="test_http_hardened_hsts_is_not_trusted_on_http" time="0.007" /><testcase classname="tests.test_security_policy_matrix" name="test_redirect_does_not_trust_attacker_host" time="0.003" /><testcase classname="tests.test_security_policy_matrix" name="test_unknown_http_path_behavior[5080]" time="0.004" /><testcase classname="tests.test_security_policy_matrix" name="test_unknown_http_path_behavior[5180]" time="0.020" /></testsuite></testsuites>

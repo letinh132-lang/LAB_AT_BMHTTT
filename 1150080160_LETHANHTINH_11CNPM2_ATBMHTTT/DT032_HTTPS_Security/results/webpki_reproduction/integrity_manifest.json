@@ -1,0 +1,28 @@
+{
+  "generated_at_utc": "2026-12-14T17:33:46.570213+00:00",
+  "article_doi": "10.1093/cybsec/tyaf018",
+  "historical_repository": {
+    "commit": "7de3895497975d8d1b4617d9426f642251d52355",
+    "commit_time_utc": "2023-07-30T00:18:00Z",
+    "remote": "https://github.com/nabla-c0d3/trust_stores_observatory.git",
+    "branch": "detached"
+  },
+  "latest_repository": {
+    "commit": "6f5526e2eb22ee5834914c85801a2a326e5a19c9",
+    "commit_time_utc": "2026-11-22T05:28:03Z",
+    "remote": "https://github.com/nabla-c0d3/trust_stores_observatory.git",
+    "branch": "master"
+  },
+  "source_retrieval_time": "not recorded; repositories were already present in workspace",
+  "historical_cutoff_rule": "first-parent origin/HEAD commit not later than 2023-07-31T00:00:00Z",
+  "paper_figure5_reference_date": "2023-07-30, as cited in article text; store-specific date_fetched retained in source_manifest.csv",
+  "figure11_12_date": "not stated explicitly in article text; no assumed equality with Figure 5",
+  "trust_purpose_limitation": "Trust-store membership is recorded. TLS server authorization is not inferred from root-store presence.",
+  "brand_mapping_status": "author-provided mapping was not found in the supplied supplement or repository files; all local mappings remain UNVERIFIED",
+  "counts": {
+    "historical_records": 864,
+    "latest_records": 912,
+    "brand_mapping_records": 1776,
+    "verified_brand_mapping_records": 0
+  }
+}

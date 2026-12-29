@@ -1,0 +1,7 @@
+﻿root_store,source_file,date_fetched,declared_count,extracted_count,unique_fingerprints,duplicate_count,count_matches,source_sha256
+Apple,apple.yaml,2023-07-27,158,158,158,0,True,271b6249047337c58e6842522fb2d3081b7abde4dc80d6c3d6b8b32d50607e14
+Google,google_aosp.yaml,2022-10-16,129,129,129,0,True,9caba1e872bec92593f5eab9b71ee6038ff4339976773675b6d18ac9f0c57e3b
+Microsoft,microsoft_windows.yaml,2023-06-11,251,251,251,0,True,47b71e2bc957d7c1c9696f1fc9a484c61a92431d2f098e527fdbdf34b6a5935a
+Mozilla,mozilla_nss.yaml,2023-07-27,144,144,144,0,True,fc41c1fca1e509418250f16395f80f9500252f84cafced21008cfb6e8e838f58
+OpenJDK,openjdk.yaml,2022-01-23,89,89,89,0,True,5fc26f68482b00cf8d6284d50097d7cfcec43a876b08c54c1e458e0f7a644f51
+Oracle,oracle_java.yaml,2020-01-16,93,93,93,0,True,3968a876cbf552ae45b7aedac2bb087679480fa46eadfdc92ccf8d6bb7feefc5

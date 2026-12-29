@@ -1,0 +1,540 @@
+﻿
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:105:%\textbf{Availability:} .\\
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:106:%\textbf{Contact:} 
+\href{name@email.com}{name@email.com}\\
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:107:%\textbf{Supplementary information:} 
+Supplementary data are available at \textit{Journal Name}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:108:%online.}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:109:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:110:\abstract{This paper provides a detailed 
+analysis of how private actors cooperate to facilitate authentication and provide trust and security to the Web. The 
+World Wide Web’s Public Key Infrastructure (WebPKI) is a global governance structure forged through collective action 
+among industry actors. Drawing on collective action theory and institutional analysis, we show how this regime of 
+non-state actors produces a public good - global authentication of website identities - in a way that enhances 
+security, privacy, and trust for websites and their users. Stakeholder analysis demonstrates how the production of 
+digital certificates and the utilization of certificates for authentication and encryption necessitate 
+interdependencies among Certificate Authorities (CAs) and Browsers/Operating Systems. These relationships are 
+institutionalized by the Certificate Authority/Browser (CA/B) Forum and other voluntary industry organizations. Since 
+their founding, these institutions have developed through stages of formalization, specialization, and expansion of 
+their scope, and have sought to address various security and efficiency challenges through new standards. We conclude 
+by exploring some measures for evaluating the efficacy of this governance regime. Quantitative findings include 
+assessments of CA market concentration, institutional membership and participation trends, stakeholder voting 
+behavior, and the composition of Browser root stores.}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:111:\keywords{WebPKI, Internet Governance, 
+Institutional Analysis, Political Economy, Cybersecurity}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:112:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:113:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:114:\maketitle
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:115:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:116:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:117:\section{Introduction}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:118:Security has been characterized by some as a 
+public good and by others as a private good. In real-world, empirical settings, it obviously can be either one. Police 
+and governmental military forces,  non-market organizations supported by taxes, provide collective security at the 
+local and national level. Nevertheless, individuals still subscribe to home security services by buying locks, 
+surveillance cameras, and guns in the market for private goods.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:160:    \item     We obtained data on the identity, 
+company affiliation, and meeting attendance of CA/B Forum participants from published meeting minutes by scraping the 
+publicly available records. The records, which span twice-monthly meetings from 24 January 2013 to 28 July 2022, 
+yielded information on 564 individuals, including their organizational affiliation and the number of meetings they 
+attended over time.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:161:    \item     We conducted 10 semi-structured 
+interviews with practitioners who had high participation rates in the CA/B Forum meetings. Our choice of interview 
+subjects was not random and favored some of the most active participants, sought to balance representatives of 
+browsers and CAs, and to find some diversity of world regions. A pre-defined interview guideline ensured consistency 
+while allowing for in-depth exploration. The guideline covered individual experiences within the CA/Browser Forum, 
+organizational histories of engagement and policy adoption, observations on competition and contentious issues within 
+the forum, and participant perspectives on the forum's consensus-building process, pace of change, and future 
+challenges.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:162:    \item     We used keyword searches on the 
+scraped dataset and retrieved meeting minutes that addressed some of the known areas of change, conflict, and 
+negotiations. We manually read these minutes to identify issues of contention or discussions of significant decisions.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:163:    \item     We counted and reviewed the 
+ballots of the CA/B Forum from 2012 to 2022, which are available online.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:164:    \item     We developed a measure to estimate 
+the market share of Certificate Authorities, the market share of different browsers, and levels of adoption of 
+encryption and certificate transparency, and cross-checked it with third-party sources for accuracy.
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:165:    \item     We collected, and compared records 
+of the certificates listed in browser root stores.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:166:\end{itemize}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:167:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:168:Our empirical findings are targeted to support 
+the institutional analysis; this differs from the more measurement-focused work of Stark et al. \cite{stark_does_2019} 
+which investigated Certificate Transparency adoption, Jo’s \cite{jo_effect_2017} study on the economics of browser 
+software vulnerabilities, and Dong, et al’s \cite{dong_detection_2016} study of vulnerable certificates issued by 
+trusted CAs. While we developed our own market share measurements, we did not collect the pricing data seen in Arnbak 
+\cite{arnbak_security_2014}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:169:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:170:\section{Step 1: Authentication as a public good}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:171:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:172:Understanding the role of and need for 
+collective action in WebPKI requires a description of the technical system. The following paragraph and Figure 
+\ref{fig:chain_of_trust} provide an abbreviated overview sufficient to highlight the governance issues.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:173:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:190:    
+\includegraphics[width=\linewidth]{fig1_chain_of_trust.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:191:    \caption{Process Diagram}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:192:    \label{fig:chain_of_trust}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:193:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:194:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:195:WebPKI does not have a single, centralized root 
+like the domain name system (DNS).\footnote{The DNS name space operates as a strict hierarchy with a uniform list of 
+top level domains in a single, global root zone maintained by PTI, which is currently a subsidiary of ICANN.} Instead, 
+the chain of authentication terminates in multiple root stores. They are administered by producers of browser 
+softwares and operating systems, which embed lists of trusted CAs in their software. Currently there are six primary 
+WebPKI trust hierarchy termination points \cite{ma_tracing_2021}:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:196:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:197:\begin{itemize}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:198:    \item Apple 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:199:    \item Microsoft 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:200:    \item Mozilla
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:201:    \item Google 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:202:    \item Oracle
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:203:    \item Java 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:207:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:208:The authentication process creates strong 
+technical interdependencies between browser software (clients), the CA services, and the websites (servers) acquiring 
+certificates for HTTPS. The user’s browser software must read the website’s digital certificate and check its trust 
+chain to see if it can be authenticated. It notifies the user of danger if the certificate is invalid or the CA cannot 
+be trusted. It displays a green lock icon or some other signal if it has been properly authenticated. The system is 
+supposed to prevent users from relying on certificates of untrustworthy CAs, or on expired or invalid certificates. 
+Its reliance on functional interdependencies across many autonomous actors is one of the reasons why private sector 
+cooperation has taken the lead in establishing governance arrangements. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:209:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:210:\subsection{Why is Authentication a Public Good?}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:211:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:212:We still have not fully explained why the WebPKI 
+necessitates \textit{collective action} to produce a \textit{public good}. Public goods, to recall, are non-rival and 
+non-exclusive. Like all information, knowledge about the trustworthiness of CAs is non-rival in consumption, but it is 
+possible for someone possessing this knowledge to exclude others from it. The root stores are maintained by software 
+vendors, which are competing private firms, and information about trustworthiness is embedded in their commercial 
+software products. The vendors could keep this information private if they thought it would give their products a 
+competitive advantage. But in fact, they do not exclude others. They all openly share the contents of their root 
+stores, and cooperate in maintaining a common institutional rule set - the CA/B Forum Baseline Requirements. They also 
+maintain a shared infrastructure for certificate transparency. Why do these firms engage in collective action and 
+treat the data needed for accurate authentication as a public good? 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:213:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:214:There are two answers. One is that the software 
+vendors - especially the web browsers - have a huge vested interest in maintaining general public confidence in the 
+security of the Web. By supporting confidential and secure communications for everyone encryption and authentication 
+encourage more users to participate in online commerce and culture. Effective authentication makes everyone on the Web 
+- consumers, suppliers, and operators - better off; there are no benefits to exclusion. The other, closely related 
+reason is that untrustworthy CAs or mis-issued certificates create externalities across all websites and all browsers. 
+Specter \cite[p. 56]{specter_economics_2016} argues that the sharing of public keys and cross-signing by intermediary 
+CAs means that trust cannot be produced and consumed as a private good by website operators or individual browser 
+users:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:215:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:216:\begin{quote}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:217:    “[A] user can explicitly distrust a root, … 
+but intermediates and the number of leaves each intermediate owns are often not known. The result is that the CA 
+system has become so interdependent that it is functionally impossible for a user, however knowledgeable, to distrust 
+a specific certificate authority \cite[p. 57]{specter_economics_2016}.”
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:218:\end{quote}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:219:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:220:Arnbak et al \cite[p. 52]{arnbak_security_2014} 
+make a similar point, “The failure of a single CA impacts the whole ecosystem, not just that CA’s customers.” Even if 
+the software vendors’ narrow self-interest led them to not be fully committed to the public good of security, the 
+externalities would come back to bite them. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:221:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:222:Trustworthiness, however, remains a private good 
+for Certificate Authorities (CAs). CAs derive exclusive benefits from achieving certain levels of integrity and trust, 
+and face targeted penalties when they fall short. To be viable, a CA must be accepted into the root stores — either 
+directly or through intermediaries — otherwise, no one will purchase their certificate services. A clear indication of 
+trust’s private good nature is that CAs with root status can monetize it in acquisitions: the sale price of a CA is 
+directly influenced by whether it is included in a browser’s root store.\footnote{There is a secondary market for CA 
+root status, as a CA’s acquisition price will reflect its root status. Although root programs are costly, browser 
+vendors do not appear to auction off access.}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:223:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:224:The techno-economic ecosystem, however, also 
+imposes clear limits upon the scope of collective action. If software vendors need to cooperate to maximize the 
+trustworthiness of CAs, then why do they not come together to maintain a common, jointly administered root store? The 
+answer seems to be that each vendor wants to maintain private control of the security trade-offs and risks related to 
+their own software products. These risks and trade-offs may vary with the characteristics of the software. We note 
+below, that each root store maintains slightly different lists of root certificates. Instead of a common, collectively 
+produced root store, we get transparency and coordinated standards and policies regarding certificate issuance. 
+However, each Browser vendor can still make independent decisions about which CAs they will trust. Because of the 
+small number of browser producers, it is relatively easy for them to coordinate major actions when necessary. For 
+example, each major browser decided to withdraw trust from DigiNotar, a compromised CA, within days of each other. The 
+WebPKI governance regime has arrived at a mix of autonomy and coordination in the maintenance of root stores. But the 
+important point is that the burden of supporting a general \textit{public} good (authentication of public keys) has 
+been assumed by leading \textit{private} actors in the industry, not by governments, regulatory agencies, or public 
+law.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:225:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:226:\section{Step 2: Stakeholders}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:227:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:228:We identify four categories of stakeholders in 
+the WebPKI institution: Certificate Authorities (issuers of certificates), Browser/OS vendors, Subscribers 
+(certificate consumers), and Web End Users (relying parties on certificates). As we shall see, due to transaction 
+costs, only the first two are direct participants in collective action around authentication. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:229:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:230:\subsection{Certificate Authorities (CAs)}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:231:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:232:As noted before, CAs issue digital certificates 
+that bind a public key to an identifier. The commercial CA market is surprisingly small. The company Mordor 
+Intelligence estimates a market size of 160 million USD in 2023 \cite{noauthor_mordor_2022}. Another market 
+intelligence firm estimated market value at 127 million USD in 2021 \cite{noauthor_polaris_2022}. The CA/B Forum had 
+55 members in the CA category as of July 2023 \cite{noauthor_members_2013}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:255:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:256:\subsection{Browser/OS vendors}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:257:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:258:Browsers act as gateways into the Web ecosystem. 
+Through advertising revenue and data collection, the browsers profit indirectly from attracting more users and more 
+traffic. Browsers’ interest in authentication is closely aligned with that of the end users. End users (clients) can 
+be considered “relying parties” in the certificates. Users adopt browser software to navigate the Web and want their 
+communications and identity safe from external attack. The software vendors’ position in the ecosystem often puts them 
+at odds with the interests of CAs. From the Browsers’ point of view, CAs should do as much work as possible to verify 
+certificate holders, and the certificates should be updated as often as possible to protect against compromise or 
+obsolescence.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:259:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:260:While browsers/software vendors are generally 
+good proxies for end user security, their interactions with CAs are constrained by user demand for compatibility and 
+access. Overly aggressive enforcement of what they consider to be secure certificate policies might prevent users from 
+accessing many websites. Constant warnings to click away from a site might prompt users to replace browsers that block 
+connections or issue warnings with less secure products that do not erect barriers to access. Access barriers also 
+undermine user confidence and suppress usage, just as security vulnerabilities do. Hence, while browsers’ control of 
+the root stores gives them a powerful position, they cannot unilaterally dictate the practices of CAs but must 
+negotiate standards with them, nor can they unilaterally impose security standards on end users as their actions are 
+constrained by user choices. By the same token, the prospect of user defection due to high security standards 
+strengthens the incentives of browsers to engage in collective action with other browsers - if they all adopt the same 
+standards the impact of user defection will be minimized. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:261:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:262:The browser market is concentrated. Over the 
+past decade, the producers of browser software have become increasingly aligned with the dominant operating system 
+(OS) vendors: Apple (iOS), Microsoft (Windows), and Google (Android). These three platforms account for 87\% of the 
+desktop browser use, while Safari and Chrome alone account for 90\% of mobile browser use.\footnote{ 
+gs-statcounter.com ‘Desktop Browser Market Share Worldwide’ (2024 average)}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:263:  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:264:\begin{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:265:    \caption{Browser Adoption Shares for 
+Desktops in 2024 - Source: gs-statcounter.com}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:266:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:267:    
+\includegraphics[width=.9\linewidth]{fig3_desktop.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:268:    \label{fig:desktop}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:274:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:275:    
+\includegraphics[width=.9\linewidth]{fig4_mobile.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:276:    \label{fig:mobile}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:277:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:278:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:279:Different browsers will choose to admit 
+different Certificate Authorities into their Root Stores. While they recognize the need for collective action to 
+impose standards on CAs, as noted before, they want to maintain firm-level control of their own root programs. Using 
+records pulled on July 30, 2023 from Alban Diquet’s Trust Stores Observatory, we can identify the number of CA Roots 
+listed by Browser Trust Stores \cite{noauthor_tls-observatory_nodate}.\footnote{Root certificates should be 
+distinguished from Certificate Authorities; a single CA can operate multiple root certificates. While an imperfect 
+proxy for corporations with complex ownership structures, if coded for brand names, the number of actors admitted into 
+the trust stores is less than half that of total root certificates.}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:280:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:281:\begin{figure}
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:282:    \caption{Count of CAs in Browser Root Stores}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:283:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:284:    
+\includegraphics[width=\linewidth]{fig5_acceptedcas.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:285:    \label{fig:aceptedcas}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:286:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:287:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:288:\subsection{Certificate Subscribers}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:289:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:290:This stakeholder group includes Web server 
+operators, website owners, corporate network managers, and other organizations who buy or install digital 
+certificates. Certificate subscribers, who number in the millions, are not directly represented in the membership 
+structure of the CA/B Forum; the CA stakeholders are \textit{de facto} proxies for their interests. Subscribers’ 
+interest in lowering the cost and maximizing the efficiency of the authentication process is balanced by their 
+interest in the reliability of the authentication services. Some of the actors in this class are experienced ICT 
+managers with knowledge of WebPKI operations and the reliability of CAs, but they still need to outsource this 
+function to CA services.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:295:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:296:Like Subscribers, end users (the individuals who 
+download browser clients and use them to navigate the Web) are not formally represented in the CA/Browser Forum’s 
+membership structure. Their capability for collective action is even more limited than subscribers because they are 
+even more diverse and numerous. Their interests are proxied by the Browser vendors. The purchase, installation, 
+revocation and management of digital certificates is largely invisible to them. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:297:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:298:End users choose one of three major software 
+ecosystems (Android, iOS, Windows), the use of which is sticky over the long term due to high switching costs. 
+Regardless of OS choice, they can use almost any browser, any app, and access any website. They have the choice to 
+ignore or override browser warnings, but they rely heavily on the Browsers for warnings/advice and usually follow it. 
+Their security incentives are similar to the Browsers in that they want generalized safety and security in their Web 
+interactions, they want their login information and other sensitive data to be confidential in transport, they want 
+their interactions with e-commerce transactions to be secure and confidential, and they want to avoid data breaches, 
+cybercrime, phishing scams and the like.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:299:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:300:Some of the existing literature on the security 
+economics of Web PKI refers to the concentration of market power in the hands of the browsers and/or the information 
+asymmetries between users and CAs. As we will show below, these analyses tend to misunderstand the public good nature 
+of Web PKI authentication. While the browsers do have discretionary power over which CAs they include in their root 
+stores, they do not participate in the CA market and do not gain economically from arbitrary or discriminatory 
+exclusions. Their primary interest is in the security of Web traffic. Likewise, while users are not in a position to 
+know very much about which CAs are trustworthy, the browsers \textit{are} in such a position, and can use their power 
+over root stores to implement that knowledge in a way that supplies that knowledge to end users.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:301:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:302:\section{Step 3: Institutional Formation}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:303:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:304:Because institutionalization is path-dependent, 
+understanding the institutional equilibrium requires looking at its history. The process of institutionalization in 
+this case was driven by critical events that disrupted established patterns or provoked new initiatives to solve 
+problems.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:305:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:306:The early CA industry was experimental and not 
+well organized. For the first ten years (1995-2005), certificates were issued with no rules at all, according to one 
+of our interviews. The CA/Browser Forum was founded in 2005 by a meeting in New York City initiated by Comodo, one of 
+the larger CAs at the time. According to one of the participants in that meeting, its ostensible purpose was to “come 
+up with a plan to kill DV Certs.” The emergence of low-cost DV (domain-verified) certificates from CAs like Geotrust 
+and GoDaddy at that time was perceived as a threat by incumbent CAs because it was turning the certificate business 
+into a low-margin, high-volume industry. The impetus for browser-CA collective action, in other words, came from a 
+perception that competition from DV certificate-issuers was contributing to a “race to the bottom” in which CAs were 
+prioritizing volume over security and issuing certificates to anyone. A common “baseline” set of requirements enforced 
+by the browser software was seen as the answer to that problem. The original proposal was to use the leverage of 
+browsers to mandate an OV profile for all publicly-trusted certificates. Instead, the 2005 New York meeting morphed 
+into the CA/B Forum, an unincorporated, informal meeting ground for CAs and Browsers. Its main accomplishment was to 
+develop baseline requirements for EV certificates in 2007. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:307:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:308:These early efforts did not succeed in 
+regulating the issuance of certificates. As the Internet grew, criticism of the inadequacies of the digital 
+certificate system mounted. Academic literature called attention to the structural flaws in CA practices 
+\cite{roosa_certificate_2010,vratonjic_inconvenient_2013}. The Electronic Frontiers Foundation started an SSL 
+Observatory that released a critical report about WebPKI in 2010 \cite{eckersley_observatory_2010}, to which the CA/B 
+Forum found it necessary to publicly reply \cite{noauthor_statement_2010}. In April 2011, the CA/B Forum released a 
+request for public comment on a new set of “Baseline Requirements for the Issuance and Management of Publicly-Trusted 
+Certificates \cite{noauthor_public_2011}.” 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:373:    \label{fig:orgtime}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:374:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:375:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:376:After 2017, the Forum proliferated working 
+groups to expand certificate standards to areas beyond the web, such as code signing and server certificates. The 
+Subject Area Working Groups (WGs) include - S/MIME Certificate WG (2014), Code Signing Certificate WG (2015), Network 
+Security WG (2017), Server Certificate WG (2018). 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:377:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:378:Of the highly participating entities displayed 
+in Figure \ref{fig:orgtime},\footnote{Here, the participation for each organization is calculated through the 
+cumulative addition of the total number of participants attending all meetings throughout the year. This captures 
+meeting frequency, the number of attendees from each organization, and the expanded scope of additional working 
+groups.} we see an increase in participation following 2017 in conjunction with the addition of the new working 
+groups, which increased the venues for engagement. It is also notable that since 2013 it appears like the browsers 
+have become more active participants. In 2022, Apple and Microsoft were the third and fourth most active participants 
+in the forum. The CA/B Forum was described by one of our interviewees as “a place for the root stores to coordinate 
+their policy, so that they don’t create conflicting policies, and to get feedback from the CAs on those policies.” 
+With respect to compliance, they said “we have raised the bar significantly over the past 15 years.”
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:379:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:380:\section{Equilibrium: The New Rules}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:381:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:382:In this section we study various policies and 
+governance mechanisms that have come out of the CAB Forum for WebPKI. 1) The Baseline Requirements (BRs), 2) 
+Certificate Transparency, 3) shorter certificate durations, and 4) Automation are the primary outcomes of 
+institutional change and collective action to clean up authentication functions in WebPKI. There was also 5) a major 
+action to remove trust from a CA perceived as not following the rules. Together, they constitute a rule-based 
+equilibrium that coordinates the behavior and converges the expectations of stakeholders to achieve the public good of 
+authentication of public keys. The convergence of stakeholder interests is revealed in subsection 6), an analysis of 
+CA/B Forum voting distribution below.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:383:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:384:\subsection{1. The Baseline Requirements}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:385:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:386:The BRs are an equilibrium in which tighter and 
+more costly requirements were imposed on the CA stakeholders. The process was driven by the Browser stakeholder group 
+and larger, more technically advanced CAs. As a small group with large stakes, the Browsers were in the strongest 
+position to initiate collective action and (using the leverage of inclusion in their root stores) induce compliance 
+with the new standards. The 1.0 version of the CA/B Forum Baseline Requirements first went into effect on 1 July 2012. 
+It tackled a range of issues including, “identity vetting, certificate content and profiles, CA security, certificate 
+revocation mechanisms, use of algorithms and key sizes, audit requirements, liability, privacy and confidentiality, 
+and delegation of authority.”\cite{noauthor_faq_nodate} The Baseline Requirements were revised about once every six 
+months, utilizing formal ballots approving amended text. In April 2023, the CA/B Forum published version 2.0, 
+consolidating edits from the Server Certificate Working Group Validation Subcommittee which substantially revised the 
+language around certificate profiles and the application of RFC 5280 \cite{noauthor_comparison_nodate}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:387:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:388:Other forms of industry collective action 
+piggybacked on the CA/B Forum. The Certificate Authority Security Council (CASC) was formed in February 2013 as an 
+advocacy body formed by Comodo, DigiCert, Entrust, GlobalSign, Go Daddy, Symantec, and Trend Micro. These major 
+commercial CAs explicitly endorsed improving security through standards bodies, saying “CASC supports the efforts of 
+the CA/Browser Forum and other standards-setting bodies in their important work and will continue to help develop 
+reasonable and practical enhancements that improve trusted Secure Sockets Layer (SSL) and certificate authority (CA) 
+operations \cite{ca_security_council_worlds_2013}.” The CASC was restructured and renamed in 2021 as the "Public Key 
+Infrastructure Consortium."
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:389:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:390:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:391:\subsection{2. Certificate Transparency}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:392:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:393:Certificate Transparency (CT) is a new tool 
+supporting the self-regulation of authentication. It developed around leading CA/B Forum members and was actively 
+discussed in the Forum, but is enforced by browser root store policies rather than CA/B Forum Baseline Requirements. 
+CT was very much a response to the DigiNotar incident.\footnote{The website of the initiative states, “Certificate 
+Transparency was a response to the 2011 attack on DigiNotar and other Certificate Authorities.” 
+https://certificate.transparency.dev/} That incident revealed that the controller of a compromised CA can issue 
+certificates that were not requested by and not known to the legitimate owner of a domain. CT combats such certificate 
+mis-issuance by creating a public, shared log of certificate registrations so that anyone can check for illegitimate 
+certificates issued for their domain. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:394:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:395:Implementing CT requires the construction of an 
+extensive, complex infrastructure, and the specification of standards governing the communications among its component 
+parts. The initial proposal was published in June 2013 as IETF RFC 6962 by several Google employees 
+\cite{laurie_certificate_2013}. The standard promotes the publication of append-only certificate logs that would be 
+publicly auditable and improve assurances that certificates are linked to the appropriate entity. CT logs allow an 
+organization to search newly published certificates to see if anyone is improperly using their organizational name.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:396:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:397:As of August 2023, both Google and Apple require 
+CT logs to be published by any CA accepted in their root stores. The CT infrastructure involves an open and growing 
+set of voluntarily-run logging servers, a set of monitors that check the logs for suspicious activity, and 
+modifications to the browsers (or user agents) that enable them to convey warnings or trust to end users regarding 
+certificates that have not been properly logged. The infrastructure reflects collective action among diverse firms 
+with an interest in Web security: Apple, Google, Cloudflare, Sectigo, DigiCert, Censys, Facebook, Let’s Encrypt, and 
+sslmate \cite{noauthor_certificate_nodate}. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:398:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:399:Like certificate duration (see \#3 below), CT 
+initially sparked tension between CA and Browser stakeholders in the CA/B Forum. Browsers saw it as a vital check on 
+certificate mis-issuance; many CAs saw it as added overhead that would retard their ability to issue certificates as 
+quickly as their subscribers wanted. The 15 February 2014 CA/B Forum meeting minutes contain contentious discussions 
+of CT. Google’s Ryan Sleevi stated, “while we can certainly appreciate the multi-stakeholder nature of [the CA/B 
+Forum], it [CT] is certainly not in the interests of some CAs —their business interests are not aligned entirely with 
+our security goals for our users \cite{noauthor_face_2014}.” As with certificate duration, this conflict of interest 
+was resolved by a combination of unilateral action by browsers and gradual acceptance and cooperation by CAs. A 
+statement from the official website of the group supporting CT provides a clear example of how smooth implementation 
+of the new governance rules required collective agreements and negotiations:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:400:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:401:\begin{quote}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:402:“...no single organization could convince the 
+entire Internet to adopt and benefit from [CT] at once. Similarly, user agents [browsers] could not begin requiring 
+all websites to support CT at once due to the risk of breaking large numbers of websites. So the members of the CT 
+ecosystem worked together to define the standards and to incrementally deploy and later enforce CT 
+\cite{noauthor_community_nodate}.” 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:403:\end{quote}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:404:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:405:CT has rendered Certificate Revocation Lists 
+(CRLs) and certificate pinning largely obsolete for mitigating certificate mis-issuance. They have limitations that CT 
+helps to address. CRLs require CAs to maintain and publish frequently updated lists of revoked certificates, which can 
+be inefficient and time-consuming. Additionally, relying solely on CRLs necessitates frequent checks by users, 
+hindering real-time security. Certificate pinning, on the other hand, fixes a website's trust to a specific 
+certificate or CA, but this becomes problematic if that CA becomes compromised. CT addresses these limitations by 
+providing a public, centralized log of all issued certificates. This allows for efficient verification of a 
+certificate's legitimacy and faster detection of revoked or suspicious certificates, offering a more dynamic solution 
+compared to traditional methods. 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:419:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:420:\subsection{4. Automation and “Free” 
+Certificates}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:421:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:422:Let’s Encrypt (LE) represents a notable civil 
+society effort initiated in the wake of DigiNotar and the Snowden revelations. LE offers subscribers a highly 
+automated method of getting digital certificates at no charge. The project to build Let’s Encrypt was initiated in the 
+Summer of 2012 and became operational in the second quarter of 2015. The team of two Mozilla employees together with 
+individuals from the Electronic Frontier Foundation and the University of Michigan subsequently incorporated as 
+Internet Security Research Group (ISRG) in May of 2013 \cite{aas_lets_2014}. Closely associated with the development 
+of LE was the development of a new IETF standard, Automatic Certificate Management Environment (ACME). ACME describes 
+“a protocol that a CA and an applicant can use to automate the process of verification and certificate issuance,” as 
+well as methods to facilitate other certificate management functions, such as certificate revocation 
+\cite{barnes_automatic_2019}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:423:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:424:LE has transformed DV certificates into a free 
+public good, and captured a very large market share. As shown in Figure \ref{fig:letsencrypt}, the Let’s Encrypt CA 
+has taken over the bulk of the DV market, and accounts for 61\% of the total number of certificates counted by our 
+methodology. Cross-signing from IdenTrust, a major CA, gave LE access to the root stores, so its intermediate 
+certificates were widely recognized and rapidly adopted.\footnote{Cross-signing provides an alternative path to a root 
+certificate; this redundancy can provide resilience to a subordinate certificate chain of trust.} Let’s Encrypt’s ISRG 
+Root X1 certificate is now so widely recognized that it will allow its cross-signatures to expire in September 2024 
+\cite{gable_shortening_2023}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:425:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:426:It is already evident that LE did not drive 
+commercial CAs out of business, as some feared. But how are traditional CAs coping? How much does the regime rely on 
+their survival? Commercial CAs have gravitated to OV and EV certificates, which are not as susceptible to automation. 
+These services are sometimes bundled with security or website hosting.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:427:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:428:\subsection{5. Enforcing the Rules: Untrusting 
+Symantec}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:429:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:430:In September 2015, Google discovered that 
+Symantec’s Thawte CA had issued an EV certificate for google.com as part of a testing process. Symantec had acquired 
+two CAs in 2010 which had improperly issued certificates (Thawte and Geotrust). In response, Google requested in a 
+blog post that Symantec adopt Certificate Transparency, amend its incident report, and improve overall security 
+\cite{sleevi_google_2015}. Google claimed that Symantec CAs had improperly issued more than 30,000 certificates over 
+the years, while Symantec disputed this and admitted to only 127 \cite{goodin_google_2017}.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:431:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:432:As the largest CA in the market, some Browser 
+representatives perceived Symantec as “irresponsible” and thought of itself as too big to be disciplined. There was 
+also a perception that it was not following consistent policies across the many CA brands it had acquired over the 
+years. Unsatisfied with Symantec’s efforts to improve security over the subsequent 18 months, Google published a plan 
+on 27 July 2017 to a development listserv clarifying that they would move to distrust Symantec-issued TLS certificates 
+\cite{sleevi_intent_2020}.\footnote{Another one of our interviewees provided the following comment, “Symantec allowed 
+at least four parties access to their infrastructure in a way to cause certificate issuance, did not sufficiently 
+oversee these capabilities as required and expected, and when presented with evidence of these organizations' failure 
+to abide to the appropriate standard of care, failed to disclose such information in a timely manner or to identify 
+the significance of the issues reported to them.”} This announcement was shared with the CAs at an in-person annual 
+CA/B Forum meeting. Over time, the move significantly reduced Symantec’s market share of certificate adoption.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:433:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:434:Browser action against root CAs is not 
+unconstrained. Immediate and complete removal of a CA from the root store might cause widespread outages for users 
+when encountering websites using that CA’s certificates. Google updated Chrome to nullify all currently valid 
+certificates issued by Symantec-owned CAs, but to minimize user disruption, they staggered the nullification over time 
+by decreasing the "maximum age" of Symantec-issued certificates over a series of browser software releases. With 
+Symantec certificates representing over 30 percent of the Internet's valid certificates by volume in 2015, Google 
+staggered the mass nullification over time.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:435:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:436:\section{Efficacy Measures}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:437:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:438:Assessing the efficacy of the regime can be done 
+across a number of metrics. This includes 1) balloting behavior; 2) the growth in the number of certificates issued 
+and in the use of encryption on the Web; 3) convergence in the contents of the different root stores; 4) a reduction 
+in the number of CAs in the root stores; and 5) enhanced detection and revocation of mis-issued certificates.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:439:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:440:\subsection{1. Balloting Behavior}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:441:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:442:Voting behavior reflects the ability of the 
+Forum to coordinate the interests and resolve conflicts among the two key stakeholder groups. Under the CA/B Forum 
+governance rules, passage of a ballot requires the support of both a majority of browsers and 2/3rds of the voting 
+CAs. Half of the current member organizations must be present for a quorum to be achieved. Between January 2014 and 
+July 2023, 209 ballots were considered by the Forum and Subcommittees. Of these ballots 186 received quorum and 167 
+were passed. Table \ref{tab:vote_pattern} shows the voting patterns of CA and Browser members on ballots that reached 
+quorum. Support is defined using the required voting threshold for passage. In the vast majority of cases, ballots 
+receive either unanimous or near-unanimous consensus. CA and Browser behavior are fairly similar in this respect.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:443:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:444:\begin{table}[ht]
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:445:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:446:    \caption{CA/B Forum Voting Pattern on 
+Ballots that Reached Quorum (2014-23)}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:468:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:469:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:470:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:471:\subsection{3. Convergence across Browsers/OS’s}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:472:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:473:If externalities caused by poor CA security 
+practices are the main driver of collective action, we should expect to see the gradual homogenization of the root 
+stores across browser/OS producers over time. A common, standardized set of Baseline Requirements for CAs should 
+reduce differences among the different software vendors’ lists of root-trusted CAs.  
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:474:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:475:We observe substantial overlap in the Root 
+Certificates admitted by the major browser trust stores. Using data collected from these stores, we compare the 
+overlap among the three traditionally largest root programs, as shown in Figure \ref{fig:venn}.\footnote{We coded 
+these entities for shared brand names. For example, ‘DigiCert Assured ID Root CA’ and ‘DigiCert Trusted Root G4’ would 
+be coded as DigiCert.} While Microsoft's trust store has become more aligned with those of other browsers over time, 
+it still includes a significant number of Certificate Authorities (CAs) not recognized by others. Notably, several of 
+the CAs uniquely trusted by Microsoft are government-operated, including national CAs from the Netherlands, Saudi 
+Arabia, Sweden, Switzerland, and Thailand.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:476:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:477:\begin{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:478:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:479:    \caption {Overlap in Browser Trust Stores} 
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:480:    
+\includegraphics[width=\linewidth]{fig11_venn.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:481:    \label{fig:venn}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:482:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:483:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:484:% \footnote{We coded these entities for shared 
+brand names. For example, ‘DigiCert Assured ID Root CA’ and ‘DigiCert Trusted Root G4’ would be coded as DigiCert.}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:485:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:486:\subsection{4. Reduced number of CAs in the root 
+stores}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:487:
+> paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:488:We should also expect equilibrium around the 
+common governance structure to reduce the number of CAs in the root stores. Examining archived root stores from these 
+three browsers shows modest reductions in the number of root certificates listed in the Trust Stores over time (See 
+Figure \ref{fig:rootcerts}. Microsoft declined from over 300 in 2016 to below 250 in 2023; Apple went from slightly 
+over 200 in 2014 to nearly 150 in 2023. Mozilla followed the trajectory of Apple (or vice-versa) closely.
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:489:
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:490:\begin{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:491:    \centering
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:492:    \caption{Number of Root Certificates in 
+Browser Trust Stores}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:493:    
+\includegraphics[width=\linewidth]{fig12_rootcerts.eps}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:494:    \label{fig:rootcerts}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:495:\end{figure}
+  paper_reproduction\official_supplement\webpki_joc_onecolumn.tex:496:
+
+

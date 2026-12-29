@@ -1,0 +1,9 @@
+﻿iteration,mode,check,ground_truth_misconfiguration,detected_misconfiguration,correct,run_duration_sec
+1,vulnerable,redirect_missing,1,1,1,12.5193
+1,vulnerable,hsts_missing_or_short,1,1,1,12.5193
+1,vulnerable,http_script_on_https_page,1,1,1,12.5193
+1,vulnerable,tls13_only_policy_violation,1,1,1,12.5193
+1,hardened,redirect_missing,0,0,1,12.5193
+1,hardened,hsts_missing_or_short,0,1,0,12.5193
+1,hardened,http_script_on_https_page,0,0,1,12.5193
+1,hardened,tls13_only_policy_violation,0,0,1,12.5193
